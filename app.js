@@ -9,6 +9,21 @@
   var view = document.getElementById("view");
   var BOOKS = [];   /* light index records */
   var FULL = {};    /* full book records by id, loaded from chunks */
+  var HOME = null;  /* precomputed home data (data/home.json), loads fast */
+  var BOOKS_READY = false;
+  var INDEX_LOADING = null;
+  var COVER_BASE = "https://archive.org/services/img/";
+  /* Slim index records carry no coverUrl (except ~33 non-archive covers)
+     and no downloadUrl; the cover is derived from the id, and a book has
+     a free download unless it carries nodl:true. Old cached records that
+     still have coverUrl/downloadUrl keep working as-is. */
+  function deriveCover(b) {
+    if (b && !b.coverUrl && b.id && b.id.indexOf("ia-") === 0) {
+      b.coverUrl = COVER_BASE + b.id.slice(3);
+    }
+    return b;
+  }
+  function hasDl(b) { return !!b && (!!b.downloadUrl || !b.nodl); }
   var currentUser = null;  /* Firebase user, set by setupAuth */
   var PER_PAGE = 12;
   var state = { q: "", title: "", author: "", category: "", language: "", year: "",
@@ -530,17 +545,42 @@
   setupAuth();
   document.getElementById("year").textContent = new Date().getFullYear();
 
-  /* ---------- data (light index + on-demand full chunks) ---------- */
+  /* ---------- data (tiny home.json first, slim index in background) ----------
+     home.json is ~7 KB gzipped, so the home page renders almost at once
+     on slow mobile data; the slim index (~0.9 MB gzipped) then loads in
+     the background for search, browse and book pages. */
   function loadBooks() {
-    return fetch("data/index.json").then(function (r) {
+    fetch("data/home.json").then(function (r) {
+      if (!r.ok) throw new Error("home.json লোড হয়নি");
+      return r.json();
+    }).then(function (h) {
+      HOME = h;
+      (HOME.top || []).forEach(deriveCover);
+      (HOME.featured || []).forEach(deriveCover);
+      (HOME.recent || []).forEach(deriveCover);
+      (HOME.editors || []).forEach(deriveCover);
+      (HOME.onePerCat || []).forEach(deriveCover);
+      route();
+      loadIndex();
+    }).catch(function () {
+      loadIndex();
+    });
+  }
+  function loadIndex() {
+    if (BOOKS_READY) return;
+    if (INDEX_LOADING) return INDEX_LOADING;
+    INDEX_LOADING = fetch("data/index.json").then(function (r) {
       if (!r.ok) throw new Error("index.json লোড হয়নি");
       return r.json();
     }).then(function (data) {
+      data.forEach(deriveCover);
       BOOKS = data;
+      BOOKS_READY = true;
       route();
     }).catch(function () {
       view.innerHTML = '<p class="empty">' + t("app.loadFail") + '</p><p style="text-align:center"><button class="btn" type="button" data-retry="1">' + t("app.retry") + '</button></p>';
     });
+    return INDEX_LOADING;
   }
   /* Full A–Z record for one book: from the chunk file its index record
      points to (rec.ci). Chunk files are cached by the service worker. */
@@ -621,7 +661,7 @@
       '<span class="tag">' + esc(b.category || "অন্যান্য") + "</span>" +
       (b.buyLink
         ? '<span class="tag buy">' + t("tag.buy") + '</span>'
-        : (b.downloadUrl
+        : (hasDl(b)
           ? '<span class="tag free">' + t("tag.free") + '</span>'
           : '<span class="tag nodl">' + t("tag.nodl") + '</span>'));
     return '<article class="book-card" data-book="' + esc(b.id) + '">' +
@@ -670,23 +710,29 @@
   }
 
   /* ---------- home ---------- */
-  function renderHome() {
+  /* Home page data: use the tiny precomputed home.json while the full index
+     is still loading, so home renders at once on slow data; otherwise
+     compute the same shape from BOOKS. */
+  function homeData() {
+    if (HOME) return HOME;
     var total = BOOKS.length;
     var bn = BOOKS.filter(function (b) { return b.language === "Bengali"; }).length;
     var en = BOOKS.filter(function (b) { return b.language === "English"; }).length;
     var ar = BOOKS.filter(function (b) { return b.language === "Arabic"; }).length;
     var ur = BOOKS.filter(function (b) { return b.language === "Urdu"; }).length;
-    var free = BOOKS.filter(function (b) { return b.downloadUrl; }).length;
+    var free = BOOKS.filter(function (b) { return hasDl(b); }).length;
     var top = BOOKS.filter(function (b) { return b.topRank && !isNoSuggest(b); }).sort(function (a, b) { return a.topRank - b.topRank; }).slice(0, 12);
     var featured = BOOKS.filter(function (b) { return b.featured && !isNoSuggest(b); }).slice(0, 12);
     var recent = BOOKS.filter(function (b) { return !isNoSuggest(b); }).sort(function (a, b) { return b.addedOrder - a.addedOrder; }).slice(0, 12);
+    var editors = BOOKS.filter(function (b) { return b.editorsChoice && !isNoSuggest(b); }).slice(0, 12);
     var counts = {};
     BOOKS.forEach(function (b) {
       if (isNoSuggest(b)) return;
       var a = (b.author || "").trim();
       if (a && a !== NA) counts[a] = (counts[a] || 0) + 1;
     });
-    var authors = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).slice(0, 10);
+    var authors = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).slice(0, 10)
+      .map(function (a) { return { name: a, n: counts[a] }; });
     var cats = categoryCounts();
     var byCat = {};
     BOOKS.forEach(function (b) {
@@ -715,6 +761,16 @@
       }
       return byCat[c.name];
     }).filter(function (b) { return !!b; });
+    return { total: total, bn: bn, en: en, ar: ar, ur: ur, free: free,
+      top: top, featured: featured, recent: recent, editors: editors,
+      onePerCat: onePerCat, authors: authors, cats: cats, series: seriesCounts() };
+  }
+
+  function renderHome() {
+    var D = homeData();
+    var total = D.total, bn = D.bn, en = D.en, ar = D.ar, ur = D.ur, free = D.free;
+    var top = D.top, featured = D.featured, recent = D.recent, editors = D.editors;
+    var onePerCat = D.onePerCat, authors = D.authors, cats = D.cats, series = D.series;
 
     var h = heroHtml() + adSlotHtml();
     h += '<section class="block"><div class="stats">' +
@@ -728,11 +784,9 @@
       h += '<section class="block"><div class="section-head"><h2>' + t("sec.onePerCat") + '</h2><a class="link" href="#/categories">' + t("see.allCats") + '</a></div><p class="muted">' + t("sec.onePerCatSub") + '</p>' + gridHtml(onePerCat) + "</section>";
     }
     h += '<section class="block"><div class="section-head"><h2>' + t("sec.top") + '</h2><a class="link" href="#/books?sort=top">' + t("see.all") + '</a></div><p class="muted">' + t("sec.topSub") + '</p>' + gridHtml(top) + "</section>";
-    var editors = BOOKS.filter(function (b) { return b.editorsChoice && !isNoSuggest(b); }).slice(0, 12);
     if (editors.length) {
       h += '<section class="block"><div class="section-head"><h2>' + t("sec.editors") + '</h2><a class="link" href="#/books">' + t("see.allBooks") + '</a></div><p class="muted">' + t("sec.editorsSub") + '</p>' + gridHtml(editors) + "</section>";
     }
-    var series = seriesCounts();
     if (series.length) {
       h += '<section class="block"><div class="section-head"><h2>' + t("sec.series") + '</h2></div><p class="muted">' + t("sec.seriesSub") + '</p><div class="chip-grid">' +
         series.map(function (s) {
@@ -741,13 +795,13 @@
     }
     h += '<section class="block"><div class="section-head"><h2>' + t("sec.featured") + '</h2><a class="link" href="#/books">' + t("see.allBooks") + '</a></div>' + gridHtml(featured) + "</section>";
     h += '<section class="block"><div class="section-head"><h2>' + t("sec.recent") + '</h2><a class="link" href="#/books?sort=newest">' + t("see.all") + '</a></div>' + gridHtml(recent) + "</section>";
-    var favs = BOOKS.filter(function (b) { return isFav(b.id); });
+    var favs = BOOKS_READY ? BOOKS.filter(function (b) { return isFav(b.id); }) : [];
     if (favs.length) {
       h += '<section class="block"><div class="section-head"><h2>' + t("sec.favs") + '</h2></div><p class="muted">' + t("sec.favsSub") + '</p>' + gridHtml(favs) + "</section>";
     }
     h += '<section class="block"><div class="section-head"><h2>' + t("sec.authors") + '</h2><a class="link" href="#/authors">' + t("see.allAuthors") + '</a></div><div class="author-list">' +
       authors.map(function (a) {
-        return '<div class="author-item" data-author="' + esc(a) + '"><b>' + esc(a) + "</b><span>" + fmt(counts[a]) + t("author.books") + "</span></div>";
+        return '<div class="author-item" data-author="' + esc(a.name) + '"><b>' + esc(a.name) + "</b><span>" + fmt(a.n) + t("author.books") + "</span></div>";
       }).join("") + "</div></section>";
     h += '<section class="block"><div class="section-head"><h2>' + t("sec.categories") + '</h2><a class="link" href="#/categories">' + t("see.allCats") + '</a></div><div class="chip-grid">' +
       cats.map(function (c) {
@@ -1644,8 +1698,15 @@
     document.querySelectorAll("[data-nav]").forEach(function (a) {
       a.classList.toggle("active", a.getAttribute("data-nav") === (page === "" ? "home" : page));
     });
-    if (page === "") renderHome();
-    else if (page === "books") {
+    if (page === "") { renderHome(); return; }
+    if (!BOOKS_READY) {
+      /* Search / browse / book pages need the full index; show a loading
+         note until it arrives, then loadIndex() re-routes here. */
+      view.innerHTML = '<p class="empty">' + t("app.loading") + '</p>';
+      loadIndex();
+      return;
+    }
+    if (page === "books") {
       var q = new URLSearchParams(hash.split("?")[1] || "");
       if (q.get("sort")) state.sort = q.get("sort");
       renderBooks();
