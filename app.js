@@ -57,7 +57,7 @@
     "hero.sub": { bn: "বাংলা থেকে বিশ্বসাহিত্য — বই খুঁজুন, বই সম্পর্কে জানুন এবং বৈধ উৎস থেকে পড়ুন বা ডাউনলোড করুন।", en: "From Bangla to world literature — search books, learn about them, and read or download from legal sources." },
     "hero.ph": { bn: "বইয়ের নাম, লেখক বা বিষয় লিখুন...", en: "Write a book name, author or topic..." },
     "hero.search": { bn: "খুঁজুন", en: "Search" },
-    "hero.share": { bn: "লাইব্রেরি শেয়ার করুন ↗", en: "Share Library ↗" },
+    "hero.share": { bn: "Share", en: "Share" },
     "hero.followNews": { bn: "Notification", en: "Notification" },
     "hero.followedNews": { bn: "Notification On", en: "Notification On" },
     "hero.follow": { bn: "Follow", en: "Follow" },
