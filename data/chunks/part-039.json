@@ -105,7 +105,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/dli.bengal.10689.3702",
   "origTitle": "Pak Pranali - Vol.3 পাক প্রনালী - খন্ড ৩",
-  "origAuthor": "Bipra Das Mukhopadhyay",
   "featured": false,
   "addedOrder": 9752
  },
@@ -323,7 +322,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.265814",
   "origTitle": "Prasanga - Shiksha",
-  "origAuthor": "Asitabha Das",
   "featured": false,
   "addedOrder": 9758
  },
@@ -582,7 +580,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.300859",
   "origTitle": "1752 Maha Nirvan Tantram Voll-2 (1384)",
-  "origAuthor": "Mihir Kiran Bhattacharya",
   "featured": false,
   "addedOrder": 9765
  },
@@ -655,7 +652,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.352485",
   "origTitle": "Dohabali",
-  "origAuthor": "upendranath Mukhopadhyay",
   "featured": false,
   "addedOrder": 9767
  },
@@ -692,7 +688,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.377075",
   "origTitle": "Hanbuch Der Astrophysik Band I",
-  "origAuthor": "P Ferchland",
   "featured": false,
   "addedOrder": 9768
  },
@@ -729,7 +724,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.291713",
   "origTitle": "Purush Parikkha",
-  "origAuthor": "mrityunjay Vidyalankar",
   "featured": false,
   "addedOrder": 9769
  },
@@ -803,7 +797,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.357941",
   "origTitle": "Brihat Bishnu-puran  Ed. 3rd",
-  "origAuthor": "kaliprashanna Bidhyaratna",
   "featured": false,
   "addedOrder": 9771
  },
@@ -951,7 +944,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.337095",
   "origTitle": "Pratham Ashtak - Pratham Mandal",
-  "origAuthor": "Durgadas Lahiri",
   "featured": false,
   "addedOrder": 9775
  },
@@ -1025,7 +1017,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.358077",
   "origTitle": "Kabya",
-  "origAuthor": "Aurobinda",
   "featured": false,
   "addedOrder": 9777
  },
@@ -1062,7 +1053,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.297756",
   "origTitle": "Nairajyabad Ed.1st",
-  "origAuthor": "Atindranath Basu",
   "featured": false,
   "addedOrder": 9778
  },
@@ -1136,7 +1126,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.489003",
   "origTitle": "Aryabhatiya Vyakhya",
-  "origAuthor": "T chandrashekaran",
   "featured": false,
   "addedOrder": 9780
  },
@@ -1173,7 +1162,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.337827",
   "origTitle": "(poush - Joishtha)1346 B.",
-  "origAuthor": "Leela Roy",
   "featured": false,
   "addedOrder": 9781
  },
@@ -1210,7 +1198,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.454661",
   "origTitle": "Monobider Diary",
-  "origAuthor": "Dhirendranath Gangyopadhyay",
   "featured": false,
   "addedOrder": 9782
  },
@@ -1247,7 +1234,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.354803",
   "origTitle": "Chhandoguru Rabindranath",
-  "origAuthor": "prabodhchandra Sen",
   "featured": false,
   "addedOrder": 9783
  },
@@ -1540,7 +1526,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.377201",
   "origTitle": "Transacions Second World Power Conference Band X",
-  "origAuthor": "Water Power Development Legislation",
   "featured": false,
   "addedOrder": 9791
  },
@@ -1686,7 +1671,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.355738",
   "origTitle": "Sharath-chetana",
-  "origAuthor": "Shyamsundar Bandhopadhyay",
   "featured": false,
   "addedOrder": 9795
  },
@@ -1723,7 +1707,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.455518",
   "origTitle": "Pashchattya Premer Golper Sankalan Ed. 1st",
-  "origAuthor": "Minakshi Dutta",
   "featured": false,
   "addedOrder": 9796
  },
@@ -1796,7 +1779,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.338549",
   "origTitle": "Puratan Panjika",
-  "origAuthor": "Jaladhar Sen",
   "featured": false,
   "addedOrder": 9798
  },
@@ -1833,7 +1815,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.454273",
   "origTitle": "Sri Ramrasayan Ed. 5th",
-  "origAuthor": "Raghunandan Goswami",
   "featured": false,
   "addedOrder": 9799
  },
@@ -1905,7 +1886,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.265928",
   "origTitle": "Samudra-manthan",
-  "origAuthor": "Bidhubhushan Chakraborty",
   "featured": false,
   "addedOrder": 9801
  },
@@ -2016,7 +1996,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.454951",
   "origTitle": "Dui Samatal Ed. 1st",
-  "origAuthor": "Kartick Bhattacharjya",
   "featured": false,
   "addedOrder": 9804
  },
@@ -2053,7 +2032,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.303353",
   "origTitle": "Sahitya-sandarshan, Ed.2nd",
-  "origAuthor": "Shrishchandra Das",
   "featured": false,
   "addedOrder": 9805
  },
@@ -2090,7 +2068,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.337455",
   "origTitle": "Sacitra Masik Patrika",
-  "origAuthor": "Sourindra Mohan Mukhapadhyay",
   "featured": false,
   "addedOrder": 9806
  },
@@ -2127,7 +2104,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.339859",
   "origTitle": "Pagla Jhora",
-  "origAuthor": "Lalit Kumar Sharma",
   "featured": false,
   "addedOrder": 9807
  },
@@ -2310,7 +2286,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.291626",
   "origTitle": "Pak Pronali",
-  "origAuthor": "Panchanan Pandit Ray Choudhuri",
   "featured": false,
   "addedOrder": 9812
  },
@@ -2603,7 +2578,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.316008",
   "origTitle": "1691, Mahabharat, Vol-7",
-  "origAuthor": "Haridas Sidhantvaagish",
   "featured": false,
   "addedOrder": 9820
  },
@@ -2751,7 +2725,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.489010",
   "origTitle": "Andhra Dance Sculpture",
-  "origAuthor": "N S Krsnamuti",
   "featured": false,
   "addedOrder": 9824
  },
@@ -2825,7 +2798,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.298357",
   "origTitle": "Banglar Gitkar",
-  "origAuthor": "Rajeswar Mitra",
   "featured": false,
   "addedOrder": 9826
  },
@@ -2899,7 +2871,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.316059",
   "origTitle": "1539  Mahabharat-aasarmvasik Parv Vol-43; (1345)",
-  "origAuthor": "Haridas Sidhant Vagis Bhuttacharya",
   "featured": false,
   "addedOrder": 9828
  },
@@ -3010,7 +2981,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.377153",
   "origTitle": "Akhila Bharata Kavayitrulu",
-  "origAuthor": "V lakshmi Kanthamma",
   "featured": false,
   "addedOrder": 9831
  },
@@ -3156,7 +3126,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.303348",
   "origTitle": "Sabda Kalpa Druma Part-iv",
-  "origAuthor": "Radha Kant Raj",
   "featured": false,
   "addedOrder": 9835
  },
@@ -3340,7 +3309,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.353385",
   "origTitle": "Therigatha",
-  "origAuthor": "Shilbhadra",
   "featured": false,
   "addedOrder": 9840
  },
@@ -3451,7 +3419,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.457643",
   "origTitle": "Ekanathi Bhagavat",
-  "origAuthor": "Prankisor Goswami",
   "featured": false,
   "addedOrder": 9843
  },
@@ -3562,7 +3529,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.265812",
   "origTitle": "Pramothnath Basu Bangla Rachana Sankalan",
-  "origAuthor": "Subirkumar Sen",
   "featured": false,
   "addedOrder": 9846
  },
@@ -3599,7 +3565,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.336354",
   "origTitle": "Biplabi Subhash Chandra",
-  "origAuthor": "Shyamdas Bandyopadhyay",
   "featured": false,
   "addedOrder": 9847
  },
@@ -3636,7 +3601,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.315663",
   "origTitle": "Troyee",
-  "origAuthor": "Sri Shashibhusan Dasgupta",
   "featured": false,
   "addedOrder": 9848
  },
@@ -3710,7 +3674,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.290090",
   "origTitle": "Badshahi Amal",
-  "origAuthor": "Binay Ghosh",
   "featured": false,
   "addedOrder": 9850
  },
@@ -3747,7 +3710,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.324417",
   "origTitle": "Mohamudgar Part 1,ed.1",
-  "origAuthor": "Sen Debsharma haripada",
   "featured": false,
   "addedOrder": 9851
  },
@@ -3820,7 +3782,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.337446",
   "origTitle": "Bharati (1308)",
-  "origAuthor": "Debi Swarnakumari",
   "featured": false,
   "addedOrder": 9853
  },
@@ -4005,7 +3966,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/soti_20220204",
   "origTitle": "SOTI সতী",
-  "origAuthor": "SWAPAN BASU",
   "featured": false,
   "addedOrder": 9858
  },
@@ -4042,7 +4002,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.339173",
   "origTitle": "Rammohan Roy",
-  "origAuthor": "Keshab Chandra Choudhury",
   "featured": false,
   "addedOrder": 9859
  },
@@ -4190,7 +4149,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.454027",
   "origTitle": "Byabadhan",
-  "origAuthor": "Manashi Chakraborty",
   "featured": false,
   "addedOrder": 9863
  },
@@ -4556,7 +4514,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.303608",
   "origTitle": "Bangla Sahityer Parichay (prachin O Madhyayug)ed.1st",
-  "origAuthor": "pareshchandra Bhattacharjya",
   "featured": false,
   "addedOrder": 9873
  },
@@ -4666,7 +4623,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.353978",
   "origTitle": "Ragatmika  Pad",
-  "origAuthor": "manindra Mohan Basu",
   "featured": false,
   "addedOrder": 9876
  },
@@ -4703,7 +4659,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/dli.bengal.10689.6203",
   "origTitle": "Amra Kon Pathe - Vol.1 আমরা কোন পথে - খন্ড ১",
-  "origAuthor": "Jogesh Chandra Ghosh",
   "featured": false,
   "addedOrder": 9877
  },
@@ -4740,7 +4695,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.315661",
   "origTitle": "Tora",
-  "origAuthor": "Sri Jatindramohan Singh",
   "featured": false,
   "addedOrder": 9878
  },
@@ -4962,7 +4916,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.298972",
   "origTitle": "Bibaher Cheye Boro Ed.3rd",
-  "origAuthor": "Achintyokumar Sengupta",
   "featured": false,
   "addedOrder": 9884
  },
@@ -5035,7 +4988,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.457097",
   "origTitle": "Abadhuta O Jogisanga Ed. 1st",
-  "origAuthor": "Pramodh Kumar Chattopadhyay",
   "featured": false,
   "addedOrder": 9886
  },
@@ -5146,7 +5098,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.290713",
   "origTitle": "Shantideb O Shantiniketan",
-  "origAuthor": "Goutam Bhattacharja",
   "featured": false,
   "addedOrder": 9889
  },
@@ -5220,7 +5171,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/dli.bengal.10689.3944",
   "origTitle": "Shibajir JibanCharit শিবাজীর জীবন চরিত",
-  "origAuthor": "Satya Charan Shastri",
   "featured": false,
   "addedOrder": 9891
  },
@@ -5294,7 +5244,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.339661",
   "origTitle": "Shridurga",
-  "origAuthor": "Swami Pragyanananda",
   "featured": false,
   "addedOrder": 9893
  },
@@ -5331,7 +5280,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.299175",
   "origTitle": "Mahatma Shishirkumar Ghosh",
-  "origAuthor": "Anath Nath Basu",
   "featured": false,
   "addedOrder": 9894
  },
@@ -5405,7 +5353,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.302104",
   "origTitle": "Deshnayak Subhash Chandra",
-  "origAuthor": "Mani Bagchi",
   "featured": false,
   "addedOrder": 9896
  },
@@ -5442,7 +5389,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.340208",
   "origTitle": "Siddhanta Shiromani Madhymadhikar",
-  "origAuthor": "Bhaskaracharjya",
   "featured": false,
   "addedOrder": 9897
  },
@@ -5479,7 +5425,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.298374",
   "origTitle": "Basumati-granthabali-series Shachish-granthabali Vol.1part.2 Ed.3rd",
-  "origAuthor": "Shachishchandra Chattopadhyay",
   "featured": false,
   "addedOrder": 9898
  },
@@ -5553,7 +5498,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.302825",
   "origTitle": "Rabindra Smriti",
-  "origAuthor": "Surendra Mohan Mukhapadhya",
   "featured": false,
   "addedOrder": 9900
  },
@@ -5627,7 +5571,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.299523",
   "origTitle": "Tansen",
-  "origAuthor": "Bijonbihari Bhattachartta",
   "featured": false,
   "addedOrder": 9902
  },
@@ -5738,7 +5681,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.300974",
   "origTitle": "Parasya Sahitya Parikrama",
-  "origAuthor": "Parbaticharan Bhattacharjya",
   "featured": false,
   "addedOrder": 9905
  },
@@ -5775,7 +5717,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.289680",
   "origTitle": "Ashwin, 1326b.-bhadra, 1327b.",
-  "origAuthor": "Satyacharan Sengupta",
   "featured": false,
   "addedOrder": 9906
  },
@@ -5886,7 +5827,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.454671",
   "origTitle": "Amin Pyarelall",
-  "origAuthor": "Arun Kumar Mazumder",
   "featured": false,
   "addedOrder": 9909
  },
@@ -5923,7 +5863,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.300077",
   "origTitle": "Biplaber Gaan, Ed.1st",
-  "origAuthor": "Dipankar Chakrabarti",
   "featured": false,
   "addedOrder": 9910
  },
@@ -5995,7 +5934,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/CellBiologyBangla",
   "origTitle": "Cell Biology Bangla ইঞ্জিনিয়ার আজিজুল বারী",
-  "origAuthor": "Engineer Azizul Bari author",
   "featured": false,
   "addedOrder": 9912
  },
@@ -6032,7 +5970,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.355069",
   "origTitle": "Tirtha Renu",
-  "origAuthor": "Pragyananda",
   "featured": false,
   "addedOrder": 9913
  },
@@ -6069,7 +6006,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.456688",
   "origTitle": "Sanskritir Dharma - Dharma O Sanskriti",
-  "origAuthor": "Nandagopal Sengupta",
   "featured": false,
   "addedOrder": 9914
  },
@@ -6143,7 +6079,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.303155",
   "origTitle": "Subhas Darpane Biswarup",
-  "origAuthor": "Debeshchandra Roy",
   "featured": false,
   "addedOrder": 9916
  },
@@ -6180,7 +6115,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.265510",
   "origTitle": "Griha-prabesh",
-  "origAuthor": "Kanai Basu",
   "featured": false,
   "addedOrder": 9917
  },
@@ -6254,7 +6188,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.289856",
   "origTitle": "Pakhoyaj Shiksha",
-  "origAuthor": "Prasanna Kumar Saha Banik",
   "featured": false,
   "addedOrder": 9919
  },
@@ -6328,7 +6261,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.266716",
   "origTitle": "Ek Bahumukhi Pratibha",
-  "origAuthor": "Jaydeep Bandhopadhyay",
   "featured": false,
   "addedOrder": 9921
  },
@@ -6365,7 +6297,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.265442",
   "origTitle": "Debdasi Ed. 1st",
-  "origAuthor": "Nalini Mohan Chattopadhyay",
   "featured": false,
   "addedOrder": 9922
  },
@@ -6476,7 +6407,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.477639",
   "origTitle": "Atharba Bediya Ramtapaniyopanishat",
-  "origAuthor": "Mahesh Chandra Pal",
   "featured": false,
   "addedOrder": 9925
  },
@@ -6698,7 +6628,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.353040",
   "origTitle": "Naba-katha  Ed. 2nd",
-  "origAuthor": "prabhatkumar Mukhopadhyay",
   "featured": false,
   "addedOrder": 9931
  },
@@ -6846,7 +6775,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.455312",
   "origTitle": "Patabhumi (1905-1958)",
-  "origAuthor": "Hasan Hafizur Rahman",
   "featured": false,
   "addedOrder": 9935
  },
@@ -7031,7 +6959,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.353554",
   "origTitle": "Bankimchandrer Upanyas-granthabali  Vol. 5",
-  "origAuthor": "Bankim Chandra Chattopadhyay",
   "featured": false,
   "addedOrder": 9940
  },
@@ -7104,7 +7031,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.324619",
   "origTitle": "Beni Sanghar Natak",
-  "origAuthor": "jatirindranath Thakur",
   "featured": false,
   "addedOrder": 9942
  },
@@ -7215,7 +7141,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.301483",
   "origTitle": "The Sinner",
-  "origAuthor": "Shuvadeb Chakraborty",
   "featured": false,
   "addedOrder": 9945
  },
@@ -7251,7 +7176,6 @@
   "downloadSize": 22095710,
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/the-adventures-of-buratino-sonar-chabi-kimba-buratinor-kandokarkhana-leo-tolstoy",
-  "origAuthor": "LEO TOLSTOY",
   "featured": false,
   "addedOrder": 9946
  },
@@ -7324,7 +7248,6 @@
   "downloadSize": 11880709,
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/dli.ministry.00156",
-  "origAuthor": "Yogindranath Cattopadhyay",
   "featured": false,
   "addedOrder": 9948
  },
@@ -7435,7 +7358,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.266516",
   "origTitle": "Bharat-soviet Chukti",
-  "origAuthor": "Sukhbir Chowdhuri",
   "featured": false,
   "addedOrder": 9951
  },
@@ -7472,7 +7394,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/izharulhaqvol1bangladetailedversionrahmatullahkiranbi",
   "origTitle": "Izharul Haq Vol 1 ইযহারুল হক ১ ( Bangla Detailed Version) - রহমাতুল্লাহ কিরানবী Rahmatullah Kiranbi",
-  "origAuthor": "Islamic Books",
   "featured": false,
   "addedOrder": 9952
  },
@@ -7509,7 +7430,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.457577",
   "origTitle": "Danikentattwa O Mahabharater Swargadebata",
-  "origAuthor": "Birendra Mitra",
   "featured": false,
   "addedOrder": 9953
  },
@@ -7582,7 +7502,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.336190",
   "origTitle": "Shabar-bala",
-  "origAuthor": "Hemangini Ghosh",
   "featured": false,
   "addedOrder": 9955
  },
@@ -7619,7 +7538,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.299992",
   "origTitle": "Bauddhadharma O Charyageeti",
-  "origAuthor": "Shashibhushan Dashgupta",
   "featured": false,
   "addedOrder": 9956
  },
@@ -7875,7 +7793,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/dli.bengal.10689.3764",
   "origTitle": "Dharma Tattwa  - Vol.1 ধর্ম তত্ত্ব - খন্ড ১",
-  "origAuthor": "Gourgobinda Ray",
   "featured": false,
   "addedOrder": 9963
  },
@@ -7949,7 +7866,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/dli.bengal.10689.6819",
   "origTitle": "Lalitmadab  ললিতমাধব",
-  "origAuthor": "Goswami Swarupcharan Rup Goswami",
   "featured": false,
   "addedOrder": 9965
  },
@@ -7986,7 +7902,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.457414",
   "origTitle": "Dhwani Theke Kabita",
-  "origAuthor": "Sanjida Khatun",
   "featured": false,
   "addedOrder": 9966
  },
@@ -8023,7 +7938,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.356672",
   "origTitle": "Bangla Sahitye Pramath Chowdhury",
-  "origAuthor": "rathindranath Ray",
   "featured": false,
   "addedOrder": 9967
  },
@@ -8060,7 +7974,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.356718",
   "origTitle": "Char Kashem Ed.2nd",
-  "origAuthor": "Amarendra Ghosh",
   "featured": false,
   "addedOrder": 9968
  },
@@ -8133,7 +8046,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.299066",
   "origTitle": "Iswar Chandra Vidyasagar",
-  "origAuthor": "Hiranmoy Bandhapadhaya",
   "featured": false,
   "addedOrder": 9970
  },
@@ -8170,7 +8082,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.302980",
   "origTitle": "Sanchita Ed.24th",
-  "origAuthor": "Nujrul Islam",
   "featured": false,
   "addedOrder": 9971
  },
@@ -8244,7 +8155,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.454710",
   "origTitle": "Sri Sri Hari Katha Ed. 5th",
-  "origAuthor": "Jagatdbandhu Sundar",
   "featured": false,
   "addedOrder": 9973
  },
@@ -8318,7 +8228,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.324538",
   "origTitle": "Sarat Sahitye Potita  Ed. 1st",
-  "origAuthor": "makhan Lal Roy Chowdhury Shastri",
   "featured": false,
   "addedOrder": 9975
  },
@@ -8427,7 +8336,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.303259",
   "origTitle": "Tumi Ele Suryoday Hay",
-  "origAuthor": "Purnendu Patri",
   "featured": false,
   "addedOrder": 9978
  },
@@ -8464,7 +8372,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.455191",
   "origTitle": "Nana Ranger Alo",
-  "origAuthor": "Shirshendu Mukhopadhyay",
   "featured": false,
   "addedOrder": 9979
  },
@@ -8538,7 +8445,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.356087",
   "origTitle": "Byabaharik Shabdakosh",
-  "origAuthor": "kaji Abdul Wadud",
   "featured": false,
   "addedOrder": 9981
  },
@@ -8575,7 +8481,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.454535",
   "origTitle": "Padmapuranam (criyajugsar)",
-  "origAuthor": "Manmaharishi Krishnadayapan Vedavesh",
   "featured": false,
   "addedOrder": 9982
  },
@@ -8649,7 +8554,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.455062",
   "origTitle": "Chitrankane Banglar Meye",
-  "origAuthor": "Janaki Kumar Bandopadhyaya",
   "featured": false,
   "addedOrder": 9984
  },
@@ -8686,7 +8590,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.300917",
   "origTitle": "Note Book Of Leonardo Da Vinci,vol. 1",
-  "origAuthor": "Sandipan Bhattacharya",
   "featured": false,
   "addedOrder": 9985
  },
@@ -8797,7 +8700,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.454524",
   "origTitle": "Apahrita",
-  "origAuthor": "Natarajan",
   "featured": false,
   "addedOrder": 9988
  },
@@ -8834,7 +8736,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.377271",
   "origTitle": "Lehrbuch Der Starfefabrifation",
-  "origAuthor": "Dr edward Parow",
   "featured": false,
   "addedOrder": 9989
  },
@@ -8871,7 +8772,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.354386",
   "origTitle": "Premer Kahini",
-  "origAuthor": "shailajananda Mukhapadhyay",
   "featured": false,
   "addedOrder": 9990
  },
@@ -8945,7 +8845,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.357328",
   "origTitle": "Mahabharat",
-  "origAuthor": "Rajkumar Ckakraborty",
   "featured": false,
   "addedOrder": 9992
  },
@@ -9019,7 +8918,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.298611",
   "origTitle": "Renesance O Samajmanas",
-  "origAuthor": "Arabinda Poddar",
   "featured": false,
   "addedOrder": 9994
  },
@@ -9056,7 +8954,6 @@
   "downloadFormat": "PDF",
   "coverUrl": "https://archive.org/services/img/in.ernet.dli.2015.454638",
   "origTitle": "Bharatiya Darshan Granthamala",
-  "origAuthor": "Shatri Bhattacharya Ashutosh",
   "featured": false,
   "addedOrder": 9995
  },
