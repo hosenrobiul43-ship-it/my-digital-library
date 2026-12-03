@@ -1,0 +1,27 @@
+# My Digital Library by Robiul Hosen
+
+> A free digital library of Bengali and world books — search, read and legally download books for free. A World of Knowledge, One Library.
+
+- Website: https://hosenrobiul43-ship-it.github.io/my-digital-library/
+- Sitemap: https://hosenrobiul43-ship-it.github.io/my-digital-library/sitemap.xml
+- About: https://hosenrobiul43-ship-it.github.io/my-digital-library/#/about
+
+## The collection
+
+- 27,918 books in total: 27,234 Bengali, 357 Arabic, 230 Urdu, 97 English.
+- All books are free to read and download; there are no prices.
+- Sources include the Internet Archive (public-domain and freely available books) and other free sources. Copyrighted books are not hosted.
+- Largest categories: Literature, Islamic Studies, Religion & Philosophy, World History, Bangladesh Studies, Science, Education, Poetry, Novels and Short Stories.
+- The most popular book is তাফসীরে জালালাইন (Tafsir-e Jalalain) by জালালুদ্দিন আল-মাহাল্লি ও জালালুদ্দিন আস-সুয়ুতি.
+- Book pages include the title, author, category, language and a download link, in Bengali where the book is Bengali.
+
+## For readers
+
+- Search books by title or author in Bengali or English.
+- Browse by category, language and Top Books.
+- Visitors can leave reviews on book pages.
+
+## About the library
+
+- Founded and edited by Robiul Hosen, a BSS (Hons.) Political Science student at Chittagong College and an instructor at Propel Coaching Center, Chattogram, Bangladesh.
+- Contact via the library website footer (email, Facebook page, GitHub).

@@ -201,6 +201,9 @@
     "book.read": { bn: "অনলাইনে পড়ুন ↗", en: "Read Online ↗" },
     "book.buy": { bn: "কিনুন ↗", en: "Buy ↗" },
     "book.source": { bn: "মূল উৎস দেখুন ↗", en: "View Original Source ↗" },
+    "reader.open": { bn: "পড়ুন", en: "Read" },
+    "reader.aria": { bn: "বই পড়ার পাতা", en: "Book reader" },
+    "reader.epub": { bn: "এই বইটি EPUB ফরম্যাটে আছে — ব্রাউজারে সরাসরি পড়া যায় না। উপরের ডাউনলোড বোতাম থেকে ফাইলটি নামিয়ে EPUB রিডার অ্যাপে পড়ুন।", en: "This book is in EPUB format — browsers cannot show it directly. Download the file with the download button above and read it in an EPUB reader app." },
     "book.share": { bn: "শেয়ার করুন ↗", en: "Share ↗" },
     "book.favOn": { bn: "★ পছন্দের বইয়ে আছে", en: "★ Saved" },
     "book.favOff": { bn: "☆ পছন্দের বইয়ে রাখুন", en: "☆ Save This Book" },
@@ -648,8 +651,63 @@
     coverViewer.hidden = true;
     document.body.style.overflow = "";
   }
+
+  /* ---------- in-site book reader ----------
+     Detail page only: "পড়ুন" opens the book inside the site in a
+     fullscreen overlay — no trip to archive.org. The iframe loads the
+     direct downloadUrl (never the Worker URL: the Worker answers with
+     Content-Disposition: attachment, so it downloads instead of
+     showing). PDF and TXT render inline in browsers; EPUB cannot, so
+     it shows a message with the download button instead.
+     Close: ✕ button or Esc. */
+  var readerViewer = null;
+  function openReader(b) {
+    if (!b || !b.downloadUrl) return;
+    if (!readerViewer) {
+      readerViewer = document.createElement("div");
+      readerViewer.className = "reader-viewer";
+      readerViewer.id = "readerViewer";
+      readerViewer.hidden = true;
+      readerViewer.innerHTML = '<div class="reader-bar" role="dialog" aria-modal="true" aria-label="' + t("reader.aria") + '">' +
+        '<span class="reader-title"></span>' +
+        '<a class="btn btn-primary reader-dl" download></a>' +
+        '<button class="btn btn-ghost reader-close" type="button">' + t("cover.close") + '</button></div>' +
+        '<iframe class="reader-frame" title=""></iframe>' +
+        '<p class="reader-msg" hidden></p>';
+      document.body.appendChild(readerViewer);
+      readerViewer.querySelector(".reader-close").addEventListener("click", closeReader);
+    }
+    var title = b.title || "";
+    readerViewer.querySelector(".reader-title").textContent = title;
+    var dl = readerViewer.querySelector(".reader-dl");
+    dl.href = dlUrl(b);
+    dl.textContent = dlLabel(b);
+    var frame = readerViewer.querySelector(".reader-frame");
+    var msg = readerViewer.querySelector(".reader-msg");
+    frame.title = title + " — " + t("reader.aria");
+    if (b.downloadFormat === "EPUB") {
+      frame.hidden = true;
+      frame.removeAttribute("src");
+      msg.hidden = false;
+      msg.textContent = t("reader.epub");
+    } else {
+      msg.hidden = true;
+      frame.hidden = false;
+      frame.src = b.downloadUrl;
+    }
+    readerViewer.hidden = false;
+    document.body.style.overflow = "hidden";
+  }
+  function closeReader() {
+    if (!readerViewer) return;
+    var frame = readerViewer.querySelector(".reader-frame");
+    if (frame) frame.removeAttribute("src");
+    readerViewer.hidden = true;
+    document.body.style.overflow = "";
+  }
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && coverViewer && !coverViewer.hidden) { closeCover(); return; }
+    if (e.key === "Escape" && readerViewer && !readerViewer.hidden) { closeReader(); return; }
     if ((e.key === "Enter" || e.key === " ") && e.target.closest && e.target.closest("[data-cover-view]")) {
       e.preventDefault();
       var cv = e.target.closest("[data-cover-view]");
@@ -1521,7 +1579,9 @@
       [t("row.pages"), b.pageCount ? fmt(b.pageCount) + t("row.pagesUnit") : NA],
       [t("row.edition"), esc(b.edition) || NA],
       [t("row.source"), esc(b.source) || NA],
-      [t("row.read"), linkOrNA(b.readUrl, t("row.readLabel"))],
+      [t("row.read"), b.downloadUrl
+        ? '<button class="btn btn-navy btn-sm" id="readRowBtn" type="button">' + t("reader.open") + "</button>"
+        : linkOrNA(b.readUrl, t("row.readLabel"))],
       [t("row.download"), b.downloadUrl ? linkOrNA(b.downloadUrl, t("row.dlLabel")) : t("row.dlNone")],
       [t("row.buy"), b.buyLink ? linkOrNA(b.buyLink, t("row.buyLabel")) : NA],
       [t("row.copyright"), b.copyright === "public-domain" ? t("row.copyrightPd") : NA],
@@ -1543,14 +1603,17 @@
         return "<dt>" + esc(r[0]) + "</dt><dd>" + r[1] + "</dd>";
       }).join("") + "</dl>" +
       '<div class="actions">' +
-      '<a class="btn btn-navy" href="' + esc(b.readUrl) + '" target="_blank" rel="noopener">' + t("book.read") + '</a>' +
+      (b.downloadUrl
+        ? '<button class="btn btn-navy" id="readBtn" type="button">' + t("reader.open") + "</button>"
+        : (b.availability === "buy-only"
+          ? ""
+          : '<a class="btn btn-navy" href="' + esc(b.readUrl) + '" target="_blank" rel="noopener">' + t("book.read") + "</a>")) +
       (b.downloadUrl
         ? '<a class="btn btn-primary" href="' + esc(dlUrl(b)) + '" download>' + esc(dlLabel(b)) + "</a>"
         : "") +
       (b.buyLink
         ? '<a class="btn btn-primary" href="' + esc(b.buyLink) + '" target="_blank" rel="noopener">' + t("book.buy") + '</a>'
         : "") +
-      '<a class="btn btn-ghost" href="' + esc(b.readUrl) + '" target="_blank" rel="noopener">' + t("book.source") + '</a>' +
       '<button class="btn btn-ghost" id="shareBtn" type="button">' + t("book.share") + '</button>' +
       '<button class="btn btn-ghost" id="favBtn" data-fav="' + esc(b.id) + '" type="button">' + (isFav(b.id) ? t("book.favOn") : t("book.favOff")) + "</button>" +
       "</div>" +
@@ -1565,6 +1628,10 @@
       seriesHtml + "</div>";
     view.innerHTML = h;
     document.getElementById("backBtn").addEventListener("click", function () { history.back(); });
+    var readBtn = document.getElementById("readBtn");
+    if (readBtn) readBtn.addEventListener("click", function () { openReader(b); });
+    var readRowBtn = document.getElementById("readRowBtn");
+    if (readRowBtn) readRowBtn.addEventListener("click", function () { openReader(b); });
     var dShareBtn = document.getElementById("shareBtn");
     if (dShareBtn) dShareBtn.addEventListener("click", function () {
       doShare(b.title, "ডিজিটাল লাইব্রেরি বাই রবিউল হোসেন — " + (b.author || ""), bookUrl(b), document.querySelector(".share-panel"));
