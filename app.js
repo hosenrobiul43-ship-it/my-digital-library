@@ -1135,8 +1135,19 @@
     if (state.language) list = list.filter(function (b) { return b.language === state.language; });
     if (state.year) list = list.filter(function (b) { return String(b.year || "") === String(state.year); });
     var s = state.sort;
+    /* Default all-books view only (no search, no filter, sort A–Z): put
+       Bengali books first, so page 1 is readable for Bangla readers.
+       The A–Z order inside each language group is unchanged, and every
+       filtered, searched or explicitly sorted view keeps its current order. */
+    var defaultView = !q && !state.title && !state.author && !state.category && !state.language && !state.year && s === "az";
     list.sort(function (a, b) {
-      if (s === "az") return (a.title || "").localeCompare(b.title || "", "bn");
+      if (s === "az") {
+        if (defaultView) {
+          var ab = a.language === "Bengali" ? 0 : 1, bb = b.language === "Bengali" ? 0 : 1;
+          if (ab !== bb) return ab - bb;
+        }
+        return (a.title || "").localeCompare(b.title || "", "bn");
+      }
       if (s === "za") return (b.title || "").localeCompare(a.title || "", "bn");
       if (s === "newest") return (b.year || 0) - (a.year || 0) || (b.addedOrder - a.addedOrder);
       if (s === "oldest") return (a.year || 99999) - (b.year || 99999) || (a.addedOrder - b.addedOrder);
@@ -1760,7 +1771,7 @@
   /* ---------- router ---------- */
   function route() {
     var hash = location.hash || "#/";
-    var parts = hash.replace(/^#\/?/, "").split("/");
+    var parts = hash.replace(/^#\/?/, "").split("?")[0].split("/");
     var page = parts[0] || "";
     document.querySelectorAll("[data-nav]").forEach(function (a) {
       a.classList.toggle("active", a.getAttribute("data-nav") === (page === "" ? "home" : page));
