@@ -8,7 +8,7 @@
 
 ## The collection
 
-- 27,918 books in total: 27,234 Bengali, 357 Arabic, 230 Urdu, 97 English.
+- 27,949 books in total: 27,243 Bengali, 357 Arabic, 246 Urdu, 97 English, 6 Persian.
 - All books are free to read and download; there are no prices.
 - Sources include the Internet Archive (public-domain and freely available books) and other free sources. Copyrighted books are not hosted.
 - Largest categories: Literature, Islamic Studies, Religion & Philosophy, World History, Bangladesh Studies, Science, Education, Poetry, Novels and Short Stories.
