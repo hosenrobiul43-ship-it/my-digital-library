@@ -384,6 +384,32 @@
   function topRankOf(b) {
     return (b.topRank && !isNoSuggest(b)) ? b.topRank : 999;
   }
+  /* Books with no downloadable file (read-online only) plus the buy-only
+     listing. The slim search index carries no downloadUrl/availability,
+     so the ids live here: 20 read-online + 1 buy-only, checked against
+     the catalog chunks 2026-12-09. Update this list when a no-download
+     or buy-only book is added/removed. If a record ever carries
+     downloadUrl/availability (full chunk record), that wins. */
+  var NO_DOWNLOAD = {
+    "ia-filmcamera": 1, "ia-20260419_20260419_1333": 1,
+    "ia-seerah_books_collection": 1, "ia-AcroRd32_20180212_1342": 1,
+    "ia-pdf_20231015": 1, "ia-Kids00001.pdf": 1, "ia-02_20210106_202101": 1,
+    "ia-httpstarwij.agencyd8a7d981d8b6d984-d8b4d8b1d983d8a9-d8aad": 1,
+    "ia-20260101_20260101_1856": 1, "ia-screenshot-2020-10-23": 1,
+    "ia-8_20230513_202305": 1, "ia-Tarbyah00001.pdf": 1,
+    "ia-SufiismmuslimMysticism": 1, "ia-gov.uscourts.casb.433606": 1,
+    "ia-gov.uscourts.cafc.14-5033": 1, "ia-anywhere-on-the-silk-road": 1,
+    "ia-20220328_20220328_0414": 1,
+    "ia-documentfromg.haiderakhondusmani": 1,
+    "ia-1660820949221-2-amliyat-books-pdf": 1, "buy-ami-poddoja": 1,
+    "ia-bd_audit_20261118_145712_no_nam_1794992269359_0_p1_9oa4": 1
+  };
+  function hasDownload(b) {
+    if (!b) return false;
+    if (b.downloadUrl) return true;
+    if (b.availability) return b.availability === "free-download";
+    return !NO_DOWNLOAD[b.id];
+  }
   function byId(id) { return BOOKS.find(function (b) { return b.id === id; }); }
 
   /* ---------- direct download via the Cloudflare Worker ----------
@@ -1157,11 +1183,16 @@
       if (s === "category") return (a.category || "").localeCompare(b.category || "", "bn");
       return 0;
     });
-    // Best matches first when searching: direct hits, then Roman (Banglish)
-    // hits, then loose skeleton hits (best coverage first). sort() is
-    // stable, so the chosen order (A-Z, top-ranked, ...) is kept inside
-    // each group.
-    if (q) list.sort(function (a, b) { return (a._m || 0) - (b._m || 0) || (b._c || 0) - (a._c || 0); });
+    // Searching: books that are actually in stock (downloadable file)
+    // first, then read-online/buy-only; inside each group, best matches
+    // first (direct hits, then Roman/Banglish hits, then loose skeleton
+    // hits by coverage). sort() is stable, so the chosen order (A-Z,
+    // top-ranked, ...) is kept inside each group. Browse/sort views
+    // without a search keep their order untouched.
+    if (q || state.title || state.author) list.sort(function (a, b) {
+      var ad = hasDownload(a) ? 0 : 1, bd = hasDownload(b) ? 0 : 1;
+      return ad - bd || (a._m || 0) - (b._m || 0) || (b._c || 0) - (a._c || 0);
+    });
     return list;
   }
 
