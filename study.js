@@ -128,10 +128,14 @@
       var db = fsdb();
       if (!db) return;
       var jobs = [
-        db.collection("study_materials").get().then(function (snap) {
-          remoteItems = [];
-          snap.forEach(function (d) { var v = d.data(); v.id = d.id; remoteItems.push(v); });
-        }).catch(function () { remoteItems = null; }),
+        /* Public query: published only, so Firestore rules can keep
+           drafts/scheduled items private. Admin loads everything
+           separately in ensureAdminData(). */
+        db.collection("study_materials").where("status", "==", "published").get()
+          .then(function (snap) {
+            remoteItems = [];
+            snap.forEach(function (d) { var v = d.data(); v.id = d.id; remoteItems.push(v); });
+          }).catch(function () { remoteItems = null; }),
         db.collection("study_counters").get().then(function (snap) {
           snap.forEach(function (d) { counters[d.id] = d.data() || {}; });
         }).catch(function () {})
@@ -704,6 +708,18 @@
     return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-")
       .replace(/^-+|-+$/g, "").slice(0, 60) || ("item-" + Date.now());
   }
+  var adminLoaded = false;
+  function ensureAdminData() {
+    var db = fsdb();
+    if (adminLoaded || !db) return Promise.resolve();
+    return db.collection("study_materials").get().then(function (snap) {
+      var map = {};
+      (remoteItems || []).forEach(function (it) { map[it.id] = it; });
+      snap.forEach(function (d) { var v = d.data(); v.id = d.id; map[d.id] = v; });
+      remoteItems = Object.keys(map).map(function (k) { return map[k]; });
+      adminLoaded = true;
+    }).catch(function () {});
+  }
   function adminGate(cb) {
     var auth = fsa();
     var bn = lang() !== "en";
@@ -742,7 +758,7 @@
           "</p></div>";
         return;
       }
-      cb(user);
+      ensureAdminData().then(function () { cb(user); });
     });
   }
   function rulesHint() {
@@ -819,8 +835,10 @@
             if (!confirm(bn ? "এই উপকরণটি মুছে ফেলবেন?" : "Delete this material?")) return;
             if (!db) { msg.className = "sm-msg err"; msg.textContent = rulesHint(); return; }
             db.collection("study_materials").doc(id)
-              .set({ id: id, deleted: true, status: "draft" }, { merge: true })
-              .then(function () { loadPromise = null; remoteItems = null; return load(); })
+              /* Tombstone stays status=published so the public query
+                 returns it and isPublic() hides the seed original. */
+              .set({ id: id, deleted: true, status: "published" }, { merge: true })
+              .then(function () { loadPromise = null; remoteItems = null; adminLoaded = false; return load(); })
               .then(function () { renderAdmin(); })
               .catch(function () { msg.className = "sm-msg err"; msg.textContent = rulesHint(); });
           });
@@ -848,7 +866,7 @@
                 return db.collection("study_submissions").doc(sid)
                   .update({ status: "approved" });
               })
-              .then(function () { loadPromise = null; remoteItems = null; return load(); })
+              .then(function () { loadPromise = null; remoteItems = null; adminLoaded = false; return load(); })
               .then(function () { renderAdmin(); })
               .catch(function () { msg.className = "sm-msg err"; msg.textContent = rulesHint(); });
           });
@@ -1046,7 +1064,7 @@
         msg.className = "sm-msg";
         msg.textContent = t("loading");
         db.collection("study_materials").doc(docId).set(doc).then(function () {
-          loadPromise = null; remoteItems = null;
+          loadPromise = null; remoteItems = null; adminLoaded = false;
           return load();
         }).then(function () {
           location.hash = "#/study/admin";
