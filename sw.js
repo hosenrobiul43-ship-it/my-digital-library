@@ -3,12 +3,15 @@
 // offline for the app shell. The light book index (data/index.json) is
 // stale-while-revalidate; detail chunks (data/chunks/*.json) are cached
 // on first use so repeat visits open fast on mobile data.
-const CACHE = "mdl-shell-v10";
+const CACHE = "mdl-shell-v11";
 const SHELL = [
   "./",
   "index.html",
   "style.css",
   "app.js",
+  "study.css",
+  "study.js",
+  "data/study-seed.json",
   "manifest.json",
   "logo.webp",
   "icon-192.png",
@@ -37,7 +40,8 @@ self.addEventListener("fetch", (event) => {
   }
   // Book data: stale-while-revalidate — show the saved copy instantly,
   // refresh it in the background, so repeat visits open fast on mobile data.
-  if (url.pathname.endsWith("index.json") || url.pathname.includes("/data/chunks/")) {
+  if (url.pathname.endsWith("index.json") || url.pathname.includes("/data/chunks/") ||
+      url.pathname.endsWith("study-seed.json")) {
     event.respondWith(
       caches.open(CACHE).then((cache) =>
         cache.match(event.request).then((cached) => {

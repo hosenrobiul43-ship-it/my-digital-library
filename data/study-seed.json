@@ -1,0 +1,1492 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "slug": "all",
+   "bn": "সব উপকরণ",
+   "en": "All Materials",
+   "icon": "📚"
+  },
+  {
+   "slug": "pdf",
+   "bn": "পিডিএফ উপকরণ",
+   "en": "PDF Materials",
+   "icon": "📄"
+  },
+  {
+   "slug": "articles",
+   "bn": "এক পৃষ্ঠার লেখা",
+   "en": "Single Page Articles",
+   "icon": "✍️"
+  },
+  {
+   "slug": "class-notes",
+   "bn": "ক্লাস নোট",
+   "en": "Class Notes",
+   "icon": "📝"
+  },
+  {
+   "slug": "assignments",
+   "bn": "অ্যাসাইনমেন্ট",
+   "en": "Assignments",
+   "icon": "🗂️"
+  },
+  {
+   "slug": "prev-questions",
+   "bn": "বিগত বছরের প্রশ্ন",
+   "en": "Previous Year Questions",
+   "icon": "🕘"
+  },
+  {
+   "slug": "exam-suggestions",
+   "bn": "পরীক্ষার সাজেশন",
+   "en": "Exam Suggestions",
+   "icon": "🎯"
+  },
+  {
+   "slug": "question-banks",
+   "bn": "প্রশ্ন ব্যাংক",
+   "en": "Question Banks",
+   "icon": "❓"
+  },
+  {
+   "slug": "academic",
+   "bn": "একাডেমিক রিসোর্স",
+   "en": "Academic Resources",
+   "icon": "🎓"
+  },
+  {
+   "slug": "ssc-hsc",
+   "bn": "এসএসসি ও এইচএসসি",
+   "en": "SSC & HSC",
+   "icon": "🏫"
+  },
+  {
+   "slug": "honours-degree",
+   "bn": "অনার্স ও ডিগ্রি",
+   "en": "Honours & Degree",
+   "icon": "🏛️"
+  },
+  {
+   "slug": "admission",
+   "bn": "বিশ্ববিদ্যালয় ভর্তি",
+   "en": "University Admission",
+   "icon": "🚪"
+  },
+  {
+   "slug": "job-bcs",
+   "bn": "চাকরি ও বিসিএস",
+   "en": "Job & BCS Preparation",
+   "icon": "💼"
+  },
+  {
+   "slug": "english-learning",
+   "bn": "ইংরেজি শেখা",
+   "en": "English Learning",
+   "icon": "🔤"
+  },
+  {
+   "slug": "other",
+   "bn": "অন্যান্য শিক্ষা উপকরণ",
+   "en": "Other Educational Resources",
+   "icon": "🧩"
+  }
+ ],
+ "collections": [
+  {
+   "id": "class6-english-paragraphs",
+   "titleEn": "Class 6 English Paragraphs",
+   "titleBn": "ষষ্ঠ শ্রেণির ইংরেজি প্যারাগ্রাফ",
+   "descEn": "Paragraph writing for Class 6 annual examination.",
+   "descBn": "ষষ্ঠ শ্রেণির বার্ষিক পরীক্ষার জন্য প্যারাগ্রাফ লেখা।",
+   "itemIds": [
+    "c6-a-journey-by-train",
+    "c6-duties-of-a-student",
+    "c6-seasons-of-bangladesh"
+   ]
+  },
+  {
+   "id": "class5-bangla-writing",
+   "titleEn": "Class 5 Bangla Writing",
+   "titleBn": "পঞ্চম শ্রেণির বাংলা লেখা",
+   "descEn": "Applications, letters and compositions for Class 5.",
+   "descBn": "পঞ্চম শ্রেণির আবেদনপত্র, চিঠি ও রচনা।",
+   "itemIds": [
+    "c5-abedon-chuti-4th",
+    "c5-abedon-football",
+    "c5-chithi-buddhijibi",
+    "c5-rochona-posha-prani",
+    "c5-rochona-kutir-shilpo",
+    "c5-rochona-smoronio"
+   ]
+  },
+  {
+   "id": "class7-english-writing",
+   "titleEn": "Class 7 English Writing (Annual Exam 2026)",
+   "titleBn": "সপ্তম শ্রেণির ইংরেজি লেখা (বার্ষিক পরীক্ষা ২০২৬)",
+   "descEn": "Letters, e-mails, compositions, stories, paragraphs and dialogues.",
+   "descBn": "চিঠি, ই-মেইল, রচনা, গল্প, প্যারাগ্রাফ ও সংলাপ।",
+   "itemIds": [
+    "c7-letter-games-sports",
+    "c7-application-free-studentship",
+    "c7-letter-regular-study",
+    "c7-email-bad-habits",
+    "c7-email-winter-vacation",
+    "c7-email-picnic",
+    "c7-comp-reading-newspaper",
+    "c7-comp-game-you-like",
+    "c7-comp-discipline",
+    "c7-story-play-death",
+    "c7-story-two-rats",
+    "c7-story-abdul-kader-zillani",
+    "c7-story-grasp-all",
+    "c7-para-global-warming",
+    "c7-para-favourite-sportsman",
+    "c7-para-travelling",
+    "c7-para-good-teacher",
+    "c7-dialogue-sports-day",
+    "c7-dialogue-mobile-phone",
+    "c7-dialogue-climate-change",
+    "c7-dialogue-physical-exercise"
+   ]
+  },
+  {
+   "id": "class7-ict-exam-pack",
+   "titleEn": "Class 7 ICT Exam Pack",
+   "titleBn": "সপ্তম শ্রেণির ICT পরীক্ষার প্যাক",
+   "descEn": "Question paper, answer key and online MCQ practice.",
+   "descBn": "প্রশ্নপত্র, উত্তরপত্র ও অনলাইন MCQ অনুশীলন।",
+   "itemIds": [
+    "c7-ict-exam-paper-2026",
+    "c7-ict-answer-key-2026",
+    "c7-ict-mcq-practice"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "c6-a-journey-by-train",
+   "title": "A Journey by Train",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 6",
+    "english writing"
+   ],
+   "excerpt": "A journey by train is very enjoyable and interesting. Last year, I made a journey by train from Chattogram to Dhaka with my family. I went…",
+   "bodyHtml": "<p>A journey by train is very enjoyable and interesting. Last year, I made a journey by train from Chattogram to Dhaka with my family. I went to the railway station early in the morning. The station was very crowded with passengers. Some people were buying tickets, and some were waiting for their trains. I also bought a ticket and got into the train. I found a seat near the window. After some time, the train started moving slowly. Gradually, it gained speed.</p>\n<p>I looked outside through the window and enjoyed the beautiful natural scenery. I saw green fields, rivers, canals, hills and small villages. Farmers were working in the fields, and children were playing. The weather was very pleasant. Inside the train, some passengers were talking, some were reading newspapers, and some were sleeping. Hawkers were selling tea, snacks and cold drinks. The train stopped at different stations on the way. Many passengers got on and got down.</p>\n<p>The journey was very smooth and comfortable. There was no traffic jam on the railway track. I enjoyed the whole journey very much. At noon, we reached Dhaka safely. I got down from the train with a happy mind. It was really a memorable and enjoyable journey in my life. I will never forget this experience.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": true,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c6-duties-of-a-student",
+   "title": "Duties of a Student",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 6",
+    "english writing"
+   ],
+   "excerpt": "A student has many duties in life. A student is the future of a nation. So, he must be very sincere and responsible in his life. The main…",
+   "bodyHtml": "<p>A student has many duties in life. A student is the future of a nation. So, he must be very sincere and responsible in his life. The main duty of a student is to study regularly and seriously. He should attend his classes on time and listen to his teachers carefully. He should complete his homework and lessons properly every day.</p>\n<p>A student should always obey his parents and teachers. He must follow discipline both at school and at home. He should avoid bad company and bad habits. He should always speak the truth and behave politely with everyone. A student should respect his elders and love his younger ones.</p>\n<p>A student should take care of his health. He should eat healthy food and do physical exercise regularly. He should keep both body and mind fresh. Besides studies, a student should take part in games, sports and cultural activities. These activities help to build his personality and confidence.</p>\n<p>A good student is always helpful, honest and disciplined. He helps his classmates when needed. He prepares himself to become a good citizen of the country. A student should also love his country and work for its development in future. By performing all his duties properly, a student can become successful in life and bring pride to his family and nation.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c6-seasons-of-bangladesh",
+   "title": "Seasons of Bangladesh",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 6",
+    "english writing"
+   ],
+   "excerpt": "Bangladesh is a land of six seasons. The six seasons are summer, rainy season, autumn, late autumn, winter and spring. Each season lasts…",
+   "bodyHtml": "<p>Bangladesh is a land of six seasons. The six seasons are summer, rainy season, autumn, late autumn, winter and spring. Each season lasts for about two months. Every season has its own beauty, features and importance.</p>\n<p>Summer is the hottest season in Bangladesh. The temperature becomes very high and people feel very uncomfortable. Many kinds of fruits like mango, jackfruit and litchi grow in this season. After summer comes the rainy season. During this season, there is heavy rainfall everywhere. Rivers, canals and ponds become full of water. Sometimes floods occur in many areas and create problems for people.</p>\n<p>Autumn comes after the rainy season. The sky looks clear and beautiful in this season. Then comes late autumn. The weather becomes calm, dry and pleasant. Winter is the coldest season in Bangladesh. People wear warm clothes to protect themselves from cold. Morning fog is a very common scene in winter. Life becomes a little slow in this season.</p>\n<p>Finally comes spring, the most beautiful season of all. Nature looks fresh and colorful in spring. Flowers bloom everywhere and trees get new leaves. Birds sing sweet songs in the morning. Farmers become happy as crops grow well. Every season plays an important role in our life. Bangladesh is truly blessed with the beauty of six seasons.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-abedon-chuti-4th",
+   "title": "আবেদনপত্র: ৪র্থ ঘণ্টার পর ছুটি চেয়ে প্রধান শিক্ষকের নিকট আবেদন",
+   "type": "article",
+   "categories": [
+    "articles"
+   ],
+   "level": "Class 5",
+   "subject": "বাংলা",
+   "tags": [
+    "আবেদনপত্র",
+    "class 5",
+    "বাংলা লেখা"
+   ],
+   "excerpt": "বিনীত নিবেদন এই যে, আমি আপনার বিদ্যালয়ের পঞ্চম শ্রেণির একজন নিয়মিত শিক্ষার্থী। আজ বিদ্যালয়ে আসার পর থেকেই আমার শরীর খুব খারাপ লাগছে। আমার…",
+   "bodyHtml": "<p>তারিখ: ১৩ জুলাই, ২০২৬</p>\n<p>বরাবর</p>\n<p>প্রধান শিক্ষক,</p>\n<p>বরকল সরকার প্রাথমিক বিদ্যালয়,</p>\n<p>চন্দনাইশ, চট্টগ্রাম।</p>\n<p>বিষয়: ৪র্থ ঘণ্টার পর ছুটির আবেদন।</p>\n<p>জনাব,</p>\n<p>বিনীত নিবেদন এই যে, আমি আপনার বিদ্যালয়ের পঞ্চম শ্রেণির একজন নিয়মিত শিক্ষার্থী। আজ বিদ্যালয়ে আসার পর থেকেই আমার শরীর খুব খারাপ লাগছে। আমার প্রচণ্ড মাথাব্যথা ও হালকা জ্বর হয়েছে। এ অবস্থায় আমার পক্ষে বাকি ক্লাসগুলো করা সম্ভব নয়।</p>\n<p>অতএব, মহোদয়ের নিকট আমার বিনীত প্রার্থনা, আমার শারীরিক অসুস্থতার কথা বিবেচনা করে আমাকে ৪র্থ ঘণ্টার পর ছুটি দেওয়ার অনুগ্রহ করলে চিরকৃতজ্ঞ থাকব।</p>\n<p>বিনীত নিবেদক,</p>\n<p>আপনার অনুগত শিক্ষার্থী,</p>\n<p>জাহিয়া</p>\n<p>শ্রেণি: পঞ্চম</p>\n<p>রোল: ............</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-abedon-football",
+   "title": "আবেদনপত্র: আন্তঃবিদ্যালয় ফুটবল খেলা উপভোগের জন্য ছুটির আবেদন",
+   "type": "article",
+   "categories": [
+    "articles"
+   ],
+   "level": "Class 5",
+   "subject": "বাংলা",
+   "tags": [
+    "আবেদনপত্র",
+    "class 5",
+    "বাংলা লেখা"
+   ],
+   "excerpt": "বিনীত নিবেদন এই যে, আমরা আপনার বিদ্যালয়ের পঞ্চম শ্রেণির শিক্ষার্থী। আজ আমাদের বিদ্যালয়ের মাঠে একটি আন্তঃবিদ্যালয় ফুটবল খেলা অনুষ্ঠিত হবে।…",
+   "bodyHtml": "<p>তারিখ: ১৩ জুলাই, ২০২৬</p>\n<p>বরাবর</p>\n<p>প্রধান শিক্ষক,</p>\n<p>বরকল সরকারি প্রাথমিক বিদ্যালয়,</p>\n<p>চন্দনাইশ, চট্টগ্রাম।</p>\n<p>বিষয়: আন্তঃবিদ্যালয় ফুটবল খেলা উপভোগের জন্য ছুটির আবেদন।</p>\n<p>জনাব,</p>\n<p>বিনীত নিবেদন এই যে, আমরা আপনার বিদ্যালয়ের পঞ্চম শ্রেণির শিক্ষার্থী। আজ আমাদের বিদ্যালয়ের মাঠে একটি আন্তঃবিদ্যালয় ফুটবল খেলা অনুষ্ঠিত হবে। খেলাটি উপভোগ করা এবং খেলোয়াড়দের উৎসাহ দেওয়ার জন্য আমরা সবাই অত্যন্ত আগ্রহী।</p>\n<p>অতএব, মহোদয়ের নিকট আমাদের বিনীত প্রার্থনা, আমাদের আগ্রহের কথা বিবেচনা করে আজ ৪র্থ ঘণ্টার পর ছুটি মঞ্জুর করলে আমরা আপনার নিকট চিরকৃতজ্ঞ থাকব।</p>\n<p>নিবেদক</p>\n<p>আপনার অনুগত,</p>\n<p>পঞ্চম শ্রেণির শিক্ষার্থীবৃন্দের পক্ষে</p>\n<p>জাহিয়া</p>\n<p>রোল: ............</p>\n<p>শাখা: ............</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-chithi-buddhijibi",
+   "title": "চিঠি: শহীদ বুদ্ধিজীবী দিবস উদযাপনের প্রস্তুতি জানিয়ে বন্ধুর কাছে চিঠি",
+   "type": "article",
+   "categories": [
+    "articles"
+   ],
+   "level": "Class 5",
+   "subject": "বাংলা",
+   "tags": [
+    "চিঠি",
+    "class 5",
+    "বাংলা লেখা"
+   ],
+   "excerpt": "আগামী ১৪ ডিসেম্বর শহীদ বুদ্ধিজীবী দিবস। এ উপলক্ষে আমাদের বিদ্যালয়ে নানা ধরনের প্রস্তুতি চলছে। তাই তোমাকে এই চিঠি…",
+   "bodyHtml": "<p>১০ জুলাই, ২০২৬</p>\n<p>বরমা, চন্দনাইশ</p>\n<p>প্রিয় বান্ধবী,</p>\n<p>আশা করি তুমি ভালো আছ। আমিও আল্লাহর রহমতে ভালো আছি।</p>\n<p>আগামী ১৪ ডিসেম্বর শহীদ বুদ্ধিজীবী দিবস। এ উপলক্ষে আমাদের বিদ্যালয়ে নানা ধরনের প্রস্তুতি চলছে। তাই তোমাকে এই চিঠি লিখছি।</p>\n<p>আমাদের শিক্ষকরা শহীদ বুদ্ধিজীবীদের আত্মত্যাগের কথা আমাদের জানিয়েছেন। বিদ্যালয় প্রাঙ্গণ সুন্দরভাবে সাজানো হচ্ছে। আমরা শহীদ মিনারে ফুল দিয়ে তাঁদের প্রতি শ্রদ্ধা জানাব। এছাড়া চিত্রাঙ্কন, কবিতা আবৃত্তি ও আলোচনা সভার আয়োজন করা হয়েছে। আমি চিত্রাঙ্কন প্রতিযোগিতায় অংশ নেব। দিনটি উপলক্ষে একটি ছোট সাংস্কৃতিক অনুষ্ঠানও অনুষ্ঠিত হবে।</p>\n<p>তোমাদের বিদ্যালয়ে কীভাবে শহীদ বুদ্ধিজীবী দিবস পালন করা হবে, তা আমাকে চিঠি লিখে জানিও।</p>\n<p>আজ আর নয়। তোমার বাবা-মাকে আমার সালাম দিও।</p>\n<p>ইতি</p>\n<p>তোমার প্রিয় বন্ধবী,</p>\n<p>জাহিয়া</p>\n<p>রচনা</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-rochona-posha-prani",
+   "title": "রচনা: পোষা প্রাণী",
+   "type": "article",
+   "categories": [
+    "articles"
+   ],
+   "level": "Class 5",
+   "subject": "বাংলা",
+   "tags": [
+    "রচনা",
+    "class 5",
+    "বাংলা লেখা"
+   ],
+   "excerpt": "ভূমিকা: পোষা প্রাণী মানুষের খুবই প্রিয়। মানুষ শখ করে নানা ধরনের প্রাণী পালন করে। যেমন: গরু, ছাগল, হাঁস, মুরগি, খরগোশ, কুকুর ও বিড়াল। এদের…",
+   "bodyHtml": "<p><strong>ভূমিকা:</strong> পোষা প্রাণী মানুষের খুবই প্রিয়। মানুষ শখ করে নানা ধরনের প্রাণী পালন করে। যেমন: গরু, ছাগল, হাঁস, মুরগি, খরগোশ, কুকুর ও বিড়াল। এদের মধ্যে বিড়াল অন্যতম। বিড়াল একটি গৃহপালিত, স্তন্যপায়ী ও চতুষ্পদ প্রাণী। দেখতে অনেকটা বাঘের মতো হওয়ায় একে &#x27;বাঘের মাসি&#x27; বলা হয়। বিড়াল খুব শান্ত, পরিষ্কার-পরিচ্ছন্ন এবং মানুষের সঙ্গ পছন্দ করে। তাই প্রায় সব দেশেই মানুষ বিড়াল পোষে।</p>\n<p><strong>দৈহিক গঠন:</strong> বিড়ালের শরীর নরম ও ঘন লোমে ঢাকা। এর দুটি চোখ, দুটি কান, একটি নাক, চারটি পা এবং একটি লেজ আছে। এর দাঁত ও নখ খুব ধারালো। পায়ের নিচে নরম মাংসের প্যাড থাকায় এটি নিঃশব্দে চলাফেরা করতে পারে। বিড়ালের চোখ অন্ধকারেও ভালো দেখতে পারে। তাই এটি রাতে সহজেই শিকার করতে পারে।</p>\n<p><strong>রং ও স্বভাব:</strong> বিড়াল সাদা, কালো, ধূসর, বাদামি, লালসহ নানা রঙের হয়ে থাকে। কিছু বিড়ালের শরীরে একাধিক রঙও দেখা যায়। বিড়াল খুবই চটপটে ও বুদ্ধিমান প্রাণী। এটি খেলাধুলা করতে</p>\n<p>ভালোবাসে এবং সুযোগ পেলে গাছে উঠতেও পারে। খুশি হলে গরগর শব্দ করে এবং ক্ষুধা লাগলে &quot;মিউ মিউ&quot; করে ডাকে।</p>\n<p><strong>খাদ্যাভ্যাস:</strong> বিড়ালের সবচেয়ে প্রিয় খাবার দুধ। এছাড়া মাছ, মাংস, ভাত, ডিম এবং বিভিন্ন ধরনের ছোট প্রাণী ও পোকামাকড়ও খায়। ইঁদুর বিড়ালের অন্যতম প্রিয় শিকার। এ কারণে অনেকেই ঘরের ইঁদুর কমানোর জন্য বিড়াল পালন করেন।</p>\n<p><strong>আবাসস্থল:</strong> বিড়াল সাধারণত মানুষের বাড়িতেই বাস করে। এটি আরামদায়ক ও পরিষ্কার জায়গায় থাকতে ভালোবাসে। বিছানা, চেয়ার কিংবা উষ্ণ স্থানে ঘুমাতে পছন্দ করে। স্ত্রী বিড়াল বছরে কয়েকবার বাচ্চা দেয় এবং নিজের বাচ্চাদের খুব যত্ন করে।</p>\n<p><strong>উপকারিতা:</strong> বিড়াল মানুষের অনেক উপকার করে। এটি ইঁদুর ও ক্ষতিকর পোকামাকড় ধরে ঘরবাড়ি পরিষ্কার রাখতে সাহায্য করে। বিড়াল মানুষের একাকীত্ব দূর করে এবং শিশুদের আনন্দ দেয়। অনেক মানুষ বিড়ালকে পরিবারের সদস্যের মতো ভালোবাসে।</p>\n<p><strong>অপকারিতা:</strong> বিড়াল কখনো কখনো মাছ, মাংস বা দুধ চুরি করে খায়। ঠিকমতো যত্ন না নিলে এটি বিভিন্ন রোগের জীবাণু বহন করতে পারে। তাই বিড়ালকে পরিষ্কার-পরিচ্ছন্ন রাখা এবং নিয়মিত চিকিৎসকের পরামর্শ অনুযায়ী টিকা দেওয়া প্রয়োজন।</p>\n<p><strong>উপসংহার:</strong> বিড়াল মানুষের অত্যন্ত উপকারী ও আদরের পোষা প্রাণী। এর কিছু ছোটখাটো অসুবিধা থাকলেও উপকারই বেশি। তাই আমাদের উচিত বিড়ালের প্রতি দয়া করা, যত্ন নেওয়া এবং কখনো অকারণে কষ্ট না দেওয়া।</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": true,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-rochona-kutir-shilpo",
+   "title": "রচনা: কুটির শিল্প",
+   "type": "article",
+   "categories": [
+    "articles"
+   ],
+   "level": "Class 5",
+   "subject": "বাংলা",
+   "tags": [
+    "রচনা",
+    "class 5",
+    "বাংলা লেখা"
+   ],
+   "excerpt": "ভূমিকা: বাংলাদেশ একটি কৃষিপ্রধান দেশ। আমাদের দেশের অর্থনীতি ও সংস্কৃতিতে কুটির শিল্পের গুরুত্বপূর্ণ ভূমিকা রয়েছে। অল্প মূলধন, পরিবারের…",
+   "bodyHtml": "<p><strong>ভূমিকা:</strong> বাংলাদেশ একটি কৃষিপ্রধান দেশ। আমাদের দেশের অর্থনীতি ও সংস্কৃতিতে কুটির শিল্পের গুরুত্বপূর্ণ ভূমিকা রয়েছে। অল্প মূলধন, পরিবারের সদস্যদের সহযোগিতায় এবং ছোট পরিসরে হাতে তৈরি যে শিল্প গড়ে ওঠে তাকে কুটির শিল্প বলে। এটি আমাদের দেশের একটি প্রাচীন ঐতিহ্য।</p>\n<p><strong>কুটির শিল্পের বৈশিষ্ট্য:</strong> কুটির শিল্প সাধারণত গ্রামের মানুষ নিজের বাড়িতে পরিচালনা করেন। এতে বড় কারখানার প্রয়োজন হয় না। অল্প পুঁজি ও সাধারণ যন্ত্রপাতি ব্যবহার করেই সুন্দর সুন্দর পণ্য তৈরি করা যায়। পরিবারের সদস্যরাই একসঙ্গে কাজ করেন।</p>\n<p><strong>কুটির শিল্পের প্রকারভেদ:</strong> বাংলাদেশে বিভিন্ন ধরনের কুটির শিল্প রয়েছে। এর মধ্যে উল্লেখযোগ্য হলো-তাঁত শিল্প,মৃৎশিল্প ,বাঁশ ও বেত শিল্প .নকশিকাঁথা শিল্প ,পাটজাত শিল্প ,কাঠের শিল্প ,শীতলপাটি শিল্প, মোমবাতি ও সাবান তৈরির শিল্প ।</p>\n<p><strong>কুটির শিল্পের গুরুত্ব:</strong> কুটির শিল্প দেশের অর্থনীতিতে গুরুত্বপূর্ণ ভূমিকা পালন করে। এর মাধ্যমে গ্রামের অনেক বেকার মানুষের কর্মসংস্থান হয়। বিশেষ করে নারীরা ঘরে বসেই আয় করতে পারেন। কুটির শিল্পের পণ্য বিদেশে রপ্তানি করে বৈদেশিক মুদ্রা অর্জন করা যায়। এছাড়া এটি আমাদের ঐতিহ্য ও সংস্কৃতিকে বিশ্বের কাছে পরিচিত করে।</p>\n<p><strong>কুটির শিল্পের সমস্যা:</strong> বর্তমানে কুটির শিল্প নানা সমস্যার সম্মুখীন। পর্যাপ্ত মূলধনের অভাব, আধুনিক যন্ত্রপাতির অভাব, ভালো প্রশিক্ষণের অভাব এবং বাজারজাতকরণের সমস্যা রয়েছে। বিদেশি পণ্যের সঙ্গে প্রতিযোগিতা করাও অনেক সময় কঠিন হয়ে পড়ে।</p>\n<p><strong>কুটির শিল্পের উন্নয়নের উপায়:</strong> সরকারি ও বেসরকারি উদ্যোগে সহজ ঋণের ব্যবস্থা করতে হবে। কারিগরদের প্রশিক্ষণ দিতে হবে। আধুনিক প্রযুক্তির ব্যবহার বাড়াতে হবে। দেশীয় পণ্যের প্রচার ও ব্যবহার বৃদ্ধি করতে হবে। তাহলে কুটির শিল্প আরও সমৃদ্ধ হবে।</p>\n<p><strong>উপসংহার:</strong> কুটির শিল্প আমাদের গর্ব, ঐতিহ্য ও সংস্কৃতির প্রতীক। দেশের অর্থনৈতিক উন্নয়ন এবং বেকারত্ব দূর করতে কুটির শিল্পের বিকল্প নেই। তাই আমাদের সবার উচিত দেশীয় কুটির শিল্পের পণ্য ব্যবহার করা এবং এই শিল্পের উন্নয়নে সহযোগিতা করা।</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-rochona-smoronio",
+   "title": "রচনা: স্মরণীয় যাঁরা, বরণীয় যাঁরা",
+   "type": "article",
+   "categories": [
+    "articles"
+   ],
+   "level": "Class 5",
+   "subject": "বাংলা",
+   "tags": [
+    "রচনা",
+    "class 5",
+    "বাংলা লেখা"
+   ],
+   "excerpt": "ভূমিকা: যাঁরা দেশের জন্য, মানুষের জন্য এবং সমাজের কল্যাণে অসাধারণ অবদান রাখেন, তাঁরা মানুষের হৃদয়ে চিরদিন বেঁচে থাকেন। তাঁদের মহান কাজ ও…",
+   "bodyHtml": "<p><strong>ভূমিকা:</strong> যাঁরা দেশের জন্য, মানুষের জন্য এবং সমাজের কল্যাণে অসাধারণ অবদান রাখেন, তাঁরা মানুষের হৃদয়ে চিরদিন বেঁচে থাকেন। তাঁদের মহান কাজ ও আত্মত্যাগের জন্য আমরা তাঁদের শ্রদ্ধার সঙ্গে স্মরণ করি। তাঁরা আমাদের কাছে স্মরণীয় ও বরণীয়।</p>\n<p><strong>ভাষা শহীদ:</strong> ১৯৫২ সালের ২১ ফেব্রুয়ারি বাংলা ভাষাকে রাষ্ট্রভাষা করার দাবিতে ছাত্র-জনতা আন্দোলন করেন। সে আন্দোলনে সালাম, বরকত, রফিক, জব্বারসহ অনেকেই শহীদ হন। তাঁদের আত্মত্যাগের ফলেই বাংলা ভাষা তার মর্যাদা লাভ করে। আজ ২১ ফেব্রুয়ারি আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে সারা বিশ্বে পালিত হয়।</p>\n<p><strong>মহান মুক্তিযুদ্ধের বীর শহীদ:</strong> ১৯৭১ সালে দীর্ঘ নয় মাস রক্তক্ষয়ী মুক্তিযুদ্ধের মাধ্যমে বাংলাদেশ স্বাধীনতা লাভ করে। প্রায় ৩০ লাখ শহীদ এবং দুই লাখের বেশি মা-বোনের আত্মত্যাগের বিনিময়ে আমরা স্বাধীন দেশ পেয়েছি। তাঁদের সাহস, ত্যাগ ও দেশপ্রেম আমাদের অনুপ্রেরণা দেয়।</p>\n<p><strong>শহীদ বুদ্ধিজীবী:</strong> ১৯৭১ সালের ১৪ ডিসেম্বর দেশের অনেক শিক্ষক, চিকিৎসক, সাংবাদিক, সাহিত্যিক ও অন্যান্য বুদ্ধিজীবীকে হত্যা করা হয়। তাঁদের উদ্দেশ্য ছিল স্বাধীন বাংলাদেশকে মেধাশূন্য করে দেওয়া। আমরা প্রতিবছর ১৪ ডিসেম্বর শহীদ বুদ্ধিজীবী দিবস পালন করে তাঁদের স্মরণ করি।</p>\n<p><strong>অন্যান্য মহান ব্যক্তিত্ব:</strong> আমাদের দেশে ও বিশ্বে অনেক মহান ব্যক্তি জন্মগ্রহণ করেছেন। কবিগুরু রবীন্দ্রনাথ ঠাকুর, জাতীয় কবি কাজী নজরুল ইসলাম, বিজ্ঞানী স্যার জগদীশচন্দ্র বসু, বঙ্গবন্ধু শেখ মুজিবুর রহমান এবং মানবসেবায় নিবেদিত মাদার তেরেসা তাঁদের মধ্যে অন্যতম। তাঁরা তাঁদের কর্মের মাধ্যমে মানুষের হৃদয়ে অমর হয়ে আছেন।</p>\n<p><strong>আমাদের করণীয়:</strong> মহান ব্যক্তিদের জীবন থেকে আমাদের শিক্ষা নিতে হবে। তাঁদের আদর্শ অনুসরণ করে সৎ, দেশপ্রেমিক ও মানবিক মানুষ হিসেবে গড়ে উঠতে হবে। দেশের উন্নয়ন ও মানুষের কল্যাণে কাজ করার চেষ্টা করতে হবে।</p>\n<p><strong>উপসংহার:</strong> স্মরণীয় ও বরণীয় ব্যক্তিরা জাতির গর্ব। তাঁদের অবদান কখনো ভোলার নয়। তাঁদের আদর্শ অনুসরণ করলেই আমরা সুন্দর দেশ ও সমাজ গড়ে তুলতে পারব। তাই তাঁদের প্রতি সবসময় শ্রদ্ধা জানানো এবং তাঁদের মহান কাজ স্মরণ রাখা আমাদের দায়িত্ব।</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-comp-sundarbans",
+   "title": "The Sundarbans (A Field Trip)",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 5",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 5",
+    "english writing"
+   ],
+   "excerpt": "The Sundarbans is a large forest of mangrove trees in Bangladesh. It protects our country in many ways. The strong roots of the mangrove…",
+   "bodyHtml": "<p>The Sundarbans is a large forest of mangrove trees in Bangladesh. It protects our country in many ways. The strong roots of the mangrove trees save the land from the big waves. The roots keep our lands safe from coastal erosion. The Sundarbans is in the southwestern part of Bangladesh. It is located in Khulna, Satkhira and Bagerhat districts. It was declared a World Heritage Site by the United Nations Educational, Scientific and Cultural Organization (UNESCO) in 1997. The Royal Bengal Tiger is the main attraction of this forest. To keep our country safe from natural disasters, we should protect the Sundarbans.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-comp-railway-station",
+   "title": "A Railway Station",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 5",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 5",
+    "english writing"
+   ],
+   "excerpt": "A railway station is a place where trains stop. People get on and get off the trains there. It has one or more platforms for passengers.…",
+   "bodyHtml": "<p>A railway station is a place where trains stop. People get on and get off the trains there. It has one or more platforms for passengers. There is a ticket counter to buy tickets. There are waiting rooms and benches for passengers. A station master looks after the railway station. We can also see porters and railway police there. Many people become busy when a train arrives. Passengers wait for their trains on the platform. A railway station helps people travel from one place to another. We should follow the rules and keep the railway station clean.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-comp-wall-magazine",
+   "title": "A Wall Magazine",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 5",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 5",
+    "english writing"
+   ],
+   "excerpt": "A wall magazine is a magazine displayed on a wall or notice board. It is very common in schools. Students write short stories, poems,…",
+   "bodyHtml": "<p>A wall magazine is a magazine displayed on a wall or notice board. It is very common in schools. Students write short stories, poems, essays, jokes, and riddles for it. They also draw beautiful pictures and decorate the magazine. Teachers help the students prepare the wall magazine. It is usually published every month or on special days. A wall magazine helps students improve their reading and writing skills. It also helps them think creatively and share their ideas with others. Many students enjoy reading the wall magazine during their free time. It makes the school more beautiful, lively, and interesting. It encourages students to take part in different activities. A wall magazine is very useful for both students and teachers.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-comp-english-club",
+   "title": "An English Language Club",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 5",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 5",
+    "english writing"
+   ],
+   "excerpt": "An English Language Club is a club where students learn English in a fun way. It is very popular in many schools. Students practice…",
+   "bodyHtml": "<p>An English Language Club is a club where students learn English in a fun way. It is very popular in many schools. Students practice speaking, reading, writing, and listening in English. They take part in debates, speeches, quizzes, and storytelling. Teachers guide the students in different activities. Students learn new words and correct pronunciation. The club helps students speak English with confidence. It also improves their communication skills. Many students enjoy joining the English Language Club. It makes learning English easy and interesting. The club also encourages teamwork and creativity. An English Language Club is very helpful for every student.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-letter-sundarbans",
+   "title": "Letter to Your Friend about How the Sundarbans Help Us",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 5",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 5",
+    "english writing"
+   ],
+   "excerpt": "At first, take my love. Hope you are well by the grace of Allah. I am also fine by His grace. I am writing to tell you about our amazing…",
+   "bodyHtml": "<p>17 July, 2026</p>\n<p>Barama, Chandanish</p>\n<p>Dear Friend,</p>\n<p>At first, take my love. Hope you are well by the grace of Allah. I am also fine by His grace. I am writing to tell you about our amazing mangrove forest, the Sundarbans. It is in the southwestern part of Bangladesh. It helps us in many ways. The strong roots of the mangrove trees save the land from the big waves. The roots keep our land safe from coastal erosion. It also provides us with useful resources like wood, honey, and fish.</p>\n<p>No more today. Convey my salam to your parents. Take care.</p>\n<p>Your loving friend,</p>\n<p>Jahiya</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-letter-field-trip",
+   "title": "Letter to Your Friend about a Field Trip You Enjoyed",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 5",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 5",
+    "english writing"
+   ],
+   "excerpt": "At first, take my love. Hope you are well by the grace of Allah. I am also fine by His grace. I am writing to tell you about a field trip…",
+   "bodyHtml": "<p>17 July, 2026</p>\n<p>Barama, Chandanish</p>\n<p>Dear Friend,</p>\n<p>At first, take my love. Hope you are well by the grace of Allah. I am also fine by His grace. I am writing to tell you about a field trip that I enjoyed very much. Last week, our school arranged a field trip to the Sundarbans. We travelled by bus and boat. We saw many trees, birds, and animals. We also learned many new things about nature. The trip was enjoyable and educational. I will never forget this wonderful experience.</p>\n<p>No more today. Convey my salam to your parents. Take care.</p>\n<p>Your loving friend,</p>\n<p>Jahiya</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c5-letter-healthy-food",
+   "title": "Letter to Your Cousin about the Benefits of Eating Healthy Foods",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 5",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 5",
+    "english writing"
+   ],
+   "excerpt": "At first, take my love. Hope you are well by the grace of Allah. I am also fine by His grace. I am writing to tell you about the benefits…",
+   "bodyHtml": "<p>17 July, 2026</p>\n<p>Barama, Chandanish</p>\n<p>Dear Cousin,</p>\n<p>At first, take my love. Hope you are well by the grace of Allah. I am also fine by His grace. I am writing to tell you about the benefits of eating healthy foods. Healthy foods keep our body strong and fit. They give us energy to work and study. Fruits, vegetables, milk, eggs, and fish are healthy foods. They help us grow well and protect us from many diseases. We should avoid junk food and soft drinks. We should drink plenty of clean water every day. So, always try to eat healthy foods and stay healthy.</p>\n<p>No more today. Convey my salam to Uncle and Aunt. Take care.</p>\n<p>Your loving cousin,</p>\n<p>Jahiya</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-letter-games-sports",
+   "title": "Letter: Importance of Games and Sports in Our Daily Life",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Dear friend, At first, take my love. I hope you are well by the grace of Allah. I am also well by His grace. Today I am writing to you…",
+   "bodyHtml": "<p>15 August 2026</p>\n<p>Barama,Chandanaish</p>\n<p>Dear friend, At first, take my love. I hope you are well by the grace of Allah. I am also well by His grace. Today I am writing to you about the importance of games and sports in our daily life.</p>\n<p>Games and sports are very important for our body and mind. They keep us physically fit and mentally fresh. They help us grow properly and keep us free from many diseases. They also teach us discipline, patience, cooperation and leadership. Games and sports remove monotony and refresh our minds. They also help us develop the spirit of friendship and teamwork. So, you should take part in outdoor games and sports regularly. But you should never neglect your studies.</p>\n<p>No more today. Take care of yourself and convey my love to our parents.</p>\n<p>Your loving brother, Robiul</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-application-free-studentship",
+   "title": "Application for Full Free Studentship",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "The Headmaster Barakal S.Z. High School Chandanaish,…",
+   "bodyHtml": "<p>Date: 15 August 2026</p>\n<p>To</p>\n<p>The Headmaster Barakal S.Z. High School Chandanaish, Chattogram</p>\n<p>Subject: Prayer for full free studentship.</p>\n<p>Sir, I beg most respectfully to state that I am a student of Class 7 of your school. I am regular and attentive to my studies. I always try to do well in all subjects. But my family is poor. My father is the only earning member of our family. He has to maintain a large family with his small income. So, it is very difficult for him to bear my educational expenses.</p>\n<p>I, therefore, pray and hope that you would kindly grant me a full free studentship and oblige thereby.</p>\n<p>Yours obediently, Robiul Hosen Class: 7 Roll: 05</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-letter-regular-study",
+   "title": "Letter: Advising to Be Regular in Study",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Dear friend, At first, take my love. I hope you are well by the grace of Allah. I am also well by His grace. I have come to know that you…",
+   "bodyHtml": "<p>15 August 2026</p>\n<p>Barama,Chandanaish</p>\n<p>Dear friend, At first, take my love. I hope you are well by the grace of Allah. I am also well by His grace. I have come to know that you are not regular in your studies. So, I am writing to advise you to be regular in your studies.</p>\n<p>Regularity is the key to success. If you study regularly, you can easily understand your lessons and prepare well for the examination. Make a daily routine and follow it properly. Read your lessons attentively and revise them regularly. Do not waste your valuable time watching television, playing games or using a mobile phone unnecessarily. You should also take proper rest and maintain good health.</p>\n<p>I hope you will follow my advice and be regular in your studies. I am sure that you will do well in the examination.</p>\n<p>No more today. Take care of yourself.</p>\n<p>Your loving brother, Robiul</p>\n<p>হেফাজ উদ্দিন: ০১৮৪০-৮৬০১২৭, তকির আেমেদ: ০১৮৫২-৭৭২২২০, এিরাে হোমেন: ০১৬১০-৯৪৫৭৯৯, তাোন্না আক্তার: ০ ১৬০২-৭৭৮১৬০, রকিউল হোমেন: ০ ১৩০৬-৭৪৪৩৮৫</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-email-bad-habits",
+   "title": "E-mail: Advising to Avoid Bad Habits",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "email",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Dear Faysal, At first, take my love. I hope you are well by the grace of Allah. I am also well by His grace. I have come to know that you…",
+   "bodyHtml": "<p>From: hosenrobiul34@gmail.com</p>\n<p>To: faysal@gmail.com</p>\n<p>Subject: Advice to avoid bad habits</p>\n<p>Dear Faysal, At first, take my love. I hope you are well by the grace of Allah. I am also well by His grace. I have come to know that you are becoming interested in some bad habits. So, I am writing this e-mail to advise you to avoid them.</p>\n<p>Bad habits are harmful to our body, mind and future. Smoking, telling lies, wasting time, using mobile phones excessively and mixing with bad friends can ruin a student&#x27;s life. You should always keep yourself busy with good activities. Read books, play games, follow a daily routine and mix with good friends. Always listen to your parents and teachers.</p>\n<p>I hope you will understand the harmful effects of bad habits and avoid them from now on. Best wishes to you.</p>\n<p>Your loving brother, Robiul</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-email-winter-vacation",
+   "title": "E-mail: How You Will Spend Your Winter Vacation",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "email",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Dear Rafi, At first, take my love. I hope you are well by the grace of Allah. I am also well by His grace. Our annual examination will end…",
+   "bodyHtml": "<p>From: hosenrobiul34@gmail.com</p>\n<p>To: rafi@gmail.com</p>\n<p>Subject: My plan for the winter vacation</p>\n<p>Dear Rafi, At first, take my love. I hope you are well by the grace of Allah. I am also well by His grace. Our annual examination will end soon and our winter vacation will begin. I have already made a plan for the vacation.</p>\n<p>At first, I will spend a few days at home with my family. Then I will visit my grandparents&#x27; house with my parents. I will spend time with my cousins and enjoy the beautiful winter morning there. I will also read some storybooks and newspapers during the vacation. Besides, I will play outdoor games with my friends. If possible, I will visit some interesting places with my family.</p>\n<p>I hope I will have a very enjoyable winter vacation. What is your plan? Please let me know.</p>\n<p>No more today. Take care of yourself.</p>\n<p>Your loving friend, Robiul</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-email-picnic",
+   "title": "E-mail: Describing a Picnic You Have Enjoyed",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "email",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Dear Rafi, At first, take my love. I hope you are well by the grace of Allah. I am also well by His grace. Today I am going to tell you…",
+   "bodyHtml": "<p>From: hosenrobiul34@gmail.com</p>\n<p>To: rafi@gmail.com</p>\n<p>Subject: A picnic I have enjoyed</p>\n<p>Dear Rafi, At first, take my love. I hope you are well by the grace of Allah. I am also well by His grace. Today I am going to tell you about a picnic I enjoyed recently.</p>\n<p>Last week, I went on a picnic with some of my classmates and teachers. We chose a beautiful place near a river. We started our journey early in the morning by bus. We reached the place at about 10 a.m. The natural beauty of the place charmed us greatly. We played games, sang songs and took photographs. Then we took our lunch together. After lunch, we walked around the area and enjoyed the beautiful scenery. We returned home in the evening with happy minds.</p>\n<p>It was really a memorable picnic in my life. I enjoyed it very much. No more today. Take care.</p>\n<p>Your loving friend, Robiul</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-comp-reading-newspaper",
+   "title": "Importance of Reading Newspaper",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Newspaper is an important part of our daily life. It is one of the best sources of knowledge and information. A newspaper contains news of…",
+   "bodyHtml": "<p>Newspaper is an important part of our daily life. It is one of the best sources of knowledge and information. A newspaper contains news of home and abroad. We can know what is happening around us by reading a newspaper. It gives us news about politics, education, sports, science, business,</p>\n<p>হেফাজ উদ্দিন: ০১৮৪০-৮৬০১২৭, তকির আেমেদ: ০১৮৫২-৭৭২২২০, এিরাে হোমেন: ০১৬১০-৯৪৫৭৯৯, তাোন্না আক্তার: ০ ১৬০২-৭৭৮১৬০, রকিউল হোমেন: ০ ১৩০৬-৭৪৪৩৮৫ culture, weather and many other things. It also gives us information about important national and international events.</p>\n<p>Reading newspapers is very useful for students. Students can learn many new words and improve their English by reading newspapers regularly. They can also improve their general knowledge. This knowledge helps them in their studies and examinations. Newspapers publish articles, editorials, educational features and different kinds of useful information. These things help students develop their reading and thinking skills. A student who reads newspapers regularly can easily know about the world around him or her.</p>\n<p>Newspapers are also useful for common people. They help us know about jobs, education, business, sports and different social issues. We can learn about the achievements and problems of our country from newspapers. Reading newspapers also develops the habit of reading. It makes us more careful, responsible and aware citizens.</p>\n<p>However, we should be careful while reading newspapers. We should read good and reliable newspapers. We should not believe every piece of news without checking it. We should avoid false and harmful news.</p>\n<p>In conclusion, reading newspapers is very useful for students and all other people. It increases our knowledge and makes us aware of the world. So, we should develop the habit of reading newspapers every day.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-comp-game-you-like",
+   "title": "The Game You Like Most",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "There are many kinds of games and sports in the world. Cricket is the game I like most. It is one of the most popular games in Bangladesh.…",
+   "bodyHtml": "<p>There are many kinds of games and sports in the world. Cricket is the game I like most. It is one of the most popular games in Bangladesh. People of all ages enjoy watching and playing cricket. I like cricket very much because it is exciting, interesting and enjoyable. I often play cricket with my friends in the afternoon when I have free time.</p>\n<p>A cricket match is played between two teams. Each team usually consists of eleven players. There are three main parts of cricket. They are batting, bowling and fielding. At the beginning of a match, the captain of each team takes part in the toss. Then the game starts according to the result of the toss.</p>\n<p>The batsmen try to score runs, while the bowlers try to take wickets. The fielders help the bowlers by stopping the ball and taking catches.</p>\n<p>Cricket is not only a source of entertainment but also a good form of exercise. It keeps our body fit, strong and active. It also helps us remain fresh and cheerful. Cricket teaches us many good qualities.</p>\n<p>It teaches us discipline, patience, teamwork, leadership and sportsmanship. Players learn how to accept both victory and defeat. They also learn to work together for a common goal.</p>\n<p>I enjoy watching international cricket matches on television. I am a great fan of the Bangladesh cricket team. I always feel proud when our national team plays well. I also enjoy playing cricket with my friends. It gives me much pleasure and keeps me healthy.</p>\n<p>In conclusion, cricket is my favourite game. It is both enjoyable and useful. I love playing and watching cricket very much.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-comp-discipline",
+   "title": "Discipline",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Discipline means obeying rules and maintaining order in our daily life. It is one of the most important qualities of a successful person.…",
+   "bodyHtml": "<p>Discipline means obeying rules and maintaining order in our daily life. It is one of the most important qualities of a successful person. Discipline is necessary for everyone. No person, family, school or country can make real progress without discipline. It helps us do everything properly and at the right time.</p>\n<p>Discipline is especially important for students. A student should get up early in the morning and follow a proper daily routine. He or she should attend school regularly and reach school on time. A disciplined student respects teachers, obeys parents and behaves well with others. He or she studies regularly, does homework on time and does not waste valuable time. Discipline helps students concentrate on their studies and achieve good results in examinations.</p>\n<p>Discipline is also important in our family and social life. We should obey the rules of our school, road and society. We should stand in a line when necessary and follow traffic rules while crossing roads.</p>\n<p>We should respect the rights of other people. The members of the armed forces are good examples of disciplined people. They follow orders and rules strictly.</p>\n<p>হেফাজ উদ্দিন: ০১৮৪০-৮৬০১২৭, তকির আেমেদ: ০১৮৫২-৭৭২২২০, এিরাে হোমেন: ০১৬১০-৯৪৫৭৯৯, তাোন্না আক্তার: ০ ১৬০২-৭৭৮১৬০, রকিউল হোমেন: ০ ১৩০৬-৭৪৪৩৮৫ We can also see discipline in nature. The sun rises in the east and sets in the west every day. The moon and stars move according to certain rules. The seasons also come one after another at the proper time. Thus, nature teaches us the importance of discipline.</p>\n<p>Without discipline, life becomes disorganized and difficult. A disciplined person can use time properly and complete his or her work successfully. Discipline also helps us become responsible, honest and punctual.</p>\n<p>In conclusion, discipline is the key to success, peace and happiness. We should learn discipline from our childhood and follow it throughout our life.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-story-play-death",
+   "title": "Completing Story: What Is Play to One Causes Death to Another",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "story",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Once there lived a group of boys near a pond. They were very naughty. They often went to the pond to play. One day they began to throw…",
+   "bodyHtml": "<p>Once there lived a group of boys near a pond. They were very naughty. They often went to the pond to play. One day they began to throw stones into the pond for fun.</p>\n<p>There were some frogs living in the pond. The boys threw stones at the frogs one after another. The frogs became very frightened. One of the frogs was seriously injured by a stone.</p>\n<p>At last, an old frog raised its head above the water and said, “Dear boys, please stop throwing stones at us.”</p>\n<p>The boys laughed and said, “Why are you afraid? We are only playing.” The old frog replied, “What is play to you is death to us. Your game may be only fun for you, but it can cause serious injury or even death to us.”</p>\n<p>The boys understood their mistake. They stopped throwing stones and felt sorry for their cruel behaviour. From that day, they never hurt any animal for fun.</p>\n<p>Moral: What is play to one may cause death to another.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-story-two-rats",
+   "title": "Completing Story: Two Rats and the Monkey",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "story",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Once two rats lived in a house. They were very greedy and often fought with each other. One day they found a piece of bread. Both of them…",
+   "bodyHtml": "<p>Once two rats lived in a house. They were very greedy and often fought with each other. One day they found a piece of bread. Both of them wanted to have the whole piece.</p>\n<p>One rat said, “I found it first, so I will take it.” The other rat said, “No, I saw it first. So I should get it.”</p>\n<p>They could not agree. At last, they decided to go to a monkey for a fair division. The monkey was very clever and greedy. He agreed to divide the bread between them. He broke the bread into two pieces. One piece was bigger than the other.</p>\n<p>The monkey said, “This piece is bigger. I must make them equal.” He took a bite from the bigger piece.</p>\n<p>Then the other piece became bigger. So, he took a bite from that piece too. In this way, the monkey continued eating one piece and then the other. Finally, he ate the whole bread.</p>\n<p>The two rats became very sad and understood their foolishness. They returned home with nothing.</p>\n<p>Moral: If two people quarrel, a third person takes advantage of it.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-story-abdul-kader-zillani",
+   "title": "Completing Story: Hazrat Abdul Kader Zillani",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "story",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Hazrat Abdul Kader Zillani (R.) was a great Islamic scholar and saint. He was very honest, truthful and obedient to his mother. From his…",
+   "bodyHtml": "<p>Hazrat Abdul Kader Zillani (R.) was a great Islamic scholar and saint. He was very honest, truthful and obedient to his mother. From his childhood, he had a strong desire to gain knowledge.</p>\n<p>Once, he was going to Baghdad to study. His mother gave him forty gold coins for his journey. She advised him never to tell a lie. She sewed the coins inside his clothes so that nobody could steal them.</p>\n<p>On the way, a group of robbers attacked the travellers. They searched everyone and took away their money. But they did not find any money with Abdul Kader Zillani.</p>\n<p>One robber asked him, “Have you got any money?” He replied honestly, “Yes, I have forty gold coins sewn inside my clothes.”</p>\n<p>The robbers were surprised. They searched his clothes and found the coins. Their leader asked, “Why did you tell us the truth?”</p>\n<p>He replied, “My mother advised me never to tell a lie. I cannot disobey my mother.”</p>\n<p>হেফাজ উদ্দিন: ০১৮৪০-৮৬০১২৭, তকির আেমেদ: ০১৮৫২-৭৭২২২০, এিরাে হোমেন: ০১৬১০-৯৪৫৭৯৯, তাোন্না আক্তার: ০ ১৬০২-৭৭৮১৬০, রকিউল হোমেন: ০ ১৩০৬-৭৪৪৩৮৫ The leader was deeply moved by his honesty. He felt ashamed of his own life. He returned the money and gave up robbery. Other robbers also followed him.</p>\n<p>Thus, the honesty of a young boy changed the lives of the robbers.</p>\n<p>Moral: Honesty is always rewarded.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-story-grasp-all",
+   "title": "Completing Story: Grasp All, Lose All",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "story",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Once there lived a greedy dog in a village. One day, he stole a piece of meat from a butcher's shop. He ran away with the meat and came to…",
+   "bodyHtml": "<p>Once there lived a greedy dog in a village. One day, he stole a piece of meat from a butcher&#x27;s shop. He ran away with the meat and came to a river. There was a narrow bridge over the river.</p>\n<p>While crossing the bridge, the dog looked down into the water. He saw his own reflection in the clear water. But the foolish dog thought that it was another dog with a piece of meat in its mouth. He wanted to get that piece of meat too.</p>\n<p>He thought, “If I can take that piece, I will have two pieces of meat.” Being very greedy, he opened his mouth and barked at the other dog. As soon as he opened his mouth, the piece of meat fell into the river. The current quickly carried it away.</p>\n<p>The dog became very sad. He jumped into the water and tried to find the meat, but he failed. At last, he returned home with an empty stomach.</p>\n<p>Thus, the dog lost the piece of meat he already had because of his greed.</p>\n<p>Moral: Grasp all, lose all. / Greed brings misery.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-para-global-warming",
+   "title": "Global Warming",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Global warming means the rise of the average temperature of the earth. It is a serious problem in the world today. There are many causes of…",
+   "bodyHtml": "<p>Global warming means the rise of the average temperature of the earth. It is a serious problem in the world today. There are many causes of global warming. Cutting down trees, smoke from cars and factories, burning coal, oil and gas, and air pollution are the main causes. These things increase the amount of harmful gases in the air. As a result, the earth is becoming warmer day by day. Global warming causes the ice in the polar regions to melt. It also causes the sea level to rise. As a result, many low-lying areas may go under water. It can also cause floods, storms, droughts and other natural disasters. Global warming is harmful to people, animals and plants. It can also cause problems in farming. We should plant more trees and stop cutting down trees. We should keep our environment clean and reduce pollution. We should also use less fuel and save energy. The government and the people should work together to stop global warming and save our earth.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-para-favourite-sportsman",
+   "title": "Your Favourite Sportsman",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "My favourite sportsman is Tamim Iqbal. He is a famous cricketer of Bangladesh. He is a very good lefthanded batsman. He has played cricket…",
+   "bodyHtml": "<p>My favourite sportsman is Tamim Iqbal. He is a famous cricketer of Bangladesh. He is a very good lefthanded batsman. He has played cricket for Bangladesh for many years. He has played many important matches for our country. He has scored many runs and helped Bangladesh win many matches. I like him very much because he is talented, hardworking and confident. I enjoy watching his batting on television. He can play different kinds of shots very well. He is also known for his strong mind and fighting spirit. He never gives up easily when he faces a difficult situation. His good performance has made the people of Bangladesh proud many times. He is also an inspiration to many young cricketers.</p>\n<p>I like his style of batting and his love for the country. I wish him a happy and successful life. I hope he will always remain connected with cricket. Tamim Iqbal is really my favourite sportsman.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-para-travelling",
+   "title": "Travelling",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Travelling means going from one place to another. It is a very interesting and enjoyable activity. People travel for many reasons. Some…",
+   "bodyHtml": "<p>Travelling means going from one place to another. It is a very interesting and enjoyable activity. People travel for many reasons. Some travel for education, some for business and some for pleasure. Travelling gives us a chance to see new places and meet new people. It refreshes our minds and removes our tiredness. It also increases our knowledge and experience. We can learn about the history, culture and lifestyle of different people by travelling. Bangladesh is a beautiful country. There are many attractive places in our country. Cox&#x27;s Bazar, the Sundarbans, Rangamati, Sylhet and the hill areas are some famous places. I like travelling very much. I usually travel with my family during holidays. I enjoy the</p>\n<p>হেফাজ উদ্দিন: ০১৮৪০-৮৬০১২৭, তকির আেমেদ: ০১৮৫২-৭৭২২২০, এিরাে হোমেন: ০১৬১০-৯৪৫৭৯৯, তাোন্না আক্তার: ০ ১৬০২-৭৭৮১৬০, রকিউল হোমেন: ০ ১৩০৬-৭৪৪৩৮৫ beauty of rivers, hills, forests and the sea. Travelling also gives us many happy memories. We can learn many things by seeing places with our own eyes. It is sometimes more useful than reading books.</p>\n<p>So, travelling is a good way of learning and enjoying life.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-para-good-teacher",
+   "title": "A Good Teacher",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "A good teacher is very important in the life of a student. He teaches us our lessons and helps us become good people. A good teacher is…",
+   "bodyHtml": "<p>A good teacher is very important in the life of a student. He teaches us our lessons and helps us become good people. A good teacher is honest, kind, patient and helpful. He explains lessons clearly and makes them easy for students. He gives equal care to all students. He also helps weak students to understand their lessons. A good teacher teaches us not only our school subjects but also good manners and good behaviour. He teaches us to be honest, polite, disciplined and helpful to others. He encourages us to ask questions and learn new things. He guides us when we face problems in our studies. A good teacher is like a friend and a guide to his students. Students love and respect a good teacher. He can change the life of a student through his good teaching and advice. The role of a good teacher is very important for a family, society and country. We should always respect our teachers and follow their good advice. A good teacher is truly a blessing for students.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-dialogue-sports-day",
+   "title": "Dialogue: Sports Day of Your School",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Rahim: There will be a 100-metre race, high jump, long jump and sack…",
+   "bodyHtml": "<p>Rahim: Good morning, Karim.</p>\n<p>Karim: Good morning, Rahim.</p>\n<p>Rahim: How are you?</p>\n<p>Karim: I am fine. What about you?</p>\n<p>Rahim: I am also fine.</p>\n<p>Karim: Where are you going now?</p>\n<p>Rahim: I am going to school.</p>\n<p>Karim: Do you know about our school sports day?</p>\n<p>Rahim: Yes, I do. It will be held next week.</p>\n<p>Karim: Really? I am very happy to hear that.</p>\n<p>Rahim: I am also very excited.</p>\n<p>Karim: What events will be held on that day?</p>\n<p>Rahim: There will be a 100-metre race, high jump, long jump and sack race.</p>\n<p>Karim: Will you take part in any event?</p>\n<p>Rahim: Yes, I will take part in the 100-metre race.</p>\n<p>Karim: What about you?</p>\n<p>Rahim: I will take part in the sack race.</p>\n<p>Karim: Have you started practicing?</p>\n<p>Rahim: Yes, I practise every afternoon.</p>\n<p>Karim: That&#x27;s great. I hope we will enjoy the day.</p>\n<p>Rahim: Of course. It will be a memorable day for us.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-dialogue-mobile-phone",
+   "title": "Dialogue: Use of Mobile Phone",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "হেফাজ উদ্দিন: ০১৮৪০-৮৬০১২৭, তকির আেমেদ: ০১৮৫২-৭৭২২২০, এিরাে হোমেন: ০১৬১০-৯৪৫৭৯৯, তাোন্না আক্তার: ০ ১৬০২-৭৭৮১৬০, রকিউল হোমেন: ০…",
+   "bodyHtml": "<p>Rahim: Good afternoon, Karim.</p>\n<p>Karim: Good afternoon, Rahim.</p>\n<p>Rahim: How are you?</p>\n<p>Karim: I am fine. What about you?</p>\n<p>Rahim: I am also fine.</p>\n<p>Karim: What are you doing now?</p>\n<p>Rahim: I am using my mobile phone.</p>\n<p>Karim: What are you watching?</p>\n<p>Rahim: I am watching an educational video.</p>\n<p>Karim: Do you think mobile phones are useful for students?</p>\n<p>হেফাজ উদ্দিন: ০১৮৪০-৮৬০১২৭, তকির আেমেদ: ০১৮৫২-৭৭২২২০, এিরাে হোমেন: ০১৬১০-৯৪৫৭৯৯, তাোন্না আক্তার: ০ ১৬০২-৭৭৮১৬০, রকিউল হোমেন: ০ ১৩০৬-৭৪৪৩৮৫</p>\n<p>Rahim: Yes, they are useful if we use them properly.</p>\n<p>Karim: How can we use them for our studies?</p>\n<p>Rahim: We can attend online classes and search for useful information.</p>\n<p>Karim: Can we learn new things from mobile phones?</p>\n<p>Rahim: Yes, we can watch educational videos and use learning apps.</p>\n<p>Karim: Is too much use of mobile phones harmful?</p>\n<p>Rahim: Yes, it can harm our eyes and waste our time.</p>\n<p>Karim: Can it affect our studies?</p>\n<p>Rahim: Yes, it can affect our studies badly.</p>\n<p>Karim: Then how should we use mobile phones?</p>\n<p>Rahim: We should use them only when necessary.</p>\n<p>Karim: I agree with you. We should use mobile phones wisely.</p>\n<p>Rahim: Yes. We should use them for good purposes.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-dialogue-climate-change",
+   "title": "Dialogue: Climate Change",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "Rahim: Yes. It means changes in the usual weather of the…",
+   "bodyHtml": "<p>Rahim: Good morning, Karim.</p>\n<p>Karim: Good morning, Rahim.</p>\n<p>Rahim: How are you today?</p>\n<p>Karim: I am fine. What about you?</p>\n<p>Rahim: I am also fine.</p>\n<p>Karim: Why are you looking worried?</p>\n<p>Rahim: I am thinking about climate change.</p>\n<p>Karim: Do you know what climate change is?</p>\n<p>Rahim: Yes. It means changes in the usual weather of the earth.</p>\n<p>Karim: What are the main causes of climate change?</p>\n<p>Rahim: Cutting down trees and pollution are the main causes.</p>\n<p>Karim: What are the other causes?</p>\n<p>Rahim: Smoke from cars and factories is also a cause.</p>\n<p>Karim: What problems does climate change cause?</p>\n<p>Rahim: It causes floods, storms, droughts and extreme heat.</p>\n<p>Karim: Is it harmful to people?</p>\n<p>Rahim: Yes, it is harmful to people, animals and plants.</p>\n<p>Karim: What should we do to reduce it?</p>\n<p>Rahim: We should plant more trees and stop cutting down trees.</p>\n<p>Karim: What else can we do?</p>\n<p>Rahim: We should reduce pollution and keep our environment clean.</p>\n<p>Karim: I agree with you. We should all protect our earth.</p>\n<p>Rahim: Yes. Everyone should work together to save our planet.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-dialogue-physical-exercise",
+   "title": "Dialogue: Importance of Physical Exercise",
+   "type": "article",
+   "categories": [
+    "articles",
+    "english-learning"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 7",
+    "english writing",
+    "annual exam 2026"
+   ],
+   "excerpt": "হেফাজ উদ্দিন: ০১৮৪০-৮৬০১২৭, তকির আেমেদ: ০১৮৫২-৭৭২২২০, এিরাে হোমেন: ০১৬১০-৯৪৫৭৯৯, তাোন্না আক্তার: ০ ১৬০২-৭৭৮১৬০, রকিউল হোমেন: ০…",
+   "bodyHtml": "<p>Rahim: Good afternoon, Karim.</p>\n<p>Karim: Good afternoon, Rahim.</p>\n<p>Rahim: How are you?</p>\n<p>Karim: I am fine. What about you?</p>\n<p>Rahim: I am also fine.</p>\n<p>Karim: You look very fresh today. Why?</p>\n<p>Rahim: I have taken physical exercise this morning.</p>\n<p>Karim: That&#x27;s good. Do you exercise regularly?</p>\n<p>Rahim: Yes, I do.</p>\n<p>Karim: What kind of exercise do you take?</p>\n<p>Rahim: I usually walk and play football.</p>\n<p>Karim: Why is physical exercise important?</p>\n<p>Rahim: It keeps our body fit and healthy.</p>\n<p>হেফাজ উদ্দিন: ০১৮৪০-৮৬০১২৭, তকির আেমেদ: ০১৮৫২-৭৭২২২০, এিরাে হোমেন: ০১৬১০-৯৪৫৭৯৯, তাোন্না আক্তার: ০ ১৬০২-৭৭৮১৬০, রকিউল হোমেন: ০ ১৩০৬-৭৪৪৩৮৫</p>\n<p>Karim: Does it keep our mind fresh?</p>\n<p>Rahim: Yes, it keeps our mind fresh and active.</p>\n<p>Karim: What are the other benefits of exercise?</p>\n<p>Rahim: It makes us strong and protects us from many diseases.</p>\n<p>Karim: What exercises are good for students?</p>\n<p>Rahim: Walking, running, swimming and playing games are good exercises.</p>\n<p>Karim: How often should we take exercise?</p>\n<p>Rahim: We should take exercise regularly every day.</p>\n<p>Karim: I do not exercise regularly. I will start from today.</p>\n<p>Rahim: Very good. Regular exercise is important for a healthy life.</p>\n<p>Chattogram College. It is intended for educational purposes only. Students are encouraged to use these understanding is strongly discouraged.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-ict-mcq-practice",
+   "title": "Class 7 ICT MCQ Practice (30 Questions)",
+   "type": "mcq",
+   "categories": [
+    "question-banks",
+    "academic"
+   ],
+   "level": "Class 7",
+   "subject": "ICT",
+   "tags": [
+    "mcq",
+    "ict",
+    "class 7",
+    "quiz",
+    "বিজয়",
+    "অভ্র"
+   ],
+   "excerpt": "সপ্তম শ্রেণির ICT বার্ষিক পরীক্ষার ৩০টি MCQ দিয়ে অনুশীলন করুন — বাংলা টাইপিং, বিজয় ও অভ্র লে-আউট,…",
+   "bodyHtml": "<p>সপ্তম শ্রেণির ICT বার্ষিক পরীক্ষার ৩০টি MCQ দিয়ে অনুশীলন করুন — বাংলা টাইপিং, বিজয় ও অভ্র লে-আউট, ইউনিকোড। প্রতিটি প্রশ্নের উত্তর দেওয়ার সঙ্গে সঙ্গে সঠিক উত্তর দেখা যাবে।</p>",
+   "pdfUrl": null,
+   "quiz": {
+    "timeLimitSec": 900,
+    "questions": [
+     {
+      "q": "ডকুমেন্ট তৈরি করতে কোনটি ব্যবহার করা হয়?",
+      "options": [
+       "ওয়ার্ড প্রসেসিং",
+       "কিবোর্ড",
+       "লে-আউট",
+       "টাইপরাইটার"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ওয়ার্ড প্রসেসর কী?",
+      "options": [
+       "হার্ডওয়্যার",
+       "সফটওয়্যার",
+       "ফার্মওয়্যার",
+       "ওয়েবসাইট"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "মাইক্রোসফট কোন ধরনের সফটওয়্যার?",
+      "options": [
+       "প্যাকেজ সফটওয়্যার",
+       "অ্যাপ্লিকেশন সফটওয়্যার",
+       "কাস্টমাইজড সফটওয়্যার",
+       "ইউটিলিটি সফটওয়্যার"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "ওয়ার্ড প্রসেসর দিয়ে লেখালেখি করতে কোনটির প্রয়োজন?",
+      "options": [
+       "কিবোর্ড",
+       "মাউস",
+       "জয়স্টিক",
+       "স্ক্যানার"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "ওয়ার্ড প্রসেসরের প্রধান ইনপুট ডিভাইস কোনটি?",
+      "options": [
+       "মাউস",
+       "কিবোর্ড",
+       "পেনড্রাইভ",
+       "জয়স্টিক"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "বাংলা লেখার জন্য কোন বিষয়ে ধারণা নিতে হবে?",
+      "options": [
+       "মাউস",
+       "বাংলা সফটওয়্যার",
+       "বাংলা লে-আউট",
+       "বাংলা কিবোর্ড"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "শহিদ বুদ্ধিজীবী মুনীর চৌধুরী কোন বিভাগের অধ্যাপক ছিলেন?",
+      "options": [
+       "বাংলা",
+       "ইংরেজি",
+       "গণিত",
+       "পদার্থবিজ্ঞান"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "মুনীর চৌধুরী কোন বিশ্ববিদ্যালয়ের অধ্যাপক ছিলেন?",
+      "options": [
+       "রাজশাহী বিশ্ববিদ্যালয়",
+       "ঢাকা বিশ্ববিদ্যালয়",
+       "চট্টগ্রাম বিশ্ববিদ্যালয়",
+       "বরিশাল বিশ্ববিদ্যালয়"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "কত সালে প্রথম শহিদ মুনীর চৌধুরী বাংলা টাইপরাইটারের জন্য একটি কিবোর্ড তৈরি করেন?",
+      "options": [
+       "১৯৬৫",
+       "১৯৬৬",
+       "১৯৬৭",
+       "১৯৬৮"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "অভ্র সফটওয়্যারে কোন ধরনের লে-আউট অন্তর্ভুক্ত করা হয়েছে?",
+      "options": [
+       "বিজয়",
+       "ইউনিকোড",
+       "মুনীর অপটিমা",
+       "প্রবর্তন"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "বাংলা ফন্টসহ শহিদ লিপি সফটওয়্যার কত সালে প্রবর্তিত হয়?",
+      "options": [
+       "১৯৬৫",
+       "১৯৭১",
+       "১৯৮৫",
+       "১৯৯০"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "শহিদ লিপি কী?",
+      "options": [
+       "ইংরেজি সফটওয়্যার",
+       "বাংলা সফটওয়্যার",
+       "অফিস সফটওয়্যার",
+       "ব্রাউজার"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "কোন সফটওয়্যারটি প্রথমে ব্যাপক জনপ্রিয়তা লাভ করে?",
+      "options": [
+       "শহিদ লিপি",
+       "লেখনী",
+       "প্রবর্তনা",
+       "প্রশিকা শব্দ"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "কম্পিউটারে বাংলা লেখার ক্ষেত্রে কোনটি ব্যাপক জনপ্রিয়তা লাভ করে?",
+      "options": [
+       "বিজয়",
+       "প্রবর্তনা",
+       "প্রশিকা শব্দ",
+       "লেখনী"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "বিজয় কী-বোর্ডে 'ক' লিখতে কোন কী চাপতে হয়?",
+      "options": [
+       "C",
+       "Y",
+       "5",
+       "J"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "Alt + Ctrl + B একসঙ্গে চাপ দিলে কী চালু করা যায়?",
+      "options": [
+       "ওয়ার্ড প্রসেসরের প্রশিকা",
+       "ওয়ার্ড প্রসেসরের প্রবর্তনা",
+       "বিজয় কী-বোর্ড",
+       "লেখনী কী-বোর্ড"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "বিজয় কী-বোর্ডে 'অ' লেখার জন্য কোন কী চাপতে হয়?",
+      "options": [
+       "A",
+       "C",
+       "D",
+       "Shift+F"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "বিজয় কী-বোর্ডে 'ই' লেখার জন্য কোন কী চাপতে হয়?",
+      "options": [
+       "J",
+       "N",
+       "O",
+       "G + D"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "বিজয় কী-বোর্ডে 'উ' লেখার জন্য কোন কী চাপতে হয়?",
+      "options": [
+       "U",
+       "O",
+       "I",
+       "G + S"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "কিবোর্ডে কয়টি Alt Key থাকে?",
+      "options": [
+       "১টি",
+       "২টি",
+       "৩টি",
+       "৪টি"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "কিবোর্ডে কয়টি Shift Key থাকে?",
+      "options": [
+       "১টি",
+       "২টি",
+       "৩টি",
+       "৪টি"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "কিবোর্ডে কয়টি Ctrl Key থাকে?",
+      "options": [
+       "১টি",
+       "২টি",
+       "৩টি",
+       "৪টি"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "কত সালের পর থেকে ইউনিকোড ব্যবহারের প্রচলন শুরু হয়?",
+      "options": [
+       "২০০০",
+       "২০০১",
+       "২০০২",
+       "২০০৩"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "কোন সালে ইউনিকোডের বাংলা সংস্করণ প্রকাশিত হয়?",
+      "options": [
+       "২০০৫",
+       "২০০৬",
+       "২০০৭",
+       "২০১০"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "অভ্র কী ধরনের সফটওয়্যার?",
+      "options": [
+       "Reading software",
+       "Simple software",
+       "Special software",
+       "Unicode software"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "নিচের কোন ব্যবস্থাটি বাংলা শব্দের কাছে বেশি জনপ্রিয়?",
+      "options": [
+       "ফোনেটিক ব্যবস্থা",
+       "জটিল বাংলা টাইপিং ব্যবস্থা",
+       "জাভাস্ক্রিপ্ট টাইপিং ব্যবস্থা",
+       "প্রশিকা টাইপিং ব্যবস্থা"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "মেহেদী হাসান খান কোন সালে একুশে পদক পান?",
+      "options": [
+       "২০১৮",
+       "২০২০",
+       "২০২৫",
+       "২০২৬"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "মেহেদী হাসান খান কোন পুরস্কারটি অর্জন করেন?",
+      "options": [
+       "একুশে পদক",
+       "স্বাধীনতা পুরস্কার",
+       "বেগম রোকেয়া পদক",
+       "বাংলা একাডেমি পুরস্কার"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "মেহেদী হাসান খান কোন বিষয়ে অবদান রাখার জন্য পুরস্কার পান?",
+      "options": [
+       "চলচ্চিত্র",
+       "সাহিত্য",
+       "কৃষি",
+       "বিজ্ঞান ও প্রযুক্তি"
+      ],
+      "answer": 3
+     },
+     {
+      "q": "কোনটি ব্যবহার করে কম্পিউটার ও স্মার্টফোনে সহজেই বাংলা লেখা যায়?",
+      "options": [
+       "বিজয়",
+       "অভ্র",
+       "লেখনী",
+       "প্রবর্তনা"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "featured": true,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-ict-exam-paper-2026",
+   "title": "সপ্তম শ্রেণি ICT বার্ষিক পরীক্ষার প্রশ্নপত্র ২০২৬ (PDF)",
+   "type": "pdf",
+   "categories": [
+    "pdf",
+    "question-banks"
+   ],
+   "level": "Class 7",
+   "subject": "ICT",
+   "tags": [
+    "ict",
+    "class 7",
+    "exam paper",
+    "প্রশ্নপত্র"
+   ],
+   "excerpt": "সপ্তম শ্রেণির তথ্য ও যোগাযোগ প্রযুক্তি (ICT) বার্ষিক পরীক্ষা ২০২৬-এর প্রশ্নপত্র — ৩০টি MCQ ও সংক্ষিপ্ত প্রশ্ন, পূর্ণমান…",
+   "bodyHtml": "<p>সপ্তম শ্রেণির তথ্য ও যোগাযোগ প্রযুক্তি (ICT) বার্ষিক পরীক্ষা ২০২৬-এর প্রশ্নপত্র — ৩০টি MCQ ও সংক্ষিপ্ত প্রশ্ন (যেকোনো ১০টি), পূর্ণমান ৫০, সময় ১ ঘণ্টা ১৫ মিনিট।</p>",
+   "pdfUrl": "study-files/class-7-ict-annual-exam-2026.pdf",
+   "quiz": null,
+   "featured": true,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  },
+  {
+   "id": "c7-ict-answer-key-2026",
+   "title": "সপ্তম শ্রেণি ICT MCQ উত্তরপত্র ২০২৬ (PDF)",
+   "type": "pdf",
+   "categories": [
+    "pdf",
+    "question-banks"
+   ],
+   "level": "Class 7",
+   "subject": "ICT",
+   "tags": [
+    "ict",
+    "class 7",
+    "answer key",
+    "উত্তরপত্র"
+   ],
+   "excerpt": "সপ্তম শ্রেণির ICT বার্ষিক পরীক্ষা ২০২৬-এর ৩০টি MCQ-এর…",
+   "bodyHtml": "<p>সপ্তম শ্রেণির ICT বার্ষিক পরীক্ষা ২০২৬-এর ৩০টি MCQ-এর উত্তরপত্র (শিক্ষকের কপি)।</p>",
+   "pdfUrl": "study-files/class-7-ict-answer-key-2026.pdf",
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed"
+  }
+ ]
+}

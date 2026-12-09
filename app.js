@@ -1800,6 +1800,30 @@
   }
 
   /* ---------- router ---------- */
+  /* ---------- Study Materials (lazy-loaded section) ---------- */
+  var studyLoading = null;
+  function renderStudy(parts) {
+    if (window.StudyMaterials) { window.StudyMaterials.route(view, parts); return; }
+    view.innerHTML = '<p class="empty">' + t("app.loading") + "</p>";
+    if (!studyLoading) {
+      studyLoading = new Promise(function (resolve, reject) {
+        var s = document.createElement("script");
+        s.src = "study.js";
+        s.onload = resolve;
+        s.onerror = reject;
+        document.head.appendChild(s);
+      });
+    }
+    studyLoading.then(function () {
+      if ((location.hash || "").indexOf("#/study") === 0 && window.StudyMaterials) {
+        window.StudyMaterials.route(view, parts);
+      }
+    }).catch(function () {
+      studyLoading = null;
+      view.innerHTML = '<p class="empty">' + t("app.loadFail") + "</p>";
+    });
+  }
+
   function route() {
     var hash = location.hash || "#/";
     var parts = hash.replace(/^#\/?/, "").split("?")[0].split("/");
@@ -1808,6 +1832,14 @@
       a.classList.toggle("active", a.getAttribute("data-nav") === (page === "" ? "home" : page));
     });
     if (page === "") { renderHome(); return; }
+    if (page === "study") {
+      /* Study Materials section (study.js, lazy-loaded so book search
+         stays light). Does not wait for the book index. */
+      var navEl = document.getElementById("topnav");
+      if (navEl) navEl.classList.remove("open");
+      renderStudy(parts);
+      return;
+    }
     if (!BOOKS_READY) {
       /* Search / browse / book pages need the full index; show a loading
          note until it arrives, then loadIndex() re-routes here. */

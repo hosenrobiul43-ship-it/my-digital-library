@@ -20,6 +20,7 @@
 - Search books by title or author in Bengali or English.
 - Browse by category, language and Top Books.
 - Visitors can leave reviews on book pages.
+- Study Materials section (https://hosenrobiul43-ship-it.github.io/my-digital-library/#/study): class-wise study materials by Robiul Hosen — paragraphs, letters, applications, compositions, dialogues, exam papers and online MCQ practice for Class 5–7 and beyond.
 
 ## About the library
 
