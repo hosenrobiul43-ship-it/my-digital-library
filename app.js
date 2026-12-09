@@ -114,6 +114,8 @@
     "adv.allLang": { bn: "সব ভাষা", en: "All Languages" },
     "adv.go": { bn: "অনুসন্ধান করুন", en: "Search" },
     "study.materials": { bn: "\u099f\u09bf \u0989\u09aa\u0995\u09b0\u09a3", en: "materials" },
+    "study.academic": { bn: "\u098f\u0995\u09be\u09a1\u09c7\u09ae\u09bf\u0995 \u09ac\u0987", en: "Academic Books" },
+    "study.books": { bn: "\u099f\u09bf \u09ac\u0987", en: "books" },
     "study.comingSoon": { bn: "\u09b6\u09c0\u0998\u09cd\u09b0\u0987 \u0986\u09b8\u099b\u09c7", en: "Coming soon" },
     "stats.total": { bn: "মোট বই", en: "Total Books" },
     "stats.bn": { bn: "বাংলা বই", en: "Bangla Books" },
@@ -899,19 +901,31 @@
     ["class-9", "Class 9 Written Part"], ["class-10", "Class 10 Written Part"],
     ["question-bank", "\u09aa\u09cd\u09b0\u09b6\u09cd\u09a8 \u09ac\u09cd\u09af\u09be\u0982\u0995"]
   ];
+  /* Existing library categories that are academic/textbook books;
+     the feed card leads to #/study/academic, which links each one
+     to its normal #/category/<name> book page. */
+  var ACADEMIC_BOOK_CATS = ["Academic Textbooks", "\u0985\u09a8\u09be\u09b0\u09cd\u09b8 \u09e7\u09ae \u09ac\u09b0\u09cd\u09b7", "\u099a\u09be\u0995\u09b0\u09bf\u09b0 \u09aa\u09cd\u09b0\u09b8\u09cd\u09a4\u09c1\u09a4\u09bf", "Education", "Science", "Mathematics", "Political Science", "Economics", "Sociology", "Psychology", "Law", "Business & Management", "Geography", "Environment", "Agriculture", "Reference Books", "Research Papers"];
   var studyCounts = null;  /* slug -> published item count */
   function studyCountLabel(slug) {
     if (!studyCounts) return "";
     var n = studyCounts[slug] || 0;
     return n > 0 ? fmt(n) + " " + t("study.materials") : t("study.comingSoon");
   }
-  function studyFeedHtml() {
+  function studyFeedHtml(cats) {
     if (!studyGateOpen()) return "";
     var cards = STUDY_FEED_CATS.map(function (c) {
       return '<a class="study-feed-card" href="#/study/cat/' + c[0] + '"><b>' +
         esc(c[1]) + '</b><span data-study-count="' + c[0] + '">' +
         studyCountLabel(c[0]) + "</span></a>";
     }).join("");
+    var academicTotal = 0;
+    (cats || []).forEach(function (c) {
+      if (ACADEMIC_BOOK_CATS.indexOf(c.name) !== -1) academicTotal += c.n || 0;
+    });
+    cards += '<a class="study-feed-card" href="#/study/academic"><b>' +
+      esc(t("study.academic")) + "</b><span>" +
+      (academicTotal > 0 ? fmt(academicTotal) + " " + t("study.books") : "") +
+      "</span></a>";
     return '<section class="block study-feed" id="studyFeed">' +
       '<a class="study-feed-banner" href="#/study">' +
       '<span class="study-feed-eyebrow">MY DIGITAL LIBRARY</span>' +
@@ -974,7 +988,7 @@
       '<div class="stat"><b>' + fmt(en) + '</b><span>' + t("stats.en") + '</span></div>' +
       '<div class="stat"><b>' + fmt(free) + '</b><span>' + t("stats.free") + '</span></div>' +
       "</div></section>";
-    h += studyFeedHtml();
+    h += studyFeedHtml(cats);
 
     if (onePerCat.length) {
       h += '<section class="block"><div class="section-head"><h2>' + t("sec.onePerCat") + '</h2><a class="link" href="#/categories">' + t("see.allCats") + '</a></div><p class="muted">' + t("sec.onePerCatSub") + '</p>' + gridHtml(onePerCat) + "</section>";

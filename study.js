@@ -79,6 +79,11 @@
     typePdf: { bn: "PDF", en: "PDF" },
     typeArticle: { bn: "লেখা", en: "Article" },
     typeMcq: { bn: "MCQ", en: "MCQ" },
+    academicBooks: { bn: "\u098f\u0995\u09be\u09a1\u09c7\u09ae\u09bf\u0995 \u09ac\u0987", en: "Academic Books" },
+    academicCore: { bn: "\u098f\u0995\u09be\u09a1\u09c7\u09ae\u09bf\u0995 \u09ac\u09bf\u09ad\u09be\u0997", en: "Academic Categories" },
+    academicSubjects: { bn: "\u09ac\u09bf\u09b7\u09af\u09bc\u09ad\u09bf\u09a4\u09cd\u09a4\u09bf\u0995 \u09ac\u0987", en: "Subject Books" },
+    academicSub: { bn: "\u09b2\u09be\u0987\u09ac\u09cd\u09b0\u09c7\u09b0\u09bf\u09b0 \u098f\u0995\u09be\u09a1\u09c7\u09ae\u09bf\u0995 \u09ac\u0987 \u2014 \u09ac\u09bf\u09ad\u09be\u0997 \u0985\u09a8\u09c1\u09af\u09bc\u09be\u09af\u09bc\u09c0 \u09b8\u09be\u099c\u09be\u09a8\u09cb\u0964", en: "Academic books from the library, organised by category." },
+    booksWord: { bn: "\u099f\u09bf \u09ac\u0987", en: "books" },
     comingSoon: { bn: "\u09b6\u09c0\u0998\u09cd\u09b0\u0987 \u0986\u09b8\u099b\u09c7", en: "Coming soon" },
     comingSoonClass: { bn: "\u098f\u0987 \u09b6\u09cd\u09b0\u09c7\u09a3\u09bf\u09b0 Written Part \u09b6\u09c0\u0998\u09cd\u09b0\u0987 \u09af\u09cb\u0997 \u0995\u09b0\u09be \u09b9\u09ac\u09c7\u0964",
                en: "Written Part materials for this class will be added soon." },
@@ -409,7 +414,11 @@
       '<a href="#/study/bookmarks">★ ' + t("bookmarks") + "</a>" +
       '<a href="#/study/submit">＋ ' + t("submit") + "</a>" +
       '<a href="#/study/admin">⚙ ' + t("admin") + "</a></div></section>" +
-      secHead(t("categories"), "") + '<div class="sm-cat-grid">' + cats + "</div>" +
+      secHead(t("categories"), "") + '<div class="sm-cat-grid">' + cats +
+      '<a class="sm-cat-card" href="#/study/academic">' +
+      '<span class="sm-cat-icon" aria-hidden="true">🎓</span><span>' +
+      t("academicBooks") +
+      '<span class="sm-cat-count" data-academic-count></span></span></a></div>' +
       (featured.length ? secHead(t("featured"), "") + gridHtml(featured) : "") +
       (cols ? secHead(t("collections"), "") + '<div class="sm-grid">' + cols + "</div>" : "") +
       (trending.length ? secHead(t("trending"), "") + gridHtml(trending) : "") +
@@ -417,6 +426,11 @@
       (histItems.length ? secHead(t("history"), "") + gridHtml(histItems) : "") +
       (rec.length ? secHead(t("recommended"), "") + gridHtml(rec) : "") +
       "</div>";
+    loadHomeCats().then(function (hcats) {
+      var el = view.querySelector("[data-academic-count]");
+      var total = academicTotal(hcats);
+      if (el && total > 0) el.textContent = fmt(total) + " " + t("booksWord");
+    }).catch(function () {});
     var form = document.getElementById("smHomeSearch");
     form.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -523,6 +537,68 @@
       });
     }
     draw();
+  }
+
+
+  /* Academic Books: existing library categories (textbooks, Honours,
+     job preparation, subjects). Counts come from data/home.json;
+     each card links to the normal #/category/<name> book page.
+     No book data is duplicated into the study seed. */
+  var ACADEMIC_CORE = ["Academic Textbooks", "\u0985\u09a8\u09be\u09b0\u09cd\u09b8 \u09e7\u09ae \u09ac\u09b0\u09cd\u09b7", "\u099a\u09be\u0995\u09b0\u09bf\u09b0 \u09aa\u09cd\u09b0\u09b8\u09cd\u09a4\u09c1\u09a4\u09bf"];
+  var ACADEMIC_SUBJECTS = ["Education", "Science", "Mathematics", "Political Science", "Economics", "Sociology", "Psychology", "Law", "Business & Management", "Geography", "Environment", "Agriculture", "Reference Books", "Research Papers"];
+  function academicTotal(cats) {
+    var total = 0;
+    (cats || []).forEach(function (c) {
+      if (ACADEMIC_CORE.indexOf(c.name) !== -1 ||
+          ACADEMIC_SUBJECTS.indexOf(c.name) !== -1) total += c.n || 0;
+    });
+    return total;
+  }
+  function loadHomeCats() {
+    return fetch("data/home.json").then(function (r) {
+      if (!r.ok) throw new Error("home");
+      return r.json();
+    }).then(function (d) { return d.cats || []; });
+  }
+  function renderAcademic() {
+    view.innerHTML = '<div class="sm-wrap">' +
+      '<p class="sm-crumb"><a href="#/study">' + t("back") + "</a></p>" +
+      '<h1 class="sm-page-title">' + t("academicBooks") + "</h1>" +
+      '<p class="muted">' + t("academicSub") + "</p>" +
+      '<p class="sm-empty">' + t("loading") + "</p></div>";
+    loadHomeCats().then(function (cats) {
+      if ((location.hash || "").indexOf("#/study/academic") !== 0) return;
+      var byName = {};
+      cats.forEach(function (c) { byName[c.name] = c.n || 0; });
+      function cards(names) {
+        return names.filter(function (n) { return byName[n] > 0; })
+          .map(function (n) {
+            return '<a class="sm-cat-card" href="#/category/' +
+              encodeURIComponent(n) + '"><span class="sm-cat-icon" aria-hidden="true">' +
+              "🎓" + '</span><span>' + esc(n) +
+              '<span class="sm-cat-count">' + fmt(byName[n]) + " " +
+              t("booksWord") + "</span></span></a>";
+          }).join("");
+      }
+      var core = cards(ACADEMIC_CORE), subjects = cards(ACADEMIC_SUBJECTS);
+      view.innerHTML = '<div class="sm-wrap">' +
+        '<p class="sm-crumb"><a href="#/study">' + t("back") + "</a></p>" +
+        '<h1 class="sm-page-title">' + t("academicBooks") + "</h1>" +
+        '<p class="muted">' + t("academicSub") + "</p>" +
+        (core ? secHead(t("academicCore"), "") +
+          '<div class="sm-cat-grid">' + core + "</div>" : "") +
+        (subjects ? secHead(t("academicSubjects"), "") +
+          '<div class="sm-cat-grid">' + subjects + "</div>" : "") +
+        (!core && !subjects
+          ? '<p class="sm-empty">' + t("empty") + "</p>" : "") +
+        "</div>";
+    }).catch(function () {
+      if ((location.hash || "").indexOf("#/study/academic") !== 0) return;
+      view.innerHTML = '<div class="sm-wrap">' +
+        '<p class="sm-crumb"><a href="#/study">' + t("back") + "</a></p>" +
+        '<h1 class="sm-page-title">' + t("academicBooks") + "</h1>" +
+        '<p class="sm-empty">' + t("loadFail") + "</p></div>";
+    });
   }
 
   function renderCollection(id) {
@@ -1245,6 +1321,7 @@
       if (sub === "") renderHome();
       else if (sub === "cat") renderBrowse(arg || "all", query);
       else if (sub === "item" || sub === "quiz") renderItem(arg);
+      else if (sub === "academic") renderAcademic();
       else if (sub === "collection") renderCollection(arg);
       else if (sub === "bookmarks") renderBookmarks();
       else if (sub === "submit") renderSubmit();
