@@ -25,6 +25,27 @@
   }
   function hasDl(b) { return !!b && (!!b.downloadUrl || !b.nodl); }
   var currentUser = null;  /* Firebase user, set by setupAuth */
+  /* ---------- Study Materials ADMIN-ONLY gate (owner, 2026-12-09) ----------
+     "Akn just live korbo only admin": until the public opening planned
+     26 Dec 2026, the Study Materials nav item and every #/study route
+     are visible ONLY when signed in as the admin. Public visitors see
+     no nav item and a Coming soon page; study.js is not even loaded
+     for them. TO OPEN TO THE PUBLIC (26 Dec): change the one line
+     below to:  var STUDY_ADMIN_ONLY = false;
+     Nothing else needs changing. */
+  var STUDY_ADMIN_ONLY = true;
+  var STUDY_ADMIN_EMAIL = "hosenrobiul43@gmail.com";
+  var studyAuthResolved = false;  /* true once Firebase Auth first answers */
+  function isStudyAdmin(user) {
+    return !!user && (user.email || "").toLowerCase() === STUDY_ADMIN_EMAIL;
+  }
+  function studyGateOpen() {
+    return !STUDY_ADMIN_ONLY || isStudyAdmin(currentUser);
+  }
+  function applyStudyGate() {
+    var a = document.querySelector('[data-nav="study"]');
+    if (a) a.style.display = studyGateOpen() ? "" : "none";
+  }
   var PER_PAGE = 12;
   var state = { q: "", title: "", author: "", category: "", language: "", year: "",
                 sort: "az", page: 1 };
@@ -552,11 +573,20 @@
   /* ---------- optional Google login (never gates content) ---------- */
   function setupAuth() {
     var box = document.getElementById("authBox");
-    if (!box || typeof firebase === "undefined" || !firebase.auth) return;
+    if (!box || typeof firebase === "undefined" || !firebase.auth) {
+      /* No Firebase: Study gate stays on the safe (admin-only) side. */
+      studyAuthResolved = true;
+      applyStudyGate();
+      return;
+    }
     var auth = firebase.auth();
     var provider = new firebase.auth.GoogleAuthProvider();
     function renderUser(user) {
+      var wasOpen = studyGateOpen();
       currentUser = user || null;
+      studyAuthResolved = true;
+      applyStudyGate();
+      if (studyGateOpen() !== wasOpen && (location.hash || "").indexOf("#/study") === 0) route();
       if (user) {
         var name = user.displayName || user.email || t("user");
         var photo = user.photoURL ? '<img class="auth-avatar" src="' + esc(user.photoURL) + '" alt="" onerror="this.style.display=\'none\'">' : "";
@@ -571,6 +601,7 @@
     }
     auth.onAuthStateChanged(renderUser);
   }
+  applyStudyGate();  /* nav hidden for public until admin auth resolves */
   setupAuth();
   document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -1802,7 +1833,58 @@
   /* ---------- router ---------- */
   /* ---------- Study Materials (lazy-loaded section) ---------- */
   var studyLoading = null;
+  /* Admin-only gate page: shown on any #/study route while
+     STUDY_ADMIN_ONLY is true and the visitor is not the admin.
+     No study content is rendered and study.js is not loaded. */
+  function renderStudyGate() {
+    if (!studyAuthResolved && typeof firebase !== "undefined" && firebase.auth) {
+      /* Auth still resolving: neutral loading, never content. If it
+         never answers, fall back to Coming soon (safe side). */
+      view.innerHTML = '<p class="empty">' + t("app.loading") + "</p>";
+      setTimeout(function () {
+        if (!studyAuthResolved && (location.hash || "").indexOf("#/study") === 0 && !studyGateOpen()) {
+          studyAuthResolved = true;
+          renderStudyGate();
+        }
+      }, 4000);
+      return;
+    }
+    var other = !!currentUser;  /* signed in, but not the admin */
+    view.innerHTML =
+      '<section class="block" style="text-align:center;padding:56px 16px 64px">' +
+      '<p style="font-size:2.6rem;margin:0" aria-hidden="true">📚</p>' +
+      '<h2 style="margin:10px 0 4px">\u09b6\u09c0\u0998\u09cd\u09b0\u0987 \u0986\u09b8\u099b\u09c7 / Coming soon</h2>' +
+      '<p class="muted">Study Materials — ' +
+      (other
+        ? "\u098f\u0987 \u09b8\u09c7\u0995\u09b6\u09a8\u099f\u09bf \u0986\u09aa\u09be\u09a4\u09a4 \u09b6\u09c1\u09a7\u09c1 \u0985\u09cd\u09af\u09be\u09a1\u09ae\u09bf\u09a8\u09c7\u09b0 \u099c\u09a8\u09cd\u09af\u0964"
+        : "\u098f\u0987 \u09b8\u09c7\u0995\u09b6\u09a8\u099f\u09bf \u098f\u0996\u09a8\u09cb \u09a4\u09c8\u09b0\u09bf \u09b9\u099a\u09cd\u099b\u09c7\u0964 \u09b6\u09c0\u0998\u09cd\u09b0\u0987 \u09b8\u09ac\u09be\u09b0 \u099c\u09a8\u09cd\u09af \u0996\u09c1\u09b2\u09c7 \u09a6\u09c7\u0993\u09af\u09bc\u09be \u09b9\u09ac\u09c7\u0964") +
+      "</p>" +
+      '<p style="margin-top:22px"><button class="btn btn-primary" id="studyGateLogin" type="button">' +
+      (other
+        ? "\u0985\u09a8\u09cd\u09af \u0985\u09cd\u09af\u09be\u0995\u09be\u0989\u09a8\u09cd\u099f\u09c7 \u09b2\u0997\u0987\u09a8"
+        : "Google \u09a6\u09bf\u09af\u09bc\u09c7 \u09b2\u0997\u0987\u09a8") +
+      "</button></p>" +
+      '<p class="muted" id="studyGateMsg"></p></section>';
+    var btn = document.getElementById("studyGateLogin");
+    if (btn) btn.addEventListener("click", function () {
+      var msg = document.getElementById("studyGateMsg");
+      var fail = "\u09b2\u0997\u0987\u09a8 \u0995\u09b0\u09be \u09af\u09be\u099a\u09cd\u099b\u09c7 \u09a8\u09be, \u098f\u0995\u099f\u09c1 \u09aa\u09b0\u09c7 \u0986\u09ac\u09be\u09b0 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u0995\u09b0\u09c1\u09a8\u0964";
+      if (typeof firebase === "undefined" || !firebase.auth) {
+        if (msg) msg.textContent = fail;
+        return;
+      }
+      var provider = new firebase.auth.GoogleAuthProvider();
+      provider.setCustomParameters({ prompt: "select_account" });
+      firebase.auth().signInWithPopup(provider).then(function (res) {
+        /* Admin: renderUser re-routes into the section. Anyone else:
+           refresh this page so it shows the admin-only note. */
+        if (!isStudyAdmin(res && res.user) && (location.hash || "").indexOf("#/study") === 0) renderStudyGate();
+      }).catch(function () { if (msg) msg.textContent = fail; });
+    });
+    window.scrollTo(0, 0);
+  }
   function renderStudy(parts) {
+    if (!studyGateOpen()) { renderStudyGate(); return; }
     if (window.StudyMaterials) { window.StudyMaterials.route(view, parts); return; }
     view.innerHTML = '<p class="empty">' + t("app.loading") + "</p>";
     if (!studyLoading) {
