@@ -27,10 +27,12 @@
   var currentUser = null;  /* Firebase user, set by setupAuth */
   /* ---------- Study Materials ADMIN-ONLY gate (owner, 2026-12-09) ----------
      "Akn just live korbo only admin": until the public opening planned
-     26 Dec 2026, the Study Materials nav item and every #/study route
-     are visible ONLY when signed in as the admin. Public visitors see
-     no nav item and a Coming soon page; study.js is not even loaded
-     for them. TO OPEN TO THE PUBLIC (26 Dec): change the one line
+     26 Dec 2026, the Study Materials homepage-feed section and every
+     #/study route are visible ONLY when signed in as the admin.
+     Public visitors see no feed section and a Coming soon page;
+     study.js is not even loaded for them. (Owner 2026-12-09: Study
+     Materials lives in the homepage feed, NOT in the menu.)
+     TO OPEN TO THE PUBLIC (26 Dec): change the one line
      below to:  var STUDY_ADMIN_ONLY = false;
      Nothing else needs changing. */
   var STUDY_ADMIN_ONLY = true;
@@ -43,8 +45,8 @@
     return !STUDY_ADMIN_ONLY || isStudyAdmin(currentUser);
   }
   function applyStudyGate() {
-    var a = document.querySelector('[data-nav="study"]');
-    if (a) a.style.display = studyGateOpen() ? "" : "none";
+    var sec = document.getElementById("studyFeed");
+    if (sec) sec.style.display = studyGateOpen() ? "" : "none";
   }
   var PER_PAGE = 12;
   var state = { q: "", title: "", author: "", category: "", language: "", year: "",
@@ -111,6 +113,8 @@
     "adv.allCat": { bn: "সব বিভাগ", en: "All Categories" },
     "adv.allLang": { bn: "সব ভাষা", en: "All Languages" },
     "adv.go": { bn: "অনুসন্ধান করুন", en: "Search" },
+    "study.materials": { bn: "\u099f\u09bf \u0989\u09aa\u0995\u09b0\u09a3", en: "materials" },
+    "study.comingSoon": { bn: "\u09b6\u09c0\u0998\u09cd\u09b0\u0987 \u0986\u09b8\u099b\u09c7", en: "Coming soon" },
     "stats.total": { bn: "মোট বই", en: "Total Books" },
     "stats.bn": { bn: "বাংলা বই", en: "Bangla Books" },
     "stats.en": { bn: "ইংরেজি বই", en: "English Books" },
@@ -586,7 +590,10 @@
       currentUser = user || null;
       studyAuthResolved = true;
       applyStudyGate();
-      if (studyGateOpen() !== wasOpen && (location.hash || "").indexOf("#/study") === 0) route();
+      var _h = location.hash || "";
+      if (studyGateOpen() !== wasOpen &&
+          (_h.indexOf("#/study") === 0 || _h === "" || _h === "#" ||
+           _h.indexOf("#/") === 0 && _h.length <= 3)) route();
       if (user) {
         var name = user.displayName || user.email || t("user");
         var photo = user.photoURL ? '<img class="auth-avatar" src="' + esc(user.photoURL) + '" alt="" onerror="this.style.display=\'none\'">' : "";
@@ -601,7 +608,7 @@
     }
     auth.onAuthStateChanged(renderUser);
   }
-  applyStudyGate();  /* nav hidden for public until admin auth resolves */
+  applyStudyGate();  /* feed section hidden for public until admin auth resolves */
   setupAuth();
   document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -881,6 +888,79 @@
       onePerCat: onePerCat, authors: authors, cats: cats, series: seriesCounts() };
   }
 
+
+  /* ---------- Study Materials homepage feed section ----------
+     Owner 2026-12-09: in the feed, not the menu. Rendered only when
+     studyGateOpen() (admin-only until 26 Dec), so public visitors
+     never see it and the seed file is never fetched for them. */
+  var STUDY_FEED_CATS = [
+    ["class-5", "Class 5 Written Part"], ["class-6", "Class 6 Written Part"],
+    ["class-7", "Class 7 Written Part"], ["class-8", "Class 8 Written Part"],
+    ["class-9", "Class 9 Written Part"], ["class-10", "Class 10 Written Part"],
+    ["question-bank", "\u09aa\u09cd\u09b0\u09b6\u09cd\u09a8 \u09ac\u09cd\u09af\u09be\u0982\u0995"]
+  ];
+  var studyCounts = null;  /* slug -> published item count */
+  function studyCountLabel(slug) {
+    if (!studyCounts) return "";
+    var n = studyCounts[slug] || 0;
+    return n > 0 ? fmt(n) + " " + t("study.materials") : t("study.comingSoon");
+  }
+  function studyFeedHtml() {
+    if (!studyGateOpen()) return "";
+    var cards = STUDY_FEED_CATS.map(function (c) {
+      return '<a class="study-feed-card" href="#/study/cat/' + c[0] + '"><b>' +
+        esc(c[1]) + '</b><span data-study-count="' + c[0] + '">' +
+        studyCountLabel(c[0]) + "</span></a>";
+    }).join("");
+    return '<section class="block study-feed" id="studyFeed">' +
+      '<a class="study-feed-banner" href="#/study">' +
+      '<span class="study-feed-eyebrow">MY DIGITAL LIBRARY</span>' +
+      '<span class="study-feed-title">Study Materials</span>' +
+      '<span class="study-feed-sub">Class 6 to 10 \u2014 Written Part</span></a>' +
+      '<div class="study-feed-grid">' + cards + "</div></section>";
+  }
+  function loadStudyCounts() {
+    if (studyCounts || !studyGateOpen()) return;
+    fetch("data/study-seed.json").then(function (r) {
+      if (!r.ok) throw new Error("seed");
+      return r.json();
+    }).then(function (data) {
+      var byId = {};
+      (data.items || []).forEach(function (it) { byId[it.id] = it; });
+      var db = (typeof firebase !== "undefined" && firebase.firestore)
+        ? firebase.firestore() : null;
+      var remote = db
+        ? db.collection("study_materials").where("status", "==", "published").get()
+            .then(function (snap) {
+              snap.forEach(function (d) { var v = d.data(); v.id = d.id; byId[d.id] = v; });
+            }).catch(function () {})
+        : Promise.resolve();
+      return remote.then(function () {
+        var today = new Date().toISOString().slice(0, 10);
+        var counts = {};
+        Object.keys(byId).forEach(function (id) {
+          var it = byId[id];
+          if (!it || it.deleted || (it.status || "published") !== "published") return;
+          if (it.publishAt && it.publishAt > today) return;
+          var cats = (it.categories || []).map(function (s) {
+            return s === "question-banks" ? "question-bank" : s;
+          }).filter(function (s) {
+            return STUDY_FEED_CATS.some(function (c) { return c[0] === s; });
+          });
+          if (!cats.length) {
+            var m = /^Class (\d+)$/.exec(it.level || "");
+            if (m && +m[1] >= 5 && +m[1] <= 10) cats = ["class-" + m[1]];
+          }
+          cats.forEach(function (s) { counts[s] = (counts[s] || 0) + 1; });
+        });
+        studyCounts = counts;
+        document.querySelectorAll("[data-study-count]").forEach(function (el) {
+          el.textContent = studyCountLabel(el.getAttribute("data-study-count"));
+        });
+      });
+    }).catch(function () { /* cards still link; counts stay blank */ });
+  }
+
   function renderHome() {
     var D = homeData();
     var total = D.total, bn = D.bn, en = D.en, ar = D.ar, ur = D.ur, free = D.free;
@@ -894,6 +974,7 @@
       '<div class="stat"><b>' + fmt(en) + '</b><span>' + t("stats.en") + '</span></div>' +
       '<div class="stat"><b>' + fmt(free) + '</b><span>' + t("stats.free") + '</span></div>' +
       "</div></section>";
+    h += studyFeedHtml();
 
     if (onePerCat.length) {
       h += '<section class="block"><div class="section-head"><h2>' + t("sec.onePerCat") + '</h2><a class="link" href="#/categories">' + t("see.allCats") + '</a></div><p class="muted">' + t("sec.onePerCatSub") + '</p>' + gridHtml(onePerCat) + "</section>";
@@ -933,6 +1014,7 @@
 
     view.innerHTML = h;
     bindHome();
+    loadStudyCounts();
   }
 
   function seriesCounts() {

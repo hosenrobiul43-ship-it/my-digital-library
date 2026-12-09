@@ -371,3 +371,20 @@ footer .copy { border-top: 1px solid rgba(255,255,255,.15); margin-top: 20px; pa
   .hero-share .btn { flex: 1 1 calc(50% - 4px); }
   .header-stats { font-size: .8rem; gap: 10px; flex-basis: 100%; order: 10; }
 }
+
+/* Study Materials homepage feed section (owner 2026-12-09) */
+.study-feed-banner { display: block; background: var(--navy); border: 1px solid var(--gold);
+  border-radius: var(--radius); padding: 18px 20px; text-decoration: none; }
+.study-feed-eyebrow { display: block; color: var(--gold); font-size: .72rem;
+  font-weight: 700; letter-spacing: .14em; }
+.study-feed-title { display: block; color: #fff; font-size: 1.55rem; font-weight: 800;
+  line-height: 1.25; margin: 2px 0; }
+.study-feed-sub { display: block; color: #cdd8e6; font-size: .95rem; }
+.study-feed-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;
+  margin-top: 10px; }
+@media (min-width: 720px) { .study-feed-grid { grid-template-columns: repeat(4, 1fr); } }
+.study-feed-card { display: block; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 14px 16px; text-decoration: none; color: var(--text); }
+.study-feed-card:hover { border-color: var(--gold); }
+.study-feed-card b { display: block; font-size: 1rem; line-height: 1.35; }
+.study-feed-card span { display: block; margin-top: 3px; font-size: .85rem; color: var(--muted); }

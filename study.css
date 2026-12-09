@@ -210,3 +210,8 @@ html[data-theme="dark"] .sm-stat b { color: var(--gold); }
   body { background: #fff; }
   .sm-article { max-width: none; }
 }
+
+.sm-chip:disabled, .sm-chip-soon { opacity: .45; cursor: default; }
+.sm-chip .sm-chip-n { opacity: .75; font-weight: 400; font-size: .85em; }
+.sm-soon { text-align: center; padding: 30px 16px 44px; }
+.sm-soon-big { font-size: 1.7rem; font-weight: 700; margin: 0 0 6px; }

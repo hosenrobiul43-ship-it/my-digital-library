@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "categories": [
   {
    "slug": "all",
@@ -8,88 +8,46 @@
    "icon": "📚"
   },
   {
-   "slug": "pdf",
-   "bn": "পিডিএফ উপকরণ",
-   "en": "PDF Materials",
-   "icon": "📄"
+   "slug": "class-5",
+   "bn": "Class 5 Written Part",
+   "en": "Class 5 Written Part",
+   "icon": "5️⃣"
   },
   {
-   "slug": "articles",
-   "bn": "এক পৃষ্ঠার লেখা",
-   "en": "Single Page Articles",
-   "icon": "✍️"
+   "slug": "class-6",
+   "bn": "Class 6 Written Part",
+   "en": "Class 6 Written Part",
+   "icon": "6️⃣"
   },
   {
-   "slug": "class-notes",
-   "bn": "ক্লাস নোট",
-   "en": "Class Notes",
-   "icon": "📝"
+   "slug": "class-7",
+   "bn": "Class 7 Written Part",
+   "en": "Class 7 Written Part",
+   "icon": "7️⃣"
   },
   {
-   "slug": "assignments",
-   "bn": "অ্যাসাইনমেন্ট",
-   "en": "Assignments",
-   "icon": "🗂️"
+   "slug": "class-8",
+   "bn": "Class 8 Written Part",
+   "en": "Class 8 Written Part",
+   "icon": "8️⃣"
   },
   {
-   "slug": "prev-questions",
-   "bn": "বিগত বছরের প্রশ্ন",
-   "en": "Previous Year Questions",
-   "icon": "🕘"
+   "slug": "class-9",
+   "bn": "Class 9 Written Part",
+   "en": "Class 9 Written Part",
+   "icon": "9️⃣"
   },
   {
-   "slug": "exam-suggestions",
-   "bn": "পরীক্ষার সাজেশন",
-   "en": "Exam Suggestions",
-   "icon": "🎯"
+   "slug": "class-10",
+   "bn": "Class 10 Written Part",
+   "en": "Class 10 Written Part",
+   "icon": "🔟"
   },
   {
-   "slug": "question-banks",
+   "slug": "question-bank",
    "bn": "প্রশ্ন ব্যাংক",
-   "en": "Question Banks",
+   "en": "Question Bank",
    "icon": "❓"
-  },
-  {
-   "slug": "academic",
-   "bn": "একাডেমিক রিসোর্স",
-   "en": "Academic Resources",
-   "icon": "🎓"
-  },
-  {
-   "slug": "ssc-hsc",
-   "bn": "এসএসসি ও এইচএসসি",
-   "en": "SSC & HSC",
-   "icon": "🏫"
-  },
-  {
-   "slug": "honours-degree",
-   "bn": "অনার্স ও ডিগ্রি",
-   "en": "Honours & Degree",
-   "icon": "🏛️"
-  },
-  {
-   "slug": "admission",
-   "bn": "বিশ্ববিদ্যালয় ভর্তি",
-   "en": "University Admission",
-   "icon": "🚪"
-  },
-  {
-   "slug": "job-bcs",
-   "bn": "চাকরি ও বিসিএস",
-   "en": "Job & BCS Preparation",
-   "icon": "💼"
-  },
-  {
-   "slug": "english-learning",
-   "bn": "ইংরেজি শেখা",
-   "en": "English Learning",
-   "icon": "🔤"
-  },
-  {
-   "slug": "other",
-   "bn": "অন্যান্য শিক্ষা উপকরণ",
-   "en": "Other Educational Resources",
-   "icon": "🧩"
   }
  ],
  "collections": [
@@ -169,8 +127,7 @@
    "title": "A Journey by Train",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-6"
    ],
    "level": "Class 6",
    "subject": "English",
@@ -187,15 +144,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "paragraph"
   },
   {
    "id": "c6-duties-of-a-student",
    "title": "Duties of a Student",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-6"
    ],
    "level": "Class 6",
    "subject": "English",
@@ -212,15 +169,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "paragraph"
   },
   {
    "id": "c6-seasons-of-bangladesh",
    "title": "Seasons of Bangladesh",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-6"
    ],
    "level": "Class 6",
    "subject": "English",
@@ -237,14 +194,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "paragraph"
   },
   {
    "id": "c5-abedon-chuti-4th",
    "title": "আবেদনপত্র: ৪র্থ ঘণ্টার পর ছুটি চেয়ে প্রধান শিক্ষকের নিকট আবেদন",
    "type": "article",
    "categories": [
-    "articles"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "বাংলা",
@@ -261,14 +219,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "abedonpotro"
   },
   {
    "id": "c5-abedon-football",
    "title": "আবেদনপত্র: আন্তঃবিদ্যালয় ফুটবল খেলা উপভোগের জন্য ছুটির আবেদন",
    "type": "article",
    "categories": [
-    "articles"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "বাংলা",
@@ -285,14 +244,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "abedonpotro"
   },
   {
    "id": "c5-chithi-buddhijibi",
    "title": "চিঠি: শহীদ বুদ্ধিজীবী দিবস উদযাপনের প্রস্তুতি জানিয়ে বন্ধুর কাছে চিঠি",
    "type": "article",
    "categories": [
-    "articles"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "বাংলা",
@@ -309,14 +269,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "chithi"
   },
   {
    "id": "c5-rochona-posha-prani",
    "title": "রচনা: পোষা প্রাণী",
    "type": "article",
    "categories": [
-    "articles"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "বাংলা",
@@ -333,14 +294,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "rochona"
   },
   {
    "id": "c5-rochona-kutir-shilpo",
    "title": "রচনা: কুটির শিল্প",
    "type": "article",
    "categories": [
-    "articles"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "বাংলা",
@@ -357,14 +319,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "rochona"
   },
   {
    "id": "c5-rochona-smoronio",
    "title": "রচনা: স্মরণীয় যাঁরা, বরণীয় যাঁরা",
    "type": "article",
    "categories": [
-    "articles"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "বাংলা",
@@ -381,15 +344,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "rochona"
   },
   {
    "id": "c5-comp-sundarbans",
    "title": "The Sundarbans (A Field Trip)",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "English",
@@ -406,15 +369,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "composition"
   },
   {
    "id": "c5-comp-railway-station",
    "title": "A Railway Station",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "English",
@@ -431,15 +394,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "composition"
   },
   {
    "id": "c5-comp-wall-magazine",
    "title": "A Wall Magazine",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "English",
@@ -456,15 +419,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "composition"
   },
   {
    "id": "c5-comp-english-club",
    "title": "An English Language Club",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "English",
@@ -481,15 +444,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "composition"
   },
   {
    "id": "c5-letter-sundarbans",
    "title": "Letter to Your Friend about How the Sundarbans Help Us",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "English",
@@ -506,15 +469,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "letter"
   },
   {
    "id": "c5-letter-field-trip",
    "title": "Letter to Your Friend about a Field Trip You Enjoyed",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "English",
@@ -531,15 +494,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "letter"
   },
   {
    "id": "c5-letter-healthy-food",
    "title": "Letter to Your Cousin about the Benefits of Eating Healthy Foods",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-5"
    ],
    "level": "Class 5",
    "subject": "English",
@@ -556,15 +519,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "letter"
   },
   {
    "id": "c7-letter-games-sports",
    "title": "Letter: Importance of Games and Sports in Our Daily Life",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -582,15 +545,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "letter"
   },
   {
    "id": "c7-application-free-studentship",
    "title": "Application for Full Free Studentship",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -608,15 +571,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "application"
   },
   {
    "id": "c7-letter-regular-study",
    "title": "Letter: Advising to Be Regular in Study",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -634,15 +597,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "letter"
   },
   {
    "id": "c7-email-bad-habits",
    "title": "E-mail: Advising to Avoid Bad Habits",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -660,15 +623,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "email"
   },
   {
    "id": "c7-email-winter-vacation",
    "title": "E-mail: How You Will Spend Your Winter Vacation",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -686,15 +649,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "email"
   },
   {
    "id": "c7-email-picnic",
    "title": "E-mail: Describing a Picnic You Have Enjoyed",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -712,15 +675,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "email"
   },
   {
    "id": "c7-comp-reading-newspaper",
    "title": "Importance of Reading Newspaper",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -738,15 +701,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "composition"
   },
   {
    "id": "c7-comp-game-you-like",
    "title": "The Game You Like Most",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -764,15 +727,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "composition"
   },
   {
    "id": "c7-comp-discipline",
    "title": "Discipline",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -790,15 +753,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "composition"
   },
   {
    "id": "c7-story-play-death",
    "title": "Completing Story: What Is Play to One Causes Death to Another",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -816,15 +779,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "completing-story"
   },
   {
    "id": "c7-story-two-rats",
    "title": "Completing Story: Two Rats and the Monkey",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -842,15 +805,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "completing-story"
   },
   {
    "id": "c7-story-abdul-kader-zillani",
    "title": "Completing Story: Hazrat Abdul Kader Zillani",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -868,15 +831,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "completing-story"
   },
   {
    "id": "c7-story-grasp-all",
    "title": "Completing Story: Grasp All, Lose All",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -894,15 +857,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "completing-story"
   },
   {
    "id": "c7-para-global-warming",
    "title": "Global Warming",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -920,15 +883,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "paragraph"
   },
   {
    "id": "c7-para-favourite-sportsman",
    "title": "Your Favourite Sportsman",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -946,15 +909,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "paragraph"
   },
   {
    "id": "c7-para-travelling",
    "title": "Travelling",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -972,15 +935,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "paragraph"
   },
   {
    "id": "c7-para-good-teacher",
    "title": "A Good Teacher",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -998,15 +961,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "paragraph"
   },
   {
    "id": "c7-dialogue-sports-day",
    "title": "Dialogue: Sports Day of Your School",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -1024,15 +987,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "dialogue"
   },
   {
    "id": "c7-dialogue-mobile-phone",
    "title": "Dialogue: Use of Mobile Phone",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -1050,15 +1013,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "dialogue"
   },
   {
    "id": "c7-dialogue-climate-change",
    "title": "Dialogue: Climate Change",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -1076,15 +1039,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "dialogue"
   },
   {
    "id": "c7-dialogue-physical-exercise",
    "title": "Dialogue: Importance of Physical Exercise",
    "type": "article",
    "categories": [
-    "articles",
-    "english-learning"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "English",
@@ -1102,15 +1065,16 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": "dialogue"
   },
   {
    "id": "c7-ict-mcq-practice",
    "title": "Class 7 ICT MCQ Practice (30 Questions)",
    "type": "mcq",
    "categories": [
-    "question-banks",
-    "academic"
+    "class-7",
+    "question-bank"
    ],
    "level": "Class 7",
    "subject": "ICT",
@@ -1434,15 +1398,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": ""
   },
   {
    "id": "c7-ict-exam-paper-2026",
    "title": "সপ্তম শ্রেণি ICT বার্ষিক পরীক্ষার প্রশ্নপত্র ২০২৬ (PDF)",
    "type": "pdf",
    "categories": [
-    "pdf",
-    "question-banks"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "ICT",
@@ -1460,15 +1424,15 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": ""
   },
   {
    "id": "c7-ict-answer-key-2026",
    "title": "সপ্তম শ্রেণি ICT MCQ উত্তরপত্র ২০২৬ (PDF)",
    "type": "pdf",
    "categories": [
-    "pdf",
-    "question-banks"
+    "class-7"
    ],
    "level": "Class 7",
    "subject": "ICT",
@@ -1486,7 +1450,8 @@
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",
-   "source": "seed"
+   "source": "seed",
+   "wtype": ""
   }
  ]
 }

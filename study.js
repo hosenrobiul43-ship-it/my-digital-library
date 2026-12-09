@@ -79,6 +79,9 @@
     typePdf: { bn: "PDF", en: "PDF" },
     typeArticle: { bn: "লেখা", en: "Article" },
     typeMcq: { bn: "MCQ", en: "MCQ" },
+    comingSoon: { bn: "\u09b6\u09c0\u0998\u09cd\u09b0\u0987 \u0986\u09b8\u099b\u09c7", en: "Coming soon" },
+    comingSoonClass: { bn: "\u098f\u0987 \u09b6\u09cd\u09b0\u09c7\u09a3\u09bf\u09b0 Written Part \u09b6\u09c0\u0998\u09cd\u09b0\u0987 \u09af\u09cb\u0997 \u0995\u09b0\u09be \u09b9\u09ac\u09c7\u0964",
+               en: "Written Part materials for this class will be added soon." },
     typeNotes: { bn: "নোট", en: "Notes" }
   };
   function t(k) { var e = STR[k]; return e ? (e[lang()] || e.bn) : k; }
@@ -151,7 +154,7 @@
       if (!map[it.id]) order.push(it.id);
       map[it.id] = it; /* Firestore wins on id clash */
     });
-    return order.map(function (id) { return map[id]; });
+    return order.map(function (id) { return normalizeItem(map[id]); });
   }
   function todayStr() { return new Date().toISOString().slice(0, 10); }
   function isPublic(it) {
@@ -174,6 +177,82 @@
   function catName(slug) {
     var c = catBySlug(slug);
     return c ? (lang() === "en" ? c.en : c.bn) : slug;
+  }
+
+  /* Writing types (Written Part) — the filter chips inside each
+     class category page. [slug, bn label, en label] */
+  var WTYPES = [
+    ["paragraph", "Paragraph", "Paragraph"],
+    ["composition", "Composition", "Composition"],
+    ["letter", "Letter", "Letter"],
+    ["application", "Application", "Application"],
+    ["email", "Email", "Email"],
+    ["dialogue", "Dialogue", "Dialogue"],
+    ["completing-story", "Completing Story", "Completing Story"],
+    ["story", "Story", "Story"],
+    ["rochona", "\u09b0\u099a\u09a8\u09be", "Rochona"],
+    ["chithi", "\u099a\u09bf\u09a0\u09bf", "Chithi"],
+    ["abedonpotro", "\u0986\u09ac\u09c7\u09a6\u09a8\u09aa\u09a4\u09cd\u09b0", "Abedonpotro"]
+  ];
+  /* Shown greyed on empty class pages so students see what is coming. */
+  var STANDARD_WTYPES = ["paragraph", "composition", "letter",
+    "application", "email", "dialogue", "completing-story"];
+  function wtypeLabel(w) {
+    var found = "";
+    WTYPES.forEach(function (x) {
+      if (x[0] === w) found = lang() === "en" ? x[2] : x[1];
+    });
+    return found;
+  }
+  function wtypeLabels(w) {
+    var found = "";
+    WTYPES.forEach(function (x) { if (x[0] === w) found = x[1] + " " + x[2]; });
+    return found;
+  }
+  function wtypeOf(it) {
+    if (it.wtype) return it.wtype;
+    var map = { paragraph: "paragraph", composition: "composition",
+      letter: "letter", application: "application", email: "email",
+      "e-mail": "email", dialogue: "dialogue", story: "story",
+      "completing story": "completing-story",
+      "\u09b0\u099a\u09a8\u09be": "rochona",
+      "\u099a\u09bf\u09a0\u09bf": "chithi",
+      "\u0986\u09ac\u09c7\u09a6\u09a8\u09aa\u09a4\u09cd\u09b0": "abedonpotro" };
+    var found = "";
+    (it.tags || []).forEach(function (tg) {
+      var k = String(tg).toLowerCase();
+      if (!found && map[k]) found = map[k];
+    });
+    return found;
+  }
+  /* Generic categories used before 2026-12-09 -> nearest new
+     category, so old links and Firestore items saved with old
+     slugs keep working instead of landing on a blank page. */
+  var LEGACY_CAT = { pdf: "all", articles: "all", "class-notes": "all",
+    assignments: "all", "prev-questions": "question-bank",
+    "exam-suggestions": "all", "question-banks": "question-bank",
+    academic: "all", "ssc-hsc": "class-10", "honours-degree": "all",
+    admission: "all", "job-bcs": "all", "english-learning": "all",
+    other: "all" };
+  function classSlugOf(it) {
+    var m = /^Class (\d+)$/.exec(it.level || "");
+    if (!m) return null;
+    var n = parseInt(m[1], 10);
+    return n >= 5 && n <= 10 ? "class-" + n : null;
+  }
+  function normalizeItem(it) {
+    var cats = (it.categories || []).map(function (s) {
+      return LEGACY_CAT[s] || s;
+    }).filter(function (s, i, arr) {
+      return s !== "all" && arr.indexOf(s) === i;
+    });
+    if (!cats.length) {
+      var cs = classSlugOf(it);
+      if (cs) cats = [cs];
+    }
+    it.categories = cats;
+    if (!it.wtype) it.wtype = wtypeOf(it);
+    return it;
   }
   function viewsOf(it) { return (counters[it.id] && counters[it.id].views) || 0; }
   function downloadsOf(it) { return (counters[it.id] && counters[it.id].downloads) || 0; }
@@ -216,6 +295,9 @@
   }
 
   /* ---------------- shared rendering ---------------- */
+  function badgeLabel(it) {
+    return wtypeLabel(wtypeOf(it)) || typeLabel(it.type);
+  }
   function typeLabel(type) {
     return t(type === "pdf" ? "typePdf" : type === "mcq" ? "typeMcq"
            : type === "notes" ? "typeNotes" : "typeArticle");
@@ -227,7 +309,7 @@
   function cardHtml(it) {
     var v = viewsOf(it), dl = downloadsOf(it);
     var meta = '<span class="sm-badge">' + esc(it.level || "") + "</span>" +
-      '<span class="sm-badge sm-badge-type">' + esc(typeLabel(it.type)) + "</span>" +
+      '<span class="sm-badge sm-badge-type">' + esc(badgeLabel(it)) + "</span>" +
       (it.subject ? "<span>" + esc(it.subject) + "</span>" : "") +
       (v > 0 ? "<span>👁 " + fmt(v) + "</span>" : "") +
       (dl > 0 ? "<span>⬇ " + fmt(dl) + "</span>" : "");
@@ -250,6 +332,7 @@
       var c = catBySlug(s); return c ? c.bn + " " + c.en : s;
     }).join(" ");
     return (it.title + " " + (it.tags || []).join(" ") + " " + (it.level || "") + " " +
+            wtypeLabels(wtypeOf(it)) + " " +
             (it.subject || "") + " " + cats + " " + (it.excerpt || "")).toLowerCase();
   }
   function searchItems(q) {
@@ -276,7 +359,10 @@
       return '<a class="sm-cat-card' + (c.slug === "all" ? " sm-cat-all" : "") +
         '" href="#/study/cat/' + c.slug + '"><span class="sm-cat-icon" aria-hidden="true">' +
         c.icon + '</span><span>' + esc(lang() === "en" ? c.en : c.bn) +
-        '<span class="sm-cat-count">' + fmt(counts[c.slug] || 0) + " " + t("materials") +
+        '<span class="sm-cat-count">' +
+        ((counts[c.slug] || 0) > 0
+          ? fmt(counts[c.slug]) + " " + t("materials")
+          : t("comingSoon")) +
         "</span></span></a>";
     }).join("");
 
@@ -341,13 +427,27 @@
 
   /* ---------------- category / browse / search ---------------- */
   function renderBrowse(slug, query) {
+    var preset = "all";
+    if (LEGACY_CAT[slug]) {
+      if (slug === "pdf") preset = "pdf";
+      slug = LEGACY_CAT[slug];
+    }
     var cat = catBySlug(slug) || catBySlug("all");
-    var typeFilter = "all", sort = "latest";
+    var typeFilter = preset, sort = "latest";
     var q = (query && query.get("q")) || "";
+    function inCat(it) {
+      return cat.slug === "all" ||
+        (it.categories || []).indexOf(cat.slug) !== -1;
+    }
+    /* An item's chip: its writing type, else its format (PDF/MCQ). */
+    function chipKey(it) { return wtypeOf(it) || it.type || "article"; }
+    function chipLabel(key) {
+      return wtypeLabel(key) || typeLabel(key);
+    }
     function current() {
       var list = searchItems(q).filter(function (it) {
-        if (cat.slug !== "all" && (it.categories || []).indexOf(cat.slug) === -1) return false;
-        if (typeFilter !== "all" && it.type !== typeFilter) return false;
+        if (!inCat(it)) return false;
+        if (typeFilter !== "all" && chipKey(it) !== typeFilter) return false;
         return true;
       });
       if (sort === "popular") list.sort(function (a, b) { return viewsOf(b) - viewsOf(a); });
@@ -355,16 +455,45 @@
       else list.sort(byLatest);
       return list;
     }
-    function draw() {
-      var list = current();
-      var chips = [["all", t("all")], ["pdf", t("typePdf")], ["article", t("typeArticle")],
-                   ["notes", t("typeNotes")], ["mcq", t("typeMcq")]].map(function (c) {
-        return '<button type="button" class="sm-chip' + (typeFilter === c[0] ? " on" : "") +
-          '" data-sm-type="' + c[0] + '">' + c[1] + "</button>";
+    function chipsHtml(base) {
+      if (!base.length) {
+        /* Empty class: standard Written Part types, greyed out. */
+        return STANDARD_WTYPES.map(function (w) {
+          return '<button type="button" class="sm-chip sm-chip-soon" disabled>' +
+            esc(wtypeLabel(w)) + "</button>";
+        }).join("");
+      }
+      var counts = {};
+      base.forEach(function (it) {
+        var k = chipKey(it);
+        counts[k] = (counts[k] || 0) + 1;
+      });
+      var order = WTYPES.map(function (x) { return x[0]; })
+        .concat(["pdf", "mcq", "notes", "article"])
+        .filter(function (k) { return counts[k] > 0; });
+      var chips = [['all', t("all"), base.length]].concat(
+        order.map(function (k) { return [k, chipLabel(k), counts[k]]; }));
+      return chips.map(function (c) {
+        return '<button type="button" class="sm-chip' +
+          (typeFilter === c[0] ? " on" : "") + '" data-sm-type="' + c[0] + '">' +
+          esc(c[1]) + ' <span class="sm-chip-n">(' + fmt(c[2]) + ")</span></button>";
       }).join("");
-      view.innerHTML = '<div class="sm-wrap">' +
+    }
+    function draw() {
+      var base = publicItems().filter(inCat);
+      var head = '<div class="sm-wrap">' +
         '<p class="sm-crumb"><a href="#/study">' + t("back") + "</a></p>" +
-        '<h1 class="sm-page-title">' + esc(lang() === "en" ? cat.en : cat.bn) + "</h1>" +
+        '<h1 class="sm-page-title">' + esc(lang() === "en" ? cat.en : cat.bn) + "</h1>";
+      if (!base.length) {
+        view.innerHTML = head +
+          '<div class="sm-chips" role="group" aria-label="Type filter">' +
+          chipsHtml(base) + "</div>" +
+          '<div class="sm-soon"><p class="sm-soon-big">' + t("comingSoon") +
+          '</p><p class="muted">' + t("comingSoonClass") + "</p></div></div>";
+        return;
+      }
+      var list = current();
+      view.innerHTML = head +
         '<div class="sm-toolbar"><form class="sm-search" id="smBrowseSearch" role="search">' +
         '<input type="search" id="smBrowseQ" value="' + esc(q) + '" placeholder="' +
         esc(t("searchPh")) + '" aria-label="' + esc(t("search")) + '">' +
@@ -374,7 +503,8 @@
         '<option value="popular"' + (sort === "popular" ? " selected" : "") + ">" + t("sortPopular") + "</option>" +
         '<option value="title"' + (sort === "title" ? " selected" : "") + ">" + t("sortTitle") + "</option>" +
         "</select></div>" +
-        '<div class="sm-chips" role="group" aria-label="Type filter">' + chips + "</div>" +
+        '<div class="sm-chips" role="group" aria-label="Type filter">' +
+        chipsHtml(base) + "</div>" +
         '<p class="muted">' + fmt(list.length) + " " + t("materials") + "</p>" +
         (list.length ? gridHtml(list) : '<p class="sm-empty">' + t("emptySearch") + "</p>") +
         "</div>";
@@ -491,7 +621,7 @@
     var v = viewsOf(it), dl = downloadsOf(it);
     var head = '<p class="sm-crumb"><a href="#/study">' + t("back") + "</a></p>" +
       '<div class="sm-meta"><span class="sm-badge">' + esc(it.level || "") + "</span>" +
-      '<span class="sm-badge sm-badge-type">' + esc(typeLabel(it.type)) + "</span>" +
+      '<span class="sm-badge sm-badge-type">' + esc(badgeLabel(it)) + "</span>" +
       (it.subject ? "<span>" + esc(it.subject) + "</span>" : "") +
       (v > 0 ? "<span>👁 " + fmt(v) + " " + t("views") + "</span>" : "") +
       (dl > 0 ? "<span>⬇ " + fmt(dl) + " " + t("downloads") + "</span>" : "") + "</div>" +
@@ -657,6 +787,12 @@
       '<option value="notes">' + t("typeNotes") + "</option>" +
       '<option value="pdf">' + t("typePdf") + "</option>" +
       '<option value="mcq">' + t("typeMcq") + "</option></select></div>" +
+      '<div class="sm-field"><label for="smSubWtype">' +
+      (bn ? "''' + esc(LEKHAR_DHORON) + '''" : "Writing Type") + '</label>' +
+      '<select id="smSubWtype"><option value="">\u2014</option>' +
+      WTYPES.map(function (x) {
+        return '<option value="' + x[0] + '">' + esc(bn ? x[1] : x[2]) + "</option>";
+      }).join("") + "</select></div>" +
       '<div class="sm-field"><label for="smSubLevel">' + (bn ? "শ্রেণি / স্তর" : "Class / Level") + '</label>' +
       '<input type="text" id="smSubLevel" maxlength="40" placeholder="Class 7 / SSC / HSC"></div>' +
       '<div class="sm-field"><label for="smSubBody">' + (bn ? "লেখা" : "Content") + '</label>' +
@@ -680,6 +816,7 @@
       var data = {
         title: document.getElementById("smSubTitle").value.trim(),
         category: document.getElementById("smSubCat").value,
+        wtype: document.getElementById("smSubWtype").value,
         type: document.getElementById("smSubType").value,
         level: document.getElementById("smSubLevel").value.trim(),
         body: document.getElementById("smSubBody").value.trim(),
@@ -853,7 +990,12 @@
             }).join("");
             var doc = {
               title: sub.title, type: sub.type || "article",
-              categories: [sub.category || "other"], level: sub.level || "",
+              categories: [LEGACY_CAT[sub.category] && LEGACY_CAT[sub.category] !== "all"
+                ? LEGACY_CAT[sub.category]
+                : (sub.category && sub.category !== "all" && !LEGACY_CAT[sub.category]
+                    ? sub.category
+                    : (classSlugOf(sub) || "class-6"))],
+              wtype: sub.wtype || "", level: sub.level || "",
               subject: "", tags: [], excerpt: String(sub.body || "").slice(0, 140),
               bodyHtml: sanitize(bodyHtml), pdfUrl: sub.pdfUrl || null, quiz: null,
               featured: false, author: sub.submitterName || "Robiul Hosen",
@@ -897,7 +1039,7 @@
     adminGate(function () {
       var bn = lang() !== "en";
       var isNew = id === "new";
-      var it = isNew ? { id: "", title: "", type: "article", categories: ["articles"],
+      var it = isNew ? { id: "", title: "", type: "article", categories: ["class-6"],
                          level: "", subject: "", tags: [], excerpt: "", bodyHtml: "",
                          pdfUrl: "", quiz: null, featured: false, status: "draft",
                          publishAt: "", revisions: [] }
@@ -929,6 +1071,14 @@
         ["article", "notes", "pdf", "mcq"].map(function (ty) {
           return '<option value="' + ty + '"' + (it.type === ty ? " selected" : "") + ">" +
             typeLabel(ty) + "</option>";
+        }).join("") + "</select></div>" +
+        '<div class="sm-field"><label for="smEdWtype">' +
+        (bn ? "''' + esc(LEKHAR_DHORON) + '''" : "Writing Type") + '</label>' +
+        '<select id="smEdWtype"><option value="">\u2014</option>' +
+        WTYPES.map(function (x) {
+          return '<option value="' + x[0] + '"' +
+            (wtypeOf(it) === x[0] ? " selected" : "") + ">" +
+            esc(bn ? x[1] : x[2]) + "</option>";
         }).join("") + "</select></div>" +
         '<div class="sm-field"><label>' + t("categories") + '</label>' +
         '<div class="sm-checks">' + catChecks + "</div></div>" +
@@ -1043,7 +1193,8 @@
                            bodyHtml: it.bodyHtml || "" });
         }
         var doc = {
-          title: title, type: type, categories: cats.length ? cats : ["other"],
+          title: title, type: type, categories: cats.length ? cats : ["class-6"],
+          wtype: document.getElementById("smEdWtype").value,
           level: document.getElementById("smEdLevel").value.trim(),
           subject: document.getElementById("smEdSubject").value.trim(),
           tags: document.getElementById("smEdTags").value.split(",")
