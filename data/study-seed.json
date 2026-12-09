@@ -119,6 +119,95 @@
     "c7-ict-answer-key-2026",
     "c7-ict-mcq-practice"
    ]
+  },
+  {
+   "id": "ew-english-writing-full-set",
+   "titleEn": "English Writing Full Set (Classes 6–10)",
+   "titleBn": "English Writing Full Set (Classes 6–10)",
+   "descEn": "Complete model answers + writing guide: stories, dialogues, letters, paragraphs, applications and compositions, one page per topic.",
+   "descBn": "Complete model answers + writing guide: stories, dialogues, letters, paragraphs, applications and compositions, one page per topic.",
+   "itemIds": [
+    "ew-c6-completing-story-unity-is-strength-the-old-farmer-and-his-sons",
+    "ew-c6-completing-story-where-there-is-a-will-there-is-a-way-the-thirsty-crow",
+    "ew-c6-completing-story-slow-and-steady-wins-the-race-the-hare-and-the-tortoise",
+    "ew-c6-completing-story-honesty-is-the-best-policy-the-woodcutter-and-the-axe",
+    "ew-c7-completing-story-honesty-is-the-best-policy-the-honest-rickshaw-puller",
+    "ew-c7-completing-story-devotion-to-mother-bayazid-bostami",
+    "ew-c7-completing-story-a-friend-in-need-is-a-friend-indeed-two-friends-and-a-bear",
+    "ew-c7-completing-story-grasp-all-lose-all-the-farmer-and-the-goose",
+    "ew-c6-completing-story-who-will-bell-the-cat",
+    "ew-c7-completing-story-sheikh-saadi-s-dress",
+    "ew-c7-completing-story-robert-bruce-and-the-spider",
+    "ew-c7-dialogue-importance-of-learning-english",
+    "ew-c7-dialogue-tree-plantation",
+    "ew-c7-dialogue-reading-newspapers",
+    "ew-c8-dialogue-preparation-for-the-upcoming-exam",
+    "ew-c8-dialogue-uses-and-abuses-of-mobile-phones-and-the-internet",
+    "ew-c7-dialogue-a-doctor-and-a-patient",
+    "ew-c9-dialogue-bad-effects-of-smoking-and-drug-addiction",
+    "ew-c8-dialogue-aim-in-life",
+    "ew-c7-letter-thanking-a-friend-for-a-birthday-gift",
+    "ew-c7-letter-thanking-a-friend-for-hospitality",
+    "ew-c7-letter-inviting-a-friend-to-your-birthday-party",
+    "ew-c8-letter-inviting-a-friend-to-your-sister-s-marriage",
+    "ew-c8-letter-describing-your-aim-in-life",
+    "ew-c8-letter-describing-your-preparation-for-the-exam",
+    "ew-c9-letter-advising-a-younger-brother-to-be-serious-in-studies",
+    "ew-c9-letter-advising-a-friend-to-avoid-bad-company",
+    "ew-c8-letter-congratulating-a-friend-on-brilliant-success",
+    "ew-c9-letter-condoling-a-friend-on-the-death-of-a-parent",
+    "ew-c7-letter-describing-a-picnic",
+    "ew-c8-letter-describing-a-historical-place",
+    "ew-c6-paragraph-a-school-library",
+    "ew-c7-paragraph-a-school-magazine",
+    "ew-c6-paragraph-a-tea-stall",
+    "ew-c7-paragraph-a-street-hawker",
+    "ew-c6-paragraph-a-rickshaw-puller",
+    "ew-c7-paragraph-a-book-fair",
+    "ew-c7-paragraph-a-village-fair",
+    "ew-c8-paragraph-traffic-jam",
+    "ew-c8-paragraph-load-shedding",
+    "ew-c8-paragraph-tree-plantation",
+    "ew-c9-paragraph-deforestation",
+    "ew-c9-paragraph-environment-pollution",
+    "ew-c9-paragraph-water-pollution",
+    "ew-c10-paragraph-air-pollution",
+    "ew-c6-paragraph-a-winter-morning",
+    "ew-c6-paragraph-a-rainy-day",
+    "ew-c6-paragraph-early-rising",
+    "ew-c7-paragraph-physical-exercise",
+    "ew-c10-paragraph-price-hike",
+    "ew-c7-paragraph-our-national-flag",
+    "ew-c8-paragraph-international-mother-language-day",
+    "ew-c8-application-application-for-leave-of-absence",
+    "ew-c8-application-application-for-early-leave",
+    "ew-c8-application-application-for-setting-up-a-school-canteen",
+    "ew-c9-application-application-for-setting-up-a-computer-club",
+    "ew-c9-application-application-for-setting-up-a-debating-club",
+    "ew-c9-application-application-for-increasing-library-facilities",
+    "ew-c10-application-application-for-a-transfer-certificate",
+    "ew-c10-application-application-for-a-testimonial",
+    "ew-c10-application-application-for-full-free-studentship-help-from-poor-fund",
+    "ew-c9-application-application-for-permission-to-go-on-a-study-tour-picnic",
+    "ew-c10-application-application-to-the-dc-uno-for-relief-goods",
+    "ew-c7-composition-the-season-you-like-most",
+    "ew-c7-composition-a-journey-by-train",
+    "ew-c7-composition-a-journey-by-boat",
+    "ew-c8-composition-a-journey-by-bus",
+    "ew-c8-composition-your-aim-in-life",
+    "ew-c7-composition-your-favourite-hobby",
+    "ew-c9-composition-wonders-of-modern-science",
+    "ew-c9-composition-computer",
+    "ew-c8-composition-television",
+    "ew-c9-composition-importance-of-reading-newspaper",
+    "ew-c8-composition-physical-exercise",
+    "ew-c9-composition-student-life-and-duties-of-a-student",
+    "ew-c10-composition-tree-plantation",
+    "ew-c10-composition-floods-in-bangladesh",
+    "ew-c10-composition-population-problem-in-bangladesh",
+    "ew-english-writing-guide",
+    "ew-english-writing-full-set-pdf"
+   ]
   }
  ],
  "items": [
@@ -1447,6 +1536,2094 @@
    "pdfUrl": "study-files/class-7-ict-answer-key-2026.pdf",
    "quiz": null,
    "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": ""
+  },
+  {
+   "id": "ew-c6-completing-story-unity-is-strength-the-old-farmer-and-his-sons",
+   "title": "Unity is Strength (The Old Farmer and His Sons)",
+   "type": "article",
+   "categories": [
+    "class-6"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "completing story",
+    "class 6",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A farmer had three sons. They were strong but always quarrelled with one another. The farmer was very worried. One day, he called his sons a…",
+   "bodyHtml": "<p>A farmer had three sons. They were strong but always quarrelled with one another. The farmer was very worried. One day, he called his sons and asked them to bring a bundle of sticks. He tied the sticks together and told each son to break the bundle. They tried one after another, but none could break it. Then the farmer untied the bundle and gave them the sticks separately. This time, each son broke a stick easily. The farmer said, “You are like these sticks. If you remain united, nobody can harm you. If you quarrel and remain separate, your enemies will defeat you.” The sons understood their mistake. They promised to live together peacefully and help one another. From that day, they stopped quarrelling and worked together. The farmer became happy.</p>\n<p><strong>Moral:</strong> Unity is strength.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "completing-story"
+  },
+  {
+   "id": "ew-c6-completing-story-where-there-is-a-will-there-is-a-way-the-thirsty-crow",
+   "title": "Where There is a Will, There is a Way (The Thirsty Crow)",
+   "type": "article",
+   "categories": [
+    "class-6"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "completing story",
+    "class 6",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "One hot summer day, a crow became very thirsty. It flew here and there in search of water but could not find any. At last, it saw a pitcher…",
+   "bodyHtml": "<p>One hot summer day, a crow became very thirsty. It flew here and there in search of water but could not find any. At last, it saw a pitcher near a house. The crow looked inside and found a little water at the bottom. Its beak could not reach the water. It tried to overturn the pitcher, but it was too heavy. Then it noticed some small stones nearby. A clever idea came to its mind. It picked up the stones one by one and dropped them into the pitcher. Slowly, the water level rose. After dropping many stones, the water came within its reach. The crow drank the water and flew away happily. It did not give up when the first attempt failed. It used its intelligence and patience to solve the problem.</p>\n<p><strong>Moral:</strong> Where there is a will, there is a way.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "completing-story"
+  },
+  {
+   "id": "ew-c6-completing-story-slow-and-steady-wins-the-race-the-hare-and-the-tortoise",
+   "title": "Slow and Steady Wins the Race (The Hare and the Tortoise)",
+   "type": "article",
+   "categories": [
+    "class-6"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "completing story",
+    "class 6",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "One day, a hare laughed at a tortoise for walking slowly. The tortoise felt hurt and challenged the hare to a race. The hare accepted the ch…",
+   "bodyHtml": "<p>One day, a hare laughed at a tortoise for walking slowly. The tortoise felt hurt and challenged the hare to a race. The hare accepted the challenge confidently. On the day of the race, many animals gathered to watch. The race began, and the hare ran very fast. Soon it went far ahead. Thinking that the tortoise was still far behind, the hare lay down under a tree and fell asleep. The tortoise continued walking slowly but steadily. It did not stop or become discouraged. After some time, it passed the sleeping hare and reached the finishing point. When the hare woke up, it ran as fast as it could, but it was too late. The tortoise had already won the race. The hare felt ashamed and learned a lesson.</p>\n<p><strong>Moral:</strong> Slow and steady wins the race.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "completing-story"
+  },
+  {
+   "id": "ew-c6-completing-story-honesty-is-the-best-policy-the-woodcutter-and-the-axe",
+   "title": "Honesty is the Best Policy (The Woodcutter and the Axe)",
+   "type": "article",
+   "categories": [
+    "class-6"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "completing story",
+    "class 6",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Once there lived a poor woodcutter near a forest. One day, while cutting wood beside a river, his axe slipped from his hand and fell into th…",
+   "bodyHtml": "<p>Once there lived a poor woodcutter near a forest. One day, while cutting wood beside a river, his axe slipped from his hand and fell into the deep water. He became very sad because the axe was his only means of earning a living. Hearing his cries, a fairy appeared and asked what had happened. She dived into the river and brought out a golden axe. The woodcutter said that it was not his. She then brought a silver axe, but he refused that too. Finally, she brought his old iron axe. The woodcutter happily recognised it. Pleased with his honesty, the fairy gave him all three axes as a reward. The woodcutter returned home joyfully. His honesty brought him unexpected good fortune.</p>\n<p><strong>Moral:</strong> Honesty is the best policy.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "completing-story"
+  },
+  {
+   "id": "ew-c7-completing-story-honesty-is-the-best-policy-the-honest-rickshaw-puller",
+   "title": "Honesty is the Best Policy (The Honest Rickshaw Puller)",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "completing story",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "One evening, an honest rickshaw puller was returning home after a long day's work. He found a small bag lying on the road. He opened it and…",
+   "bodyHtml": "<p>One evening, an honest rickshaw puller was returning home after a long day's work. He found a small bag lying on the road. He opened it and saw money and some important papers inside. Although he was</p>\n<p>poor, he did not keep the bag. He went to the nearby police station and handed it over to the officer. The officer checked the papers and found the owner's address. Soon the owner arrived. He was a businessman who had been searching anxiously for the bag. He checked it and found everything safe. He offered the rickshaw puller a reward. At first, the man politely refused, but the owner insisted and thanked him warmly. The rickshaw puller returned home with a peaceful mind. His honesty earned him respect.</p>\n<p><strong>Moral:</strong> Honesty is the best policy.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "completing-story"
+  },
+  {
+   "id": "ew-c7-completing-story-devotion-to-mother-bayazid-bostami",
+   "title": "Devotion to Mother (Bayazid Bostami)",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "completing story",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Bayazid Bostami was known for his deep love and respect for his mother. One night, his mother asked him to bring her a glass of water. He we…",
+   "bodyHtml": "<p>Bayazid Bostami was known for his deep love and respect for his mother. One night, his mother asked him to bring her a glass of water. He went to fetch water, but when he returned, he found her asleep. He did not want to disturb her. So he stood beside her bed, holding the glass of water. He waited patiently throughout the night. In the morning, his mother woke up and saw him standing there with the glass. She was deeply moved by his love and devotion. She prayed for his well-being. Bayazid believed that serving and respecting one's mother was a great duty. His action teaches us to be patient, loving and respectful towards our parents.</p>\n<p><strong>Moral:</strong> Love and serve your parents.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "completing-story"
+  },
+  {
+   "id": "ew-c7-completing-story-a-friend-in-need-is-a-friend-indeed-two-friends-and-a-bear",
+   "title": "A Friend in Need is a Friend Indeed (Two Friends and a Bear)",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "completing story",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Two friends were walking through a forest. They promised to help each other in danger. Suddenly, a bear appeared. One friend quickly climbed…",
+   "bodyHtml": "<p>Two friends were walking through a forest. They promised to help each other in danger. Suddenly, a bear appeared. One friend quickly climbed a tree, forgetting his companion. The other man could not climb. He remembered that a bear usually does not touch a dead body, so he lay on the ground and held his breath. The bear came near him, sniffed his face and ears, and then went away. When the danger had passed, the friend in the tree climbed down and asked what the bear had whispered. The other replied, “The bear advised me not to trust a friend who leaves me in danger.” The first friend felt ashamed. He realised that friendship requires loyalty and courage.</p>\n<p><strong>Moral:</strong> A friend in need is a friend indeed.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "completing-story"
+  },
+  {
+   "id": "ew-c7-completing-story-grasp-all-lose-all-the-farmer-and-the-goose",
+   "title": "Grasp All, Lose All (The Farmer and the Goose)",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "completing story",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A farmer had a wonderful goose that laid a golden egg every morning. The farmer sold the eggs and soon became rich. But he was not satisfied…",
+   "bodyHtml": "<p>A farmer had a wonderful goose that laid a golden egg every morning. The farmer sold the eggs and soon became rich. But he was not satisfied. He wanted to become richer quickly. He thought that the goose must have a store of gold inside its body. One day, he killed the goose and cut it open. To his great disappointment, he found no gold inside. The goose was dead, and he would never receive another golden egg. He realised that his greed had destroyed his source of wealth. He regretted his foolish act, but it was too late. If he had been patient, he could have continued receiving golden eggs.</p>\n<p><strong>Moral:</strong> Grasp all, lose all.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "completing-story"
+  },
+  {
+   "id": "ew-c6-completing-story-who-will-bell-the-cat",
+   "title": "Who Will Bell the Cat?",
+   "type": "article",
+   "categories": [
+    "class-6"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "completing story",
+    "class 6",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A group of mice lived in a house. They were always afraid of a cat that hunted them every day. One evening, they held a meeting to find a wa…",
+   "bodyHtml": "<p>A group of mice lived in a house. They were always afraid of a cat that hunted them every day. One evening, they held a meeting to find a way to escape the danger. Many suggestions were made, but none seemed useful. At last, a young mouse proposed that they should tie a bell around the cat's neck. Then they would hear the bell and run away whenever the cat came near. All the mice cheered at the clever idea. But an old mouse asked, “Who will bell the cat?” Nobody answered. They all understood that the plan was easy to suggest but difficult and dangerous to carry out. The meeting ended without a solution.</p>\n<p><strong>Moral:</strong> It is easier to propose a plan than to carry it out.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "completing-story"
+  },
+  {
+   "id": "ew-c7-completing-story-sheikh-saadi-s-dress",
+   "title": "Sheikh Saadi's Dress",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "completing story",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Sheikh Saadi, the famous Persian poet, once went to a rich man's house wearing simple clothes. The servants did not show him proper respect…",
+   "bodyHtml": "<p>Sheikh Saadi, the famous Persian poet, once went to a rich man's house wearing simple clothes. The servants did not show him proper respect because they judged him by his appearance. Later, Saadi returned wearing a fine dress. This time, the host welcomed him warmly and offered him delicious food. Saadi began putting food into the sleeves of his dress. The host was surprised and asked why he was doing so. Saadi replied, “The food is for my dress, not for me. When I came in ordinary clothes, you did</p>\n<p>not respect me. Now you welcome my dress.” The host understood his mistake and felt ashamed. The story teaches us not to judge people by their clothes or wealth.</p>\n<p><strong>Moral:</strong> Never judge a person by appearance.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "completing-story"
+  },
+  {
+   "id": "ew-c7-completing-story-robert-bruce-and-the-spider",
+   "title": "Robert Bruce and the Spider",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "completing story",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Robert Bruce, the King of Scotland, fought many battles against his enemies but was defeated repeatedly. Disappointed and hopeless, he hid i…",
+   "bodyHtml": "<p>Robert Bruce, the King of Scotland, fought many battles against his enemies but was defeated repeatedly. Disappointed and hopeless, he hid in a cave. One day, he saw a spider trying to climb up a wall. It failed again and again, but it did not give up. At last, after several attempts, it reached the top. Bruce watched the spider carefully and felt inspired. He thought that if a tiny spider could continue trying, he should not lose courage. He gathered his soldiers and prepared for another battle. This time, he fought bravely and won. The spider taught him the value of patience and perseverance.</p>\n<p><strong>Moral:</strong> Never give up; perseverance brings success.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "completing-story"
+  },
+  {
+   "id": "ew-c7-dialogue-importance-of-learning-english",
+   "title": "Importance of Learning English",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Rafi: Hello, Sami. Why are you learning English so seriously? Sami: Because English is an international language and it is important for edu…",
+   "bodyHtml": "<p><strong>Rafi:</strong> Hello, Sami. Why are you learning English so seriously?</p>\n<p><strong>Sami:</strong> Because English is an international language and it is important for education and communication.</p>\n<p><strong>Rafi:</strong> How can it help us in our studies?</p>\n<p><strong>Sami:</strong> Many books, websites and research materials are written in English.</p>\n<p><strong>Rafi:</strong> It is also necessary for higher education, isn't it?</p>\n<p><strong>Sami:</strong> Of course. It helps students apply for scholarships and study abroad.</p>\n<p><strong>Rafi:</strong> How can we improve our English?</p>\n<p><strong>Sami:</strong> We should read English books, learn new words and practise speaking every day.</p>\n<p><strong>Rafi:</strong> Should we listen to English programmes?</p>\n<p><strong>Sami:</strong> Yes. Listening to news and educational videos improves our pronunciation.</p>\n<p><strong>Rafi:</strong> I often feel afraid of making mistakes.</p>\n<p><strong>Sami:</strong> Mistakes are part of learning. We should practise without fear.</p>\n<p><strong>Rafi:</strong> Thank you. I will follow your advice.</p>\n<p><strong>Sami:</strong> You are welcome. Let us practise together.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "dialogue"
+  },
+  {
+   "id": "ew-c7-dialogue-tree-plantation",
+   "title": "Tree Plantation",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Nabil: Hello, Raju. Why are you carrying some tree saplings? Raju: Our school is arranging a tree plantation programme today. Nabil: That is…",
+   "bodyHtml": "<p><strong>Nabil:</strong> Hello, Raju. Why are you carrying some tree saplings?</p>\n<p><strong>Raju:</strong> Our school is arranging a tree plantation programme today.</p>\n<p><strong>Nabil:</strong> That is excellent. Why is tree plantation important?</p>\n<p><strong>Raju:</strong> Trees give us oxygen, food, shade and wood. They also keep the environment balanced.</p>\n<p><strong>Nabil:</strong> Can trees reduce the effects of climate change?</p>\n<p><strong>Raju:</strong> Yes. Trees absorb carbon dioxide and help reduce global warming.</p>\n<p><strong>Nabil:</strong> What problems occur when people cut down trees?</p>\n<p><strong>Raju:</strong> Deforestation causes soil erosion, loss of wildlife and irregular rainfall.</p>\n<p><strong>Nabil:</strong> Where should we plant more trees?</p>\n<p><strong>Raju:</strong> We can plant them beside roads, around schools, in gardens and on unused land.</p>\n<p><strong>Nabil:</strong> We must also take care of young plants.</p>\n<p><strong>Raju:</strong> Exactly. Planting is not enough; we must water and protect them.</p>\n<p><strong>Nabil:</strong> I will plant two trees at home.</p>\n<p><strong>Raju:</strong> Wonderful. Every tree makes a difference.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "dialogue"
+  },
+  {
+   "id": "ew-c7-dialogue-reading-newspapers",
+   "title": "Reading Newspapers",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Mina: Good morning, Tania. What are you reading? Tania: I am reading today's newspaper. Mina: Why do you read newspapers regularly? Tania: T…",
+   "bodyHtml": "<p><strong>Mina:</strong> Good morning, Tania. What are you reading?</p>\n<p><strong>Tania:</strong> I am reading today's newspaper.</p>\n<p><strong>Mina:</strong> Why do you read newspapers regularly?</p>\n<p><strong>Tania:</strong> They keep me informed about national and international events.</p>\n<p><strong>Mina:</strong> Do newspapers help students?</p>\n<p><strong>Tania:</strong> Certainly. They improve vocabulary, general knowledge and reading skills.</p>\n<p><strong>Mina:</strong> Which pages do you read most?</p>\n<p><strong>Tania:</strong> I read education, science, sports and editorial pages.</p>\n<p><strong>Mina:</strong> Can newspapers help us prepare for examinations?</p>\n<p><strong>Tania:</strong> Yes. They provide current affairs and useful information for writing.</p>\n<p><strong>Mina:</strong> Should we believe every report we read?</p>\n<p><strong>Tania:</strong> No. We should compare reliable sources and think critically.</p>\n<p><strong>Mina:</strong> I will start reading a newspaper every day.</p>\n<p><strong>Tania:</strong> That is a very good habit.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "dialogue"
+  },
+  {
+   "id": "ew-c8-dialogue-preparation-for-the-upcoming-exam",
+   "title": "Preparation for the Upcoming Exam",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Rana: Hello, Karim. How is your preparation for the upcoming examination? Karim: It is going well, but I still have some chapters to revise.…",
+   "bodyHtml": "<p><strong>Rana:</strong> Hello, Karim. How is your preparation for the upcoming examination?</p>\n<p><strong>Karim:</strong> It is going well, but I still have some chapters to revise.</p>\n<p><strong>Rana:</strong> Have you made a study routine?</p>\n<p><strong>Karim:</strong> Yes. I study difficult subjects in the morning and revise at night.</p>\n<p><strong>Rana:</strong> Do you practise previous questions?</p>\n<p><strong>Karim:</strong> Yes. They help me understand the question pattern and manage time.</p>\n<p><strong>Rana:</strong> What about English writing?</p>\n<p><strong>Karim:</strong> I practise paragraphs, dialogues, letters and compositions regularly.</p>\n<p><strong>Rana:</strong> Do you take breaks while studying?</p>\n<p><strong>Karim:</strong> Yes. Short breaks help me stay focused.</p>\n<p><strong>Rana:</strong> You should also sleep properly.</p>\n<p><strong>Karim:</strong> I agree. Good health is important for good performance.</p>\n<p><strong>Rana:</strong> Let us revise together tomorrow.</p>\n<p><strong>Karim:</strong> That will be helpful. See you then.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "dialogue"
+  },
+  {
+   "id": "ew-c8-dialogue-uses-and-abuses-of-mobile-phones-and-the-internet",
+   "title": "Uses and Abuses of Mobile Phones and the Internet",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Sohan: Do you think mobile phones and the internet are useful? Arif: Yes. They help us communicate, learn and find information quickly. Soha…",
+   "bodyHtml": "<p><strong>Sohan:</strong> Do you think mobile phones and the internet are useful?</p>\n<p><strong>Arif:</strong> Yes. They help us communicate, learn and find information quickly.</p>\n<p><strong>Sohan:</strong> How can students use them for education?</p>\n<p><strong>Arif:</strong> They can attend online classes, read e-books and watch educational lessons.</p>\n<p><strong>Sohan:</strong> But many students spend too much time on games and social media.</p>\n<p><strong>Arif:</strong> That is one of their major abuses. It wastes time and affects concentration.</p>\n<p><strong>Sohan:</strong> Can excessive use harm our health?</p>\n<p><strong>Arif:</strong> Yes. It may cause eye strain, sleep problems and lack of physical activity.</p>\n<p><strong>Sohan:</strong> What about online safety?</p>\n<p><strong>Arif:</strong> We should protect passwords and personal information and avoid suspicious links.</p>\n<p><strong>Sohan:</strong> How can we use these tools wisely?</p>\n<p><strong>Arif:</strong> We should set time limits and use them mainly for useful purposes.</p>\n<p><strong>Sohan:</strong> I will reduce unnecessary screen time.</p>\n<p><strong>Arif:</strong> Good. Technology should help us, not control us.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "dialogue"
+  },
+  {
+   "id": "ew-c7-dialogue-a-doctor-and-a-patient",
+   "title": "A Doctor and a Patient",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Doctor: Good morning. What is your problem? Patient: Good morning, doctor. I have had a fever and a headache since yesterday. Doctor: Do you…",
+   "bodyHtml": "<p><strong>Doctor:</strong> Good morning. What is your problem?</p>\n<p><strong>Patient:</strong> Good morning, doctor. I have had a fever and a headache since yesterday.</p>\n<p><strong>Doctor:</strong> Do you also have a cough or a sore throat?</p>\n<p><strong>Patient:</strong> Yes, I have a mild cough and feel weak.</p>\n<p><strong>Doctor:</strong> Have you measured your temperature?</p>\n<p><strong>Patient:</strong> Yes. It was higher than normal last night.</p>\n<p><strong>Doctor:</strong> I will examine you. Please tell me if you have any other symptoms.</p>\n<p><strong>Patient:</strong> I have lost my appetite too.</p>\n<p><strong>Doctor:</strong> You should rest, drink enough safe water and take the prescribed medicine.</p>\n<p><strong>Patient:</strong> Do I need any tests?</p>\n<p><strong>Doctor:</strong> If the fever continues or becomes severe, we may need some tests.</p>\n<p><strong>Patient:</strong> What should I avoid?</p>\n<p><strong>Doctor:</strong> Avoid self-medication and take medicine only as directed.</p>\n<p><strong>Patient:</strong> Thank you, doctor.</p>\n<p><strong>Doctor:</strong> You are welcome. Come back if your condition does not improve.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "dialogue"
+  },
+  {
+   "id": "ew-c9-dialogue-bad-effects-of-smoking-and-drug-addiction",
+   "title": "Bad Effects of Smoking and Drug Addiction",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Rafi: I am worried about some young people in our area. They have started smoking. Hasan: That is dangerous. Smoking harms the lungs and hea…",
+   "bodyHtml": "<p><strong>Rafi:</strong> I am worried about some young people in our area. They have started smoking.</p>\n<p><strong>Hasan:</strong> That is dangerous. Smoking harms the lungs and heart.</p>\n<p><strong>Rafi:</strong> Some of them also take harmful drugs.</p>\n<p><strong>Hasan:</strong> Drug addiction can destroy health, education, family life and future opportunities.</p>\n<p><strong>Rafi:</strong> Why do young people become addicted?</p>\n<p><strong>Hasan:</strong> Peer pressure, curiosity, stress and bad company may influence them.</p>\n<p><strong>Rafi:</strong> How can we prevent this problem?</p>\n<p><strong>Hasan:</strong> We should raise awareness, choose good friends and take part in sports and cultural activities.</p>\n<p><strong>Rafi:</strong> What should an addicted person do?</p>\n<p><strong>Hasan:</strong> They should seek help from family members and qualified health professionals.</p>\n<p><strong>Rafi:</strong> We should arrange an awareness programme at school.</p>\n<p><strong>Hasan:</strong> That is a good idea. Prevention and support are both important.</p>\n<p><strong>Rafi:</strong> Let us talk to our teachers.</p>\n<p><strong>Hasan:</strong> Certainly. We can work together for a healthier community.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "dialogue"
+  },
+  {
+   "id": "ew-c8-dialogue-aim-in-life",
+   "title": "Aim in Life",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "dialogue",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Nayeem: Hello, Farhan. Have you decided on your aim in life? Farhan: Yes. I want to become a doctor. Nayeem: Why have you chosen this profes…",
+   "bodyHtml": "<p><strong>Nayeem:</strong> Hello, Farhan. Have you decided on your aim in life?</p>\n<p><strong>Farhan:</strong> Yes. I want to become a doctor.</p>\n<p><strong>Nayeem:</strong> Why have you chosen this profession?</p>\n<p><strong>Farhan:</strong> I want to serve sick people, especially those who cannot afford treatment.</p>\n<p><strong>Nayeem:</strong> It is a noble aim. What are you doing to achieve it?</p>\n<p><strong>Farhan:</strong> I am studying regularly, especially science subjects, and improving my English.</p>\n<p><strong>Nayeem:</strong> You will need patience and hard work.</p>\n<p><strong>Farhan:</strong> I know. I also want to develop kindness and responsibility.</p>\n<p><strong>Nayeem:</strong> My aim is to become a teacher.</p>\n<p><strong>Farhan:</strong> That is also a respected profession. Teachers help build the nation.</p>\n<p><strong>Nayeem:</strong> We should choose an aim according to our interests and abilities.</p>\n<p><strong>Farhan:</strong> Exactly. Then we must work honestly to achieve it.</p>\n<p><strong>Nayeem:</strong> I hope both of us will succeed.</p>\n<p><strong>Farhan:</strong> Thank you. Best wishes to you too.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "dialogue"
+  },
+  {
+   "id": "ew-c7-letter-thanking-a-friend-for-a-birthday-gift",
+   "title": "Thanking a Friend for a Birthday Gift",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Rafi, I hope you are well. I am also fine. I received the beautiful wristwatch you sent me on my birthday. It was a wonderful surprise.…",
+   "bodyHtml": "<p>Dear Rafi,</p>\n<p>I hope you are well. I am also fine. I received the beautiful wristwatch you sent me on my birthday. It was a wonderful surprise. I liked the design and colour very much. Your gift made my birthday more memorable. I am especially happy because you remembered my special day despite being busy. Please accept my heartfelt thanks. I hope we will meet soon. Convey my regards to your parents.</p>\n<p>Yours lovingly,<br>Sami</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c7-letter-thanking-a-friend-for-hospitality",
+   "title": "Thanking a Friend for Hospitality",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Hasan, I reached home safely yesterday. I am writing to thank you and your family for the warm hospitality during my stay at your house…",
+   "bodyHtml": "<p>Dear Hasan,</p>\n<p>I reached home safely yesterday. I am writing to thank you and your family for the warm hospitality during my stay at your house. You took me to several interesting places and made me feel at home. I enjoyed the delicious food and the time we spent together. Your parents were very kind to me. I shall always remember those happy days. Please thank them on my behalf. I hope you will visit us soon.</p>\n<p>Yours ever,<br>Rafi</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c7-letter-inviting-a-friend-to-your-birthday-party",
+   "title": "Inviting a Friend to Your Birthday Party",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Nabil, My birthday is on 15 January. I am going to arrange a small party at our residence at 5 p.m. I would be very happy if you joined…",
+   "bodyHtml": "<p>Dear Nabil,</p>\n<p>My birthday is on 15 January. I am going to arrange a small party at our residence at 5 p.m. I would be very happy if you joined us. Some of our close friends will also attend. There will be games, music and refreshments. Your presence will make the occasion more enjoyable. Please come in time and do not forget to bring your cheerful smile. I am eagerly waiting for you.</p>\n<p>Yours lovingly,<br>Sohan</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c8-letter-inviting-a-friend-to-your-sister-s-marriage",
+   "title": "Inviting a Friend to Your Sister's Marriage",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Karim, I am very happy to inform you that my elder sister's marriage ceremony will take place on 20 February at our residence. The wedd…",
+   "bodyHtml": "<p>Dear Karim,</p>\n<p>I am very happy to inform you that my elder sister's marriage ceremony will take place on 20 February at our residence. The wedding reception will begin at 7 p.m. We have invited our relatives and close friends. I sincerely hope you will attend the ceremony with your family. Your presence will make our happiness complete. Please arrive a little early so that we can spend some time together.</p>\n<p>Yours affectionately,<br>Rana</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c8-letter-describing-your-aim-in-life",
+   "title": "Describing Your Aim in Life",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Arif, You wanted to know about my aim in life. My aim is to become a teacher. I believe education is the foundation of a developed nati…",
+   "bodyHtml": "<p>Dear Arif,</p>\n<p>You wanted to know about my aim in life. My aim is to become a teacher. I believe education is the foundation of a developed nation. A good teacher helps students gain knowledge, build character and become responsible citizens. I want to teach children, especially those who have limited educational opportunities. To achieve my aim, I am studying regularly and trying to improve my communication skills. I know that success requires patience, discipline and hard work. Please pray for me.</p>\n<p>Yours ever,<br>Nayeem</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c8-letter-describing-your-preparation-for-the-exam",
+   "title": "Describing Your Preparation for the Exam",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Rafi, You asked about my preparation for the upcoming examination. I have made a balanced study routine and am following it carefully.…",
+   "bodyHtml": "<p>Dear Rafi,</p>\n<p>You asked about my preparation for the upcoming examination. I have made a balanced study routine and am following it carefully. I revise each subject every day and give extra time to the difficult chapters. I also solve previous examination questions and practise English writing. I take short breaks and get enough sleep to remain healthy. I hope to complete my revision before the examination begins. Please follow a routine too. I wish you success.</p>\n<p>Yours lovingly,<br>Sami</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c9-letter-advising-a-younger-brother-to-be-serious-in-studies",
+   "title": "Advising a Younger Brother to Be Serious in Studies",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Imran, I have heard that you are not paying proper attention to your studies. I am worried about you. Student life is the best time to…",
+   "bodyHtml": "<p>Dear Imran,</p>\n<p>I have heard that you are not paying proper attention to your studies. I am worried about you. Student life is the best time to prepare for the future. You should attend classes regularly, listen to your teachers and revise lessons every day. Make a simple routine and follow it sincerely. Do not waste too much time on mobile games or social media. Remember that regular effort is more useful than studying only before examinations. I hope you will take my advice seriously.</p>\n<p>Your loving brother,<br>Rafi</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c9-letter-advising-a-friend-to-avoid-bad-company",
+   "title": "Advising a Friend to Avoid Bad Company",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Hasan, I have recently heard that you are spending time with some boys who often miss classes and engage in harmful activities. I am wr…",
+   "bodyHtml": "<p>Dear Hasan,</p>\n<p>I have recently heard that you are spending time with some boys who often miss classes and engage in harmful activities. I am writing because I care about you. Bad company can gradually damage your character, studies and future. Choose friends who are honest, helpful and serious about their goals. Spend your free time reading, playing sports and taking part in positive activities. You have many talents, and I do not want you to waste them. Please think carefully about your choices.</p>\n<p>Your sincere friend,<br>Nabil</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c8-letter-congratulating-a-friend-on-brilliant-success",
+   "title": "Congratulating a Friend on Brilliant Success",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Karim, I am delighted to learn that you have achieved brilliant success in the examination. Please accept my heartiest congratulations.…",
+   "bodyHtml": "<p>Dear Karim,</p>\n<p>I am delighted to learn that you have achieved brilliant success in the examination. Please accept my heartiest congratulations. Your result is the reward for your hard work, patience and dedication. I know how sincerely you studied throughout the year. Your success has made your family and friends proud. I hope you will continue this excellent performance in your future studies. Please convey my regards to your parents. I wish you even greater success ahead.</p>\n<p>Yours ever,<br>Rana</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c9-letter-condoling-a-friend-on-the-death-of-a-parent",
+   "title": "Condoling a Friend on the Death of a Parent",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Rafi, I was deeply shocked and saddened to hear about the death of your beloved father. Please accept my heartfelt sympathy. I know tha…",
+   "bodyHtml": "<p>Dear Rafi,</p>\n<p>I was deeply shocked and saddened to hear about the death of your beloved father. Please accept my heartfelt sympathy. I know that no words can remove your sorrow at this difficult time. Your father was a kind and respected person, and his memory will remain with everyone who knew him. Please stay strong and take care of your family. I pray that you and your family find patience and comfort. If you need any help, please let me know.</p>\n<p>Yours sincerely,<br>Sami</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c7-letter-describing-a-picnic",
+   "title": "Describing a Picnic",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Nabil, Last Friday, we went on a picnic to a beautiful place beside a river. We started early in the morning by bus. The weather was pl…",
+   "bodyHtml": "<p>Dear Nabil,</p>\n<p>Last Friday, we went on a picnic to a beautiful place beside a river. We started early in the morning by bus. The weather was pleasant, and everyone was excited. After reaching the spot, we enjoyed the natural beauty, played games and took photographs. Some of us helped prepare lunch, and we ate together under the trees. In the afternoon, we visited a nearby market and returned home before evening. It was a joyful day that I shall remember for a long time.</p>\n<p>Yours lovingly,<br>Hasan</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c8-letter-describing-a-historical-place",
+   "title": "Describing a Historical Place",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "letter",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Dear Arif, Recently, I visited a historical place with my classmates and teachers. We learned about its history, architecture and cultural i…",
+   "bodyHtml": "<p>Dear Arif,</p>\n<p>Recently, I visited a historical place with my classmates and teachers. We learned about its history, architecture and cultural importance. The old buildings and monuments reminded us of the people and events of the past. Our teacher explained how the place is connected with the history of our country. I took some photographs and read the information displayed there. The visit was both enjoyable and educational. I believe students should visit historical places to learn about their heritage.</p>\n<p>Yours ever,<br>Rafi</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "letter"
+  },
+  {
+   "id": "ew-c6-paragraph-a-school-library",
+   "title": "A School Library",
+   "type": "article",
+   "categories": [
+    "class-6"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 6",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A school library is an important part of an educational institution. It is a place where students and teachers can read books, newspapers, m…",
+   "bodyHtml": "<p>A school library is an important part of an educational institution. It is a place where students and teachers can read books, newspapers, magazines and reference materials. A good library has books on literature, science, history, geography and many other subjects. It helps students gain knowledge beyond their textbooks. Students can develop the habit of reading and improve their vocabulary there. A library should be quiet, clean and well organised. Our school library has a reading room and a helpful librarian. We should use the library regularly and take proper care of its books. A school library makes learning more interesting and meaningful.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c7-paragraph-a-school-magazine",
+   "title": "A School Magazine",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A school magazine is a publication produced by a school, usually once a year. It contains poems, short stories, essays, reports, drawings an…",
+   "bodyHtml": "<p>A school magazine is a publication produced by a school, usually once a year. It contains poems, short stories, essays, reports, drawings and other creative work written by students and teachers. It gives learners an opportunity to express their thoughts and develop their writing skills. Students can learn teamwork by helping to collect, edit and publish the magazine. A school magazine also records important events and achievements of the institution. It encourages creativity, confidence and a love of literature. Every school should publish a magazine to discover and develop the talents of its students.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c6-paragraph-a-tea-stall",
+   "title": "A Tea Stall",
+   "type": "article",
+   "categories": [
+    "class-6"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 6",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A tea stall is a common sight in towns and villages of Bangladesh. It is usually a small shop beside a road, market or bus stand. People vis…",
+   "bodyHtml": "<p>A tea stall is a common sight in towns and villages of Bangladesh. It is usually a small shop beside a road, market or bus stand. People visit it to drink tea and talk with friends. A tea stall generally has a few benches and tables. The shopkeeper prepares tea and sells biscuits, bread, bananas and snacks. People from different professions gather there and discuss daily events, sports and politics. Some tea stalls remain open from early morning until late at night. A tea stall is an important place for informal social interaction, though it should be kept clean and hygienic.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c7-paragraph-a-street-hawker",
+   "title": "A Street Hawker",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A street hawker is a person who sells goods by moving from place to place. He may sell vegetables, fruits, toys, clothes, household items or…",
+   "bodyHtml": "<p>A street hawker is a person who sells goods by moving from place to place. He may sell vegetables, fruits, toys, clothes, household items or snacks. He usually carries his goods in a basket, on a cart or in a small vehicle. Street hawkers serve people who cannot easily visit large shops. They often call out to attract customers. Their income is usually small and uncertain, and they work in heat and rain. They play a role in the local economy. We should treat them respectfully and help ensure that public spaces remain clean and safe.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c6-paragraph-a-rickshaw-puller",
+   "title": "A Rickshaw Puller",
+   "type": "article",
+   "categories": [
+    "class-6"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 6",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A rickshaw puller is a familiar worker in many towns and cities of Bangladesh. He carries passengers from one place to another by pulling a…",
+   "bodyHtml": "<p>A rickshaw puller is a familiar worker in many towns and cities of Bangladesh. He carries passengers from one place to another by pulling a rickshaw. Most rickshaw pullers work hard from morning until night to support their families. Their income depends on the number of passengers and the weather. They often suffer from tiredness, heat and traffic congestion. Although their work is physically demanding, they provide an affordable transport service. We should respect their labour and pay them fairly. Better roads, safe working conditions and social support can improve their lives.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c7-paragraph-a-book-fair",
+   "title": "A Book Fair",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A book fair is an event where publishers and booksellers display and sell books. It attracts students, teachers, writers and readers. People…",
+   "bodyHtml": "<p>A book fair is an event where publishers and booksellers display and sell books. It attracts students, teachers, writers and readers. People visit book fairs to buy textbooks, novels, poetry, biographies and books on science and history. A book fair also provides an opportunity to meet writers and attend discussions. It encourages reading habits and supports the publishing industry. In Bangladesh, the Ekushey Book Fair is a well-known annual event held in February. It is connected with the spirit of the Language Movement. A book fair spreads knowledge and helps create a thoughtful society.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c7-paragraph-a-village-fair",
+   "title": "A Village Fair",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A village fair is a traditional event held in a village on a special occasion, often after a harvest or during a festival. People of all age…",
+   "bodyHtml": "<p>A village fair is a traditional event held in a village on a special occasion, often after a harvest or during a festival. People of all ages visit the fair. Many temporary shops sell toys, sweets, household goods, clothes and local products. There may be cultural programmes, folk songs, traditional games and rides for children. The fair brings villagers together and creates a festive atmosphere. It also gives local traders an opportunity to sell their products. A village fair is an important part of our rural culture and tradition.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c8-paragraph-traffic-jam",
+   "title": "Traffic Jam",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Traffic jam is a common problem in busy towns and cities. It occurs when too many vehicles use the roads at the same time and traffic cannot…",
+   "bodyHtml": "<p>Traffic jam is a common problem in busy towns and cities. It occurs when too many vehicles use the roads at the same time and traffic cannot move freely. Narrow roads, illegal parking, unplanned construction, careless driving and violation of traffic rules are some major causes. Traffic jams waste valuable time, increase fuel consumption and cause air and noise pollution. Students, office workers and patients suffer greatly. To reduce this problem, roads should be planned properly, public transport should be improved and traffic laws must be enforced. People should follow signals and avoid unnecessary parking.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c8-paragraph-load-shedding",
+   "title": "Load Shedding",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Load shedding means the temporary suspension of electricity supply in an area. It may happen when electricity demand is greater than the ava…",
+   "bodyHtml": "<p>Load shedding means the temporary suspension of electricity supply in an area. It may happen when electricity demand is greater than the available supply or when there is a problem in the power system. Load shedding disrupts studies, office work, business and industrial production. It is especially difficult during hot weather. Students cannot study properly, and hospitals and essential services may face difficulties without backup power. The authorities should improve power generation, distribution and maintenance. People should also use electricity carefully and avoid unnecessary wastage.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c8-paragraph-tree-plantation",
+   "title": "Tree Plantation",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Tree plantation means planting trees in large numbers. Trees are essential for human life and the environment. They provide oxygen, fruits,…",
+   "bodyHtml": "<p>Tree plantation means planting trees in large numbers. Trees are essential for human life and the environment. They provide oxygen, fruits, wood, shade and shelter for birds and animals. They absorb carbon dioxide, reduce soil erosion and help maintain the balance of nature. Trees also make the environment cooler and more beautiful. Deforestation increases environmental problems and contributes to climate change. We should plant trees beside roads, around schools, in gardens and on unused land. Government agencies, schools and local communities should arrange regular plantation programmes. We must also protect young trees.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c9-paragraph-deforestation",
+   "title": "Deforestation",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Deforestation means the cutting down of trees on a large scale. People clear forests for agriculture, roads, houses, industries and other pu…",
+   "bodyHtml": "<p>Deforestation means the cutting down of trees on a large scale. People clear forests for agriculture, roads, houses, industries and other purposes. It creates serious environmental problems. Trees absorb carbon dioxide and help maintain rainfall and soil quality. When forests disappear, many animals and birds lose their habitats. Soil erosion, floods, droughts and climate change may become worse. Deforestation also reduces biodiversity. We should stop illegal tree cutting, plant more trees and use forest resources responsibly. Public awareness and strict laws are necessary to protect forests for future generations.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c9-paragraph-environment-pollution",
+   "title": "Environment Pollution",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Environment pollution occurs when harmful substances make air, water or soil unsafe for living beings. Smoke from vehicles and factories, pl…",
+   "bodyHtml": "<p>Environment pollution occurs when harmful substances make air, water or soil unsafe for living beings. Smoke from vehicles and factories, plastic waste, chemicals, sewage and excessive noise are major sources of pollution. Pollution causes diseases and damages plants, animals and ecosystems. Air pollution can cause breathing problems, while polluted water spreads diseases. To reduce pollution, we should use waste bins, avoid unnecessary plastic, plant trees and treat industrial waste properly. Factories must follow environmental laws. Everyone has a responsibility to keep the environment clean and healthy.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c9-paragraph-water-pollution",
+   "title": "Water Pollution",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Water pollution means the contamination of rivers, ponds, lakes and other water sources. Industrial waste, sewage, chemicals, plastic and ag…",
+   "bodyHtml": "<p>Water pollution means the contamination of rivers, ponds, lakes and other water sources. Industrial waste, sewage, chemicals, plastic and agricultural pesticides often enter water bodies and make the water unsafe. Polluted water harms fish and other aquatic animals. It can also cause diseases such as diarrhoea and skin infections in humans. We should not throw rubbish into rivers or ponds. Factories must treat waste before releasing it. People should use safe drinking water and raise awareness about water conservation. Clean water is essential for all forms of life.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c10-paragraph-air-pollution",
+   "title": "Air Pollution",
+   "type": "article",
+   "categories": [
+    "class-10"
+   ],
+   "level": "Class 10",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 10",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Air pollution is the presence of harmful gases, smoke and dust in the air. Vehicle exhaust, factory smoke, brick kilns, burning waste and co…",
+   "bodyHtml": "<p>Air pollution is the presence of harmful gases, smoke and dust in the air. Vehicle exhaust, factory smoke, brick kilns, burning waste and construction dust are major causes. Air pollution can cause asthma, coughing, heart disease and other health problems. It also harms plants and contributes to climate change. We can reduce air pollution by using public transport, maintaining vehicles, planting trees and avoiding the burning of rubbish. Industries should use cleaner technology and follow environmental rules. Clean air is necessary for a healthy life.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c6-paragraph-a-winter-morning",
+   "title": "A Winter Morning",
+   "type": "article",
+   "categories": [
+    "class-6"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 6",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A winter morning is usually cold, misty and quiet. Sometimes dense fog covers roads, fields and trees, making it difficult to see distant ob…",
+   "bodyHtml": "<p>A winter morning is usually cold, misty and quiet. Sometimes dense fog covers roads, fields and trees, making it difficult to see distant objects. People wear warm clothes and enjoy the warmth of the sun when it appears. The poor often suffer because they cannot afford enough warm clothing. Farmers and workers start their activities after the fog becomes thinner. Children enjoy eating traditional cakes and other winter foods. A winter morning has a special beauty, especially in villages. However, we should help people who suffer from the cold.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c6-paragraph-a-rainy-day",
+   "title": "A Rainy Day",
+   "type": "article",
+   "categories": [
+    "class-6"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 6",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A rainy day is a day when it rains continuously or at intervals. The sky remains cloudy, and roads, fields and trees become wet. People ofte…",
+   "bodyHtml": "<p>A rainy day is a day when it rains continuously or at intervals. The sky remains cloudy, and roads, fields and trees become wet. People often use umbrellas or raincoats when going outside. In cities, heavy rain may cause waterlogging and traffic problems. Students and office workers sometimes face difficulties reaching their destinations. Farmers welcome rain because it helps crops grow, especially during the rainy season. Children enjoy watching the rain and playing in the water, but they should avoid unsafe places. A rainy day brings both beauty and inconvenience.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c6-paragraph-early-rising",
+   "title": "Early Rising",
+   "type": "article",
+   "categories": [
+    "class-6"
+   ],
+   "level": "Class 6",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 6",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Early rising means getting up early in the morning. It is a good habit that helps us begin the day calmly and use time properly. The morning…",
+   "bodyHtml": "<p>Early rising means getting up early in the morning. It is a good habit that helps us begin the day calmly and use time properly. The morning air is often fresh, and the surroundings are peaceful. An early riser can exercise, study and complete important tasks before the day becomes busy. Regular early rising may improve discipline and time management. To develop this habit, we should go to bed at a reasonable time and avoid using mobile phones late at night. Early rising can make our daily life more organised.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c7-paragraph-physical-exercise",
+   "title": "Physical Exercise",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Physical exercise means regular bodily activity that keeps us fit and healthy. Walking, running, cycling, swimming and playing games are com…",
+   "bodyHtml": "<p>Physical exercise means regular bodily activity that keeps us fit and healthy. Walking, running, cycling, swimming and playing games are common forms of exercise. Exercise strengthens muscles, improves blood circulation and helps maintain a healthy body weight. It can also reduce stress and improve sleep. Students should take part in physical activities instead of spending all their free time on screens. Exercise should be suitable for a person's age and health. A balanced diet and enough rest are also important. Regular physical exercise helps us lead an active and healthy life.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c10-paragraph-price-hike",
+   "title": "Price Hike",
+   "type": "article",
+   "categories": [
+    "class-10"
+   ],
+   "level": "Class 10",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 10",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Price hike means a continuous increase in the prices of essential goods and services. It creates hardship for people, especially low-income…",
+   "bodyHtml": "<p>Price hike means a continuous increase in the prices of essential goods and services. It creates hardship for people, especially low-income families. The prices of rice, oil, vegetables, transport and other necessities may rise because of supply shortages, higher production costs, inflation or market manipulation. When prices increase, families have to reduce their spending on education, healthcare and other needs. The government should monitor markets, improve supply chains and take action against illegal hoarding. Consumers should avoid panic buying. Stable prices are important for social and economic well-being.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c7-paragraph-our-national-flag",
+   "title": "Our National Flag",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "The national flag of Bangladesh is a symbol of our independence, sovereignty and national identity. It is rectangular in shape and consists…",
+   "bodyHtml": "<p>The national flag of Bangladesh is a symbol of our independence, sovereignty and national identity. It is rectangular in shape and consists of a deep green background with a red circle near the centre. The green colour represents the green landscape of our country, while the red circle reminds us of the rising sun and the sacrifices made during the Liberation War. Our flag is hoisted on important national days and at government institutions. We should show respect to it and follow the rules for displaying it. The national flag inspires us to love and serve our country.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c8-paragraph-international-mother-language-day",
+   "title": "International Mother Language Day",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "paragraph",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "International Mother Language Day is observed on 21 February every year. It honours the language martyrs who sacrificed their lives in 1952…",
+   "bodyHtml": "<p>International Mother Language Day is observed on 21 February every year. It honours the language martyrs who sacrificed their lives in 1952 to establish Bangla as a state language of the then Pakistan. The day reminds us of the importance of mother languages and linguistic diversity. People in Bangladesh visit the Shaheed Minar, offer flowers and organise cultural programmes. In 1999, UNESCO declared 21 February as International Mother Language Day. The day encourages people around the world to protect and respect their languages. We should value our mother tongue and respect all languages.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "paragraph"
+  },
+  {
+   "id": "ew-c8-application-application-for-leave-of-absence",
+   "title": "Application for Leave of Absence",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "To The Headteacher [School Name], [Address] Subject: Prayer for leave of absence. Sir, I beg most respectfully to state that I could not att…",
+   "bodyHtml": "<p>To<br>The Headteacher<br>[School Name], [Address]</p>\n<p><strong>Subject: Prayer for leave of absence.</strong></p>\n<p>Sir,</p>\n<p>I beg most respectfully to state that I could not attend school from [date] to [date] because I was suffering from fever. The doctor advised me to take rest during this period. I have now recovered and wish to continue my classes. I, therefore, pray and hope that you would kindly grant me leave of absence for those days and oblige thereby.</p>\n<p>Yours obediently,<br>[Name]<br>Class: [ ] Roll: [ ]</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "application"
+  },
+  {
+   "id": "ew-c8-application-application-for-early-leave",
+   "title": "Application for Early Leave",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "To The Headteacher [School Name], [Address] Subject: Prayer for permission to leave school early. Sir, I beg to state that I am feeling unwe…",
+   "bodyHtml": "<p>To<br>The Headteacher<br>[School Name], [Address]</p>\n<p><strong>Subject: Prayer for permission to leave school early.</strong></p>\n<p>Sir,</p>\n<p>I beg to state that I am feeling unwell today and have a severe headache. It is difficult for me to attend the remaining classes. My guardian is aware of my condition and is ready to take me home. I, therefore, request you to kindly allow me to leave school early today. I shall be grateful for your kindness.</p>\n<p>Yours obediently,<br>[Name]<br>Class: [ ] Roll: [ ]</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "application"
+  },
+  {
+   "id": "ew-c8-application-application-for-setting-up-a-school-canteen",
+   "title": "Application for Setting up a School Canteen",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "To The Headteacher [School Name], [Address] Subject: Prayer for setting up a canteen. Sir, We, the students of your school, beg to state tha…",
+   "bodyHtml": "<p>To<br>The Headteacher<br>[School Name], [Address]</p>\n<p><strong>Subject: Prayer for setting up a canteen.</strong></p>\n<p>Sir,</p>\n<p>We, the students of your school, beg to state that there is no canteen on our campus. Many students come from distant places and cannot go home during the break. As a result, they often remain hungry or buy food from unhygienic roadside shops. A clean and affordable canteen would solve this problem and provide safe food and drinking water. We, therefore, request you to kindly take necessary steps to set up a canteen on the school premises.</p>\n<p>Yours obediently,<br>The students of [Class/School]</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "application"
+  },
+  {
+   "id": "ew-c9-application-application-for-setting-up-a-computer-club",
+   "title": "Application for Setting up a Computer Club",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "To The Headteacher [School Name], [Address] Subject: Prayer for setting up a computer club. Sir, We beg to state that computer education is…",
+   "bodyHtml": "<p>To<br>The Headteacher<br>[School Name], [Address]</p>\n<p><strong>Subject: Prayer for setting up a computer club.</strong></p>\n<p>Sir,</p>\n<p>We beg to state that computer education is essential in the modern world. Many students are interested in learning basic computer skills, programming and safe internet use. However, our school has no computer club where interested students can practise together under proper guidance. A computer club would develop our practical knowledge and creativity. We, therefore, pray that you would kindly take steps to establish a computer club in our school.</p>\n<p>Yours obediently,<br>The students of [Class/School]</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "application"
+  },
+  {
+   "id": "ew-c9-application-application-for-setting-up-a-debating-club",
+   "title": "Application for Setting up a Debating Club",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "To The Headteacher [School Name], [Address] Subject: Prayer for setting up a debating club. Sir, We beg to state that debating helps student…",
+   "bodyHtml": "<p>To<br>The Headteacher<br>[School Name], [Address]</p>\n<p><strong>Subject: Prayer for setting up a debating club.</strong></p>\n<p>Sir,</p>\n<p>We beg to state that debating helps students develop confidence, logical thinking, communication skills and general knowledge. Many students of our school are interested in taking part in debates, but there is no debating club to arrange regular practice and competitions. A club under the guidance of a teacher would help us improve these skills. We, therefore, request you to kindly establish a debating club in our school.</p>\n<p>Yours obediently,<br>The students of [Class/School]</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "application"
+  },
+  {
+   "id": "ew-c9-application-application-for-increasing-library-facilities",
+   "title": "Application for Increasing Library Facilities",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "To The Headteacher [School Name], [Address] Subject: Prayer for increasing library facilities. Sir, We beg to state that our school library…",
+   "bodyHtml": "<p>To<br>The Headteacher<br>[School Name], [Address]</p>\n<p><strong>Subject: Prayer for increasing library facilities.</strong></p>\n<p>Sir,</p>\n<p>We beg to state that our school library is very useful, but its facilities are not sufficient for the growing number of students. There are not enough updated books, newspapers, reference materials and reading seats. We also need a better arrangement for issuing and returning books. More facilities would help students develop reading habits and improve their knowledge. We, therefore, pray that you would kindly take steps to increase the library facilities.</p>\n<p>Yours obediently,<br>The students of [Class/School]</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "application"
+  },
+  {
+   "id": "ew-c10-application-application-for-a-transfer-certificate",
+   "title": "Application for a Transfer Certificate",
+   "type": "article",
+   "categories": [
+    "class-10"
+   ],
+   "level": "Class 10",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 10",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "To The Headteacher [School Name], [Address] Subject: Prayer for a transfer certificate. Sir, I beg to state that my father is a government e…",
+   "bodyHtml": "<p>To<br>The Headteacher<br>[School Name], [Address]</p>\n<p><strong>Subject: Prayer for a transfer certificate.</strong></p>\n<p>Sir,</p>\n<p>I beg to state that my father is a government employee and has recently been transferred to another district. My family will move there soon, and it will not be possible for me to continue my studies at this school. I have cleared all my school dues. I, therefore, request you to kindly issue me a transfer certificate so that I can get admitted to a school in the new place.</p>\n<p>Yours obediently,<br>[Name]<br>Class: [ ] Roll: [ ]</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "application"
+  },
+  {
+   "id": "ew-c10-application-application-for-a-testimonial",
+   "title": "Application for a Testimonial",
+   "type": "article",
+   "categories": [
+    "class-10"
+   ],
+   "level": "Class 10",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 10",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "To The Headteacher [School Name], [Address] Subject: Prayer for a testimonial. Sir, I beg to state that I was a student of your school and p…",
+   "bodyHtml": "<p>To<br>The Headteacher<br>[School Name], [Address]</p>\n<p><strong>Subject: Prayer for a testimonial.</strong></p>\n<p>Sir,</p>\n<p>I beg to state that I was a student of your school and passed the [examination name] in [year]. I now need a testimonial to complete my admission process at another institution. I maintained good conduct and took part in school activities during my studies. I, therefore, request you to kindly issue me a testimonial mentioning my academic record and character.</p>\n<p>Yours obediently,<br>[Name]<br>Former Class/Roll: [ ]</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "application"
+  },
+  {
+   "id": "ew-c10-application-application-for-full-free-studentship-help-from-poor-fund",
+   "title": "Application for Full-Free Studentship / Help from Poor Fund",
+   "type": "article",
+   "categories": [
+    "class-10"
+   ],
+   "level": "Class 10",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 10",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "To The Headteacher [School Name], [Address] Subject: Prayer for a full-free studentship. Sir, I beg to state that I am a regular student of…",
+   "bodyHtml": "<p>To<br>The Headteacher<br>[School Name], [Address]</p>\n<p><strong>Subject: Prayer for a full-free studentship.</strong></p>\n<p>Sir,</p>\n<p>I beg to state that I am a regular student of Class [ ]. I have always tried to perform well in my studies. Unfortunately, my father is the only earning member of our family and his income is not sufficient to meet our educational expenses. It has become difficult for me to pay the school fees. I, therefore, pray that you would kindly grant me a full-free studentship or financial help from the poor fund so that I can continue my studies.</p>\n<p>Yours obediently,<br>[Name]<br>Class: [ ] Roll: [ ]</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "application"
+  },
+  {
+   "id": "ew-c9-application-application-for-permission-to-go-on-a-study-tour-picnic",
+   "title": "Application for Permission to Go on a Study Tour / Picnic",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "To The Headteacher [School Name], [Address] Subject: Prayer for permission to go on a study tour. Sir, We, the students of Class [ ], would…",
+   "bodyHtml": "<p>To<br>The Headteacher<br>[School Name], [Address]</p>\n<p><strong>Subject: Prayer for permission to go on a study tour.</strong></p>\n<p>Sir,</p>\n<p>We, the students of Class [ ], would like to arrange an educational study tour to [place] on [date]. The visit will help us gain practical knowledge about history, culture and the environment. A group of teachers will accompany us, and we will follow all safety instructions. We are ready to bear the necessary expenses. We, therefore, request you to kindly grant us permission and provide necessary guidance for the tour.</p>\n<p>Yours obediently,<br>The students of Class [ ]</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "application"
+  },
+  {
+   "id": "ew-c10-application-application-to-the-dc-uno-for-relief-goods",
+   "title": "Application to the DC/UNO for Relief Goods",
+   "type": "article",
+   "categories": [
+    "class-10"
+   ],
+   "level": "Class 10",
+   "subject": "English",
+   "tags": [
+    "application",
+    "class 10",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "To The Deputy Commissioner / Upazila Nirbahi Officer [District/Upazila] Subject: Prayer for relief goods for flood-affected people. Sir, We…",
+   "bodyHtml": "<p>To<br>The Deputy Commissioner / Upazila Nirbahi Officer<br>[District/Upazila]</p>\n<p><strong>Subject: Prayer for relief goods for flood-affected people.</strong></p>\n<p>Sir,</p>\n<p>We would like to draw your kind attention to the severe suffering of the people in our area due to the recent flood. Many families have lost their homes and belongings. They are facing a shortage of food, safe drinking water, medicine and dry clothes. Children and elderly people are suffering most. We, therefore, request you to arrange emergency relief goods and medical assistance for the affected families as soon as possible.</p>\n<p>Yours faithfully,<br>[Name]<br>On behalf of the affected residents of [Area]</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "application"
+  },
+  {
+   "id": "ew-c7-composition-the-season-you-like-most",
+   "title": "The Season You Like Most",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Bangladesh has six seasons, and each season has its own beauty. I like the winter season most. It usually comes after autumn and lasts for a…",
+   "bodyHtml": "<p>Bangladesh has six seasons, and each season has its own beauty. I like the winter season most. It usually comes after autumn and lasts for a few months. The weather becomes cool and pleasant. The sky remains clear, and the morning air feels fresh. People wear warm clothes and enjoy various winter foods such as cakes, pithas and fresh date juice. Many vegetables grow in this season, so markets become colourful with seasonal produce. Students can study comfortably because the weather is neither too hot nor too rainy. However, winter is difficult for poor people who do not have enough warm clothes. We should help them by donating blankets and warm clothing. I like winter because of its pleasant weather, delicious foods and peaceful natural beauty.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c7-composition-a-journey-by-train",
+   "title": "A Journey by Train",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A journey by train is an enjoyable experience. Last winter, I made a journey by train with my family from Chattogram to Dhaka. We reached th…",
+   "bodyHtml": "<p>A journey by train is an enjoyable experience. Last winter, I made a journey by train with my family from Chattogram to Dhaka. We reached the railway station early and bought our tickets. The station was crowded with passengers. When the train arrived, we got into our compartment and found our seats. The train started on time. I looked through the window and enjoyed the changing scenery. We saw green fields, rivers, bridges, villages and small stations. Vendors came through the compartments selling snacks and drinks. The rhythmic sound of the train made the journey pleasant. We talked, read and enjoyed the natural beauty. After several hours, we reached our destination safely. The journey was comfortable and memorable. I would like to travel by train again.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c7-composition-a-journey-by-boat",
+   "title": "A Journey by Boat",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A journey by boat is a pleasant experience, especially in a riverine country like Bangladesh. Last year, I travelled by boat with some relat…",
+   "bodyHtml": "<p>A journey by boat is a pleasant experience, especially in a riverine country like Bangladesh. Last year, I travelled by boat with some relatives to visit a village. We started in the morning when the weather was calm. The boat moved slowly along the river. Cool air touched our faces, and we enjoyed the beautiful view of green fields, villages and trees along the banks. Fishermen were catching fish, while children were playing near the river. We saw other boats carrying passengers and goods. The gentle movement of the boat made us feel relaxed. After a few hours, we reached our destination. The journey gave me a close view of rural life and the beauty of our rivers.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c8-composition-a-journey-by-bus",
+   "title": "A Journey by Bus",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A journey by bus is common and convenient for travelling from one town to another. Recently, I travelled by bus from Chattogram to Cox's Baz…",
+   "bodyHtml": "<p>A journey by bus is common and convenient for travelling from one town to another. Recently, I travelled by bus from Chattogram to Cox's Bazar with my family. We bought our tickets in advance and reached the bus terminal on time. The bus started after all passengers had taken their seats. We enjoyed the view of hills, green fields, villages and roadside markets. The road was busy in some places, but the driver drove carefully. We stopped at a rest area for refreshments. After a few hours, we reached Cox's Bazar. The journey was exciting because I could enjoy the natural scenery from the window. It was a memorable trip.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c8-composition-your-aim-in-life",
+   "title": "Your Aim in Life",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Every person should have an aim in life. An aim gives direction to our efforts and helps us use our time wisely. My aim in life is to become…",
+   "bodyHtml": "<p>Every person should have an aim in life. An aim gives direction to our efforts and helps us use our time wisely. My aim in life is to become a teacher. Teaching is a noble profession because teachers educate people and help build a better society. A good teacher not only teaches lessons but also develops students' character, confidence and sense of responsibility. I want to teach children with care and make</p>\n<p>learning enjoyable. I know that I must study hard, improve my communication skills and develop patience to achieve this aim. I will also try to remain honest and fair. I understand that success does not come overnight. With discipline, dedication and hard work, I hope to fulfil my dream and serve my country.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c7-composition-your-favourite-hobby",
+   "title": "Your Favourite Hobby",
+   "type": "article",
+   "categories": [
+    "class-7"
+   ],
+   "level": "Class 7",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 7",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A hobby is an activity that we enjoy in our leisure time. My favourite hobby is reading books. I enjoy reading storybooks, biographies, scie…",
+   "bodyHtml": "<p>A hobby is an activity that we enjoy in our leisure time. My favourite hobby is reading books. I enjoy reading storybooks, biographies, science books and travel writing. Reading gives me pleasure and increases my knowledge. It improves my vocabulary, imagination and language skills. Through books, I can learn about different people, places and cultures. I usually read in the evening after finishing my studies. I also visit the school library to borrow books. Reading helps me use my free time wisely and keeps me away from unnecessary activities. I believe every student should develop a good hobby. A useful hobby makes life enjoyable and meaningful.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c9-composition-wonders-of-modern-science",
+   "title": "Wonders of Modern Science",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Modern science has changed human life in many ways. It has made communication, transport, education, medicine and industry faster and easier…",
+   "bodyHtml": "<p>Modern science has changed human life in many ways. It has made communication, transport, education, medicine and industry faster and easier. Electricity is one of the greatest gifts of science. It lights our homes and runs machines, hospitals and factories. Mobile phones and the internet allow people to communicate across the world within seconds. Computers help us store information, prepare documents and solve complex problems. Modern medical equipment helps doctors diagnose and treat diseases. Trains, aeroplanes and ships make long-distance travel easier. Science has also improved agriculture through better seeds, irrigation and machinery. However, scientific inventions can be misused and may create pollution or security risks. We should use science responsibly for the welfare of humanity.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c9-composition-computer",
+   "title": "Computer",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "A computer is an electronic device that receives, processes and stores information. It is one of the most important inventions of modern sci…",
+   "bodyHtml": "<p>A computer is an electronic device that receives, processes and stores information. It is one of the most important inventions of modern science. Computers are used in schools, offices, banks, hospitals, factories and research centres. Students use computers to prepare assignments, attend online classes and search for information. Doctors use them to keep records and examine medical data. Businesses use computers for accounting and communication. The internet has made computers even more useful by connecting people and information worldwide. However, excessive use of computers may affect health and waste time. Users should take breaks and protect their personal information. Computer literacy is essential in the modern world.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c8-composition-television",
+   "title": "Television",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Television is a popular medium of mass communication. It provides news, education, entertainment and information. People can watch national…",
+   "bodyHtml": "<p>Television is a popular medium of mass communication. It provides news, education, entertainment and information. People can watch national and international events, sports, documentaries, dramas and educational programmes. Students can learn about science, history, geography and different cultures through useful programmes. Television also helps people become aware of important social issues. However, watching television for too long can waste time and affect study, sleep and physical activity. Some programmes may contain unsuitable content. We should choose educational and informative programmes and set a reasonable viewing time. Used wisely, television can be a valuable source of knowledge and entertainment.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c9-composition-importance-of-reading-newspaper",
+   "title": "Importance of Reading Newspaper",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Reading newspapers is a useful habit for students and citizens. A newspaper provides information about national and international events, ed…",
+   "bodyHtml": "<p>Reading newspapers is a useful habit for students and citizens. A newspaper provides information about national and international events, education, science, sports, business and culture. It helps readers understand what is happening around them. Students can improve their vocabulary, reading ability and general knowledge by reading newspapers regularly. Editorials and opinion articles help readers think</p>\n<p>about social and national issues. Newspapers may also provide information about jobs, scholarships and educational opportunities. However, readers should check facts and compare reliable sources because not every report is always accurate. We should read newspapers critically and make it a regular habit.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c8-composition-physical-exercise",
+   "title": "Physical Exercise",
+   "type": "article",
+   "categories": [
+    "class-8"
+   ],
+   "level": "Class 8",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 8",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Physical exercise is essential for a healthy and active life. It includes walking, running, cycling, swimming and playing games. Regular exe…",
+   "bodyHtml": "<p>Physical exercise is essential for a healthy and active life. It includes walking, running, cycling, swimming and playing games. Regular exercise strengthens our muscles and bones, improves blood circulation and helps control body weight. It also reduces stress and improves sleep. Students who exercise regularly often feel more energetic and attentive in class. Exercise does not always require expensive equipment; walking in a safe place or playing outdoor games can be enough. We should choose activities suitable for our age and health. A balanced diet, clean water and adequate rest should accompany exercise. Everyone should make physical activity a part of daily life.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c9-composition-student-life-and-duties-of-a-student",
+   "title": "Student Life and Duties of a Student",
+   "type": "article",
+   "categories": [
+    "class-9"
+   ],
+   "level": "Class 9",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 9",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Student life is an important period of human life. It is the time to gain knowledge, build character and prepare for the future. The main du…",
+   "bodyHtml": "<p>Student life is an important period of human life. It is the time to gain knowledge, build character and prepare for the future. The main duty of a student is to study regularly and learn lessons sincerely. Students should attend classes, respect teachers, complete homework and follow school rules. They should develop good habits such as punctuality, honesty, discipline and kindness. A student should also take part in sports, cultural activities and community service to develop physical and social skills. Helping classmates and respecting parents are also important duties. Students should avoid bad company and unnecessary use of technology. A responsible student can become a good citizen and contribute to the development of the country.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c10-composition-tree-plantation",
+   "title": "Tree Plantation",
+   "type": "article",
+   "categories": [
+    "class-10"
+   ],
+   "level": "Class 10",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 10",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Tree plantation is essential for protecting the environment and maintaining ecological balance. Trees provide oxygen, food, shade, timber an…",
+   "bodyHtml": "<p>Tree plantation is essential for protecting the environment and maintaining ecological balance. Trees provide oxygen, food, shade, timber and shelter for birds and animals. They absorb carbon dioxide and help reduce the effects of global warming. Their roots hold soil together and reduce erosion. Trees also help maintain rainfall and make the surroundings cooler. Unfortunately, forests are being destroyed for houses, roads, industries and agricultural land. This causes environmental damage and threatens wildlife. We should plant trees in suitable places such as roadsides, school grounds, gardens and unused land. Schools and local organisations can arrange plantation programmes. We must water and protect young trees. Everyone should plant and care for trees for a greener future.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c10-composition-floods-in-bangladesh",
+   "title": "Floods in Bangladesh",
+   "type": "article",
+   "categories": [
+    "class-10"
+   ],
+   "level": "Class 10",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 10",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Floods are a recurring natural disaster in Bangladesh. The country has many rivers, and heavy monsoon rainfall often causes rivers to overfl…",
+   "bodyHtml": "<p>Floods are a recurring natural disaster in Bangladesh. The country has many rivers, and heavy monsoon rainfall often causes rivers to overflow. Excessive rainfall in upstream areas, poor drainage and river erosion may also contribute to flooding. Floods damage houses, roads, crops and livestock. Many people lose their homes and become homeless. Safe drinking water and food become scarce, and waterborne diseases may spread. Students may not be able to attend school. However, floods sometimes bring fertile silt to agricultural land. To reduce flood damage, we need better embankments, improved drainage, early warning systems and planned shelters. People should receive timely relief and medical support. Public awareness and disaster preparedness are also important.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-c10-composition-population-problem-in-bangladesh",
+   "title": "Population Problem in Bangladesh",
+   "type": "article",
+   "categories": [
+    "class-10"
+   ],
+   "level": "Class 10",
+   "subject": "English",
+   "tags": [
+    "composition",
+    "class 10",
+    "english writing",
+    "written part"
+   ],
+   "excerpt": "Population growth is a major challenge for Bangladesh. A large population increases pressure on land, housing, education, healthcare, transp…",
+   "bodyHtml": "<p>Population growth is a major challenge for Bangladesh. A large population increases pressure on land, housing, education, healthcare, transport and employment. In crowded cities, people face traffic congestion, housing shortages and pollution. Schools and hospitals may not have enough facilities for everyone. Unemployment and poverty can also become serious problems when economic opportunities do not grow at the same rate as the population. Education, especially for girls, public awareness, accessible healthcare and family planning services can help address the issue. The government should</p>\n<p>create jobs, improve rural facilities and use resources efficiently. A skilled and healthy population can become an asset if it receives proper education and opportunities.</p>\n<p>Final Practice Checklist • Read the question carefully and identify the required writing type. • Follow the correct format for letters, emails and applications. • Use short, clear and grammatically correct sentences. • Keep paragraphs focused on one main idea. • Use linking words such as first, moreover, however, therefore and finally. • Check spelling, punctuation, tense and subject–verb agreement. • Do not memorise blindly; understand the ideas and practise writing independently. • Adjust the length according to the marks and instructions in the examination. Editorial note: This edition covers the topics explicitly supplied by the user. It is a model-answer resource and should be checked against the relevant school, board and teacher instructions before final examination use.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": false,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": "composition"
+  },
+  {
+   "id": "ew-english-writing-guide",
+   "title": "English Writing Guide (Classes 6–10)",
+   "type": "article",
+   "categories": [
+    "class-6",
+    "class-7",
+    "class-8",
+    "class-9",
+    "class-10"
+   ],
+   "level": "Classes 6–10",
+   "subject": "English",
+   "tags": [
+    "guide",
+    "english writing",
+    "written part",
+    "vocabulary"
+   ],
+   "excerpt": "How to use this book, recommended answer lengths, simple writing formulas, useful sentences, easy vocabulary with Bangla pronunciation and meaning, and exam checklists for Classes 6–10.",
+   "bodyHtml": "<h2>How to Use This Book</h2>\n<p>This book is prepared from the exact writing topics supplied for Classes 6–10. The English is kept simple so that students can understand, learn and write the answers in examinations. The answers are arranged by writing type because the supplied topic list did not mention which topic belongs to which class. Important: Do not memorise every sentence without understanding it. Learn the order of ideas, practise the important words and write the answer in your own handwriting. Change names, dates, places and personal details according to the question.</p>\n<h2>Recommended Answer Length</h2>\n<ul><li>Completing Story: about 150–180 words. Include the beginning, main events, ending and moral.</li><li>Dialogue: about 16–18 exchanges (each speaker speaks 8–9 times).</li><li>Informal Letter / Email: about 120–150 words, with greeting, main message and closing.</li><li>Paragraph: about 120–150 words, unless the question gives another limit.</li><li>Formal Application: usually 100–140 words, with address, subject, request and polite ending.</li><li>Composition: about 200–250 words, with introduction, main discussion and conclusion.</li></ul>\n<p>These are useful practice targets, not fixed board rules. Always follow the word limit or instructions given by your teacher or examination question.</p>\n<h2>Simple Writing Formula</h2>\n<ul><li>Paragraph: Introduction → main features / causes / effects → solutions or importance → conclusion.</li><li>Composition: Introduction → 3–5 main points → examples → conclusion.</li><li>Story: Setting → problem → action → result → moral.</li><li>Dialogue: Greeting → topic → questions and answers → advice / decision → closing.</li><li>Letter / Email: Greeting → reason for writing → details → closing.</li><li>Application: Receiver → subject → respectful request → reason → prayer → signature.</li></ul>\n<h2>How to Make Answers Longer Without Using Difficult English</h2>\n<h3>Useful opening sentences</h3>\n<ul><li>Nowadays, this topic is very important in our daily life.</li><li>It is a familiar matter in our country.</li><li>Almost every student knows about it.</li><li>It plays an important role in our personal and social life.</li><li>People of all ages are connected with this matter in different ways.</li></ul>\n<h3>Useful connecting sentences</h3>\n<ul><li>First of all, ...</li><li>Besides, ...</li><li>Moreover, ...</li><li>For this reason, ...</li><li>On the other hand, ...</li><li>As a result, ...</li><li>In addition to this, ...</li><li>Therefore, ...</li><li>Finally, ...</li><li>In conclusion, ...</li></ul>\n<h3>Useful concluding sentences</h3>\n<ul><li>We should be aware of this matter and act responsibly.</li><li>Everyone should play a role in solving this problem.</li><li>With proper planning and sincere effort, we can improve the situation.</li><li>Thus, it is clear that this habit is useful for everyone.</li><li>I hope people will understand its importance and take the right steps.</li></ul>\n<h2>Easy Vocabulary: Pronunciation and Meaning</h2>\n<p>Learn these words and use them only when they fit the topic. The pronunciation is written in Bangla to make learning easier.</p>\n<ul><li><strong>Important</strong> (ইমপোর্ট্যান্ট = গুরুত্বপূর্ণ)</li><li><strong>Useful</strong> (ইউসফুল = উপকারী)</li><li><strong>Necessary</strong> (নেসেসারি = প্রয়োজনীয়)</li><li><strong>Education</strong> (এডুকেশন = শিক্ষা)</li><li><strong>Knowledge</strong> (নলেজ = জ্ঞান)</li><li><strong>Environment</strong> (এনভায়রনমেন্ট = পরিবেশ)</li><li><strong>Pollution</strong> (পলিউশন = দূষণ)</li><li><strong>Plantation</strong> (প্ল্যান্টেশন = বৃক্ষরোপণ)</li><li><strong>Deforestation</strong> (ডিফরেস্টেশন = বন উজাড়)</li><li><strong>Healthy</strong> (হেলদি = স্বাস্থ্যকর)</li><li><strong>Disease</strong> (ডিজিজ = রোগ)</li><li><strong>Honesty</strong> (অনেস্টি = সততা)</li><li><strong>Unity</strong> (ইউনিটি = ঐক্য)</li><li><strong>Patience</strong> (পেশেন্স = ধৈর্য)</li><li><strong>Success</strong> (সাকসেস = সাফল্য)</li><li><strong>Difficult</strong> (ডিফিকাল্ট = কঠিন)</li><li><strong>Improve</strong> (ইমপ্রুভ = উন্নতি করা)</li><li><strong>Develop</strong> (ডেভেলপ = উন্নয়ন করা)</li><li><strong>Responsible</strong> (রেসপনসিবল = দায়িত্বশীল)</li><li><strong>Opportunity</strong> (অপরচুনিটি = সুযোগ)</li><li><strong>Respect</strong> (রেসপেক্ট = সম্মান)</li><li><strong>Regularly</strong> (রেগুলারলি = নিয়মিতভাবে)</li><li><strong>Prevent</strong> (প্রিভেন্ট = প্রতিরোধ করা)</li><li><strong>Protect</strong> (প্রোটেক্ট = রক্ষা করা)</li><li><strong>Necessary steps</strong> (নেসেসারি স্টেপস = প্রয়োজনীয় পদক্ষেপ)</li><li><strong>Public awareness</strong> (পাবলিক অ্যাওয়ারনেস = জনসচেতনতা)</li><li><strong>Hard work</strong> (হার্ড ওয়ার্ক = কঠোর পরিশ্রম)</li><li><strong>Good habit</strong> (গুড হ্যাবিট = ভালো অভ্যাস)</li><li><strong>Take part</strong> (টেক পার্ট = অংশগ্রহণ করা)</li><li><strong>Take care of</strong> (টেক কেয়ার অব = যত্ন নেওয়া)</li></ul>\n<h2>Exam Presentation Checklist</h2>\n<ul><li>Write the title clearly and underline it when needed.</li><li>Keep handwriting clean and leave a small gap between answers.</li><li>Use capital letters at the beginning of sentences and proper punctuation.</li><li>Use simple sentences. A correct simple sentence is better than a difficult incorrect one.</li><li>Do not repeat the same point only to increase word count.</li><li>Check tense, spelling, subject–verb agreement and punctuation.</li><li>In a dialogue, write the speakers' names clearly and keep the conversation natural.</li><li>In a letter or application, follow the correct format.</li><li>In a story, write a suitable ending and a moral when the question asks for one.</li><li>In a composition, use separate paragraphs if the answer is long.</li></ul>\n<p>Note: The model answers begin in the next part of this PDF. The original topic list has been retained, and this guide has been added to make the book easier to study and use in examinations.</p>\n<h2>Final Practice Checklist</h2>\n<ul><li>Read the question carefully and identify the required writing type.</li><li>Follow the correct format for letters, emails and applications.</li><li>Use short, clear and grammatically correct sentences.</li><li>Keep paragraphs focused on one main idea.</li><li>Use linking words such as first, moreover, however, therefore and finally.</li><li>Check spelling, punctuation, tense and subject–verb agreement.</li><li>Do not memorise blindly; understand the ideas and practise writing independently.</li><li>Adjust the length according to the marks and instructions in the examination.</li></ul>\n<p>Editorial note: This edition covers the topics explicitly supplied by the user. It is a model-answer resource and should be checked against the relevant school, board and teacher instructions before final examination use.</p>",
+   "pdfUrl": null,
+   "quiz": null,
+   "featured": true,
+   "author": "Robiul Hosen",
+   "createdAt": "2026-12-09",
+   "status": "published",
+   "source": "seed",
+   "wtype": ""
+  },
+  {
+   "id": "ew-english-writing-full-set-pdf",
+   "title": "English Writing Enhanced Full Set — Classes 6–10 (PDF)",
+   "type": "pdf",
+   "categories": [
+    "class-6",
+    "class-7",
+    "class-8",
+    "class-9",
+    "class-10"
+   ],
+   "level": "Classes 6–10",
+   "subject": "English",
+   "tags": [
+    "pdf",
+    "english writing",
+    "written part",
+    "model answers"
+   ],
+   "excerpt": "Complete model answers + writing guide for Classes 6–10: completing stories, dialogues, informal letters, paragraphs, formal applications and compositions in one PDF book.",
+   "bodyHtml": "<p>English Writing — Enhanced Exam Preparation Book for Classes 6–10: complete model answers with a writing guide. Completing stories, dialogues, informal letters, paragraphs, formal applications and compositions. Every topic is also available as a separate page in Study Materials.</p>",
+   "pdfUrl": "study-files/Class_6_to_10_English_Writing_Enhanced_Full_Set.pdf",
+   "quiz": null,
+   "featured": true,
    "author": "Robiul Hosen",
    "createdAt": "2026-12-09",
    "status": "published",

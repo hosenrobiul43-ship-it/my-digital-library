@@ -60,6 +60,8 @@
     share: { bn: "শেয়ার", en: "Share" },
     print: { bn: "প্রিন্ট", en: "Print" },
     downloadPdf: { bn: "PDF ডাউনলোড", en: "Download PDF" },
+    pdfHint: { bn: "PDF \u09a1\u09be\u0989\u09a8\u09b2\u09cb\u09a1 \u099a\u09be\u09aa\u09b2\u09c7 \u09aa\u09cd\u09b0\u09bf\u09a8\u09cd\u099f \u09aa\u09cd\u09b0\u09bf\u09ad\u09bf\u0989 \u0996\u09c1\u09b2\u09ac\u09c7 \u2014 \u09b8\u09c7\u0996\u09be\u09a8 \u09a5\u09c7\u0995\u09c7 \u201cSave as PDF\u201d \u09ac\u09c7\u099b\u09c7 \u09a8\u09bf\u09b2\u09c7\u0987 \u098f\u0987 \u09b2\u09c7\u0996\u09be\u099f\u09bf\u09b0 PDF \u09b8\u09c7\u09ad \u09b9\u09ac\u09c7\u0964",
+               en: "Tap Download PDF to open the print preview, then choose \u201cSave as PDF\u201d to save this topic as its own PDF." },
     pdfSoon: { bn: "PDF ফাইলটি শীঘ্রই আপলোড করা হবে। ততক্ষণে নিচের বিবরণ পড়ুন।",
                en: "The PDF file will be uploaded soon. Please read the description below meanwhile." },
     related: { bn: "আরও পড়ুন", en: "Related Materials" },
@@ -648,12 +650,37 @@
       });
     } catch (e) {}
   }
+  /* Per-topic PDF: the button opens the browser print preview with a
+     print stylesheet that shows only this topic (title, class/type,
+     full answer, branding footer) — students choose "Save as PDF".
+     Works for every item, including future admin-added ones, with no
+     binary PDF files to upload. */
+  function printFooterHtml() {
+    return '<div class="sm-print-footer"><b>Written &amp; Edited by ' +
+      'Robiul Hosen</b><br>My Digital Library by Robiul Hosen<br>' +
+      'https://hosenrobiul43-ship-it.github.io/my-digital-library/</div>';
+  }
+  function printItem(it) {
+    var oldTitle = document.title;
+    document.title = it.title;
+    function restore() {
+      document.title = oldTitle;
+      window.removeEventListener("afterprint", restore);
+    }
+    window.addEventListener("afterprint", restore);
+    setTimeout(restore, 60000);
+    if (it.type !== "pdf") bumpCounter(it.id, "downloads");
+    window.print();
+  }
   function actionsHtml(it) {
-    return '<div class="sm-actions">' +
+    var pdfBtn = '<button type="button" class="btn btn-primary" id="smPrintBtn">' +
+      (it.type === "pdf" ? t("print") : t("downloadPdf")) + "</button>";
+    return '<div class="sm-actions">' + pdfBtn +
       '<button type="button" class="btn btn-ghost" id="smBookmarkBtn">' +
       (isBookmarked(it.id) ? t("bookmarked") : t("bookmark")) + "</button>" +
-      '<button type="button" class="btn btn-ghost" id="smShareBtn">' + t("share") + "</button>" +
-      '<button type="button" class="btn btn-ghost" id="smPrintBtn">' + t("print") + "</button></div>";
+      '<button type="button" class="btn btn-ghost" id="smShareBtn">' + t("share") + "</button></div>" +
+      (it.type === "pdf" ? "" :
+        '<p class="sm-pdf-hint">' + t("pdfHint") + "</p>");
   }
   function wireActions(it) {
     var bb = document.getElementById("smBookmarkBtn");
@@ -671,7 +698,7 @@
       }
     });
     var pb = document.getElementById("smPrintBtn");
-    if (pb) pb.addEventListener("click", function () { window.print(); });
+    if (pb) pb.addEventListener("click", function () { printItem(it); });
   }
   function relatedHtml(it) {
     var rel = publicItems().filter(function (x) {
@@ -682,7 +709,8 @@
          }));
     }).slice(0, 3);
     if (!rel.length) return "";
-    return secHead(t("related"), "") + gridHtml(rel);
+    return '<div class="sm-related">' + secHead(t("related"), "") +
+      gridHtml(rel) + "</div>";
   }
   function renderItem(id) {
     var it = byId(id);
@@ -709,7 +737,7 @@
       view.innerHTML = '<div class="sm-article">' + head +
         '<div id="smPdfBox"><p class="muted">' + t("loading") + "</p></div>" +
         '<div class="sm-body">' + sanitize(it.bodyHtml) + "</div>" +
-        actionsHtml(it) + credit + relatedHtml(it) + "</div>";
+        actionsHtml(it) + credit + printFooterHtml() + relatedHtml(it) + "</div>";
       wireActions(it);
       fetch(it.pdfUrl, { method: "HEAD" }).then(function (r) {
         var box = document.getElementById("smPdfBox");
@@ -731,7 +759,7 @@
     } else {
       view.innerHTML = '<div class="sm-article">' + head +
         '<div class="sm-body">' + sanitize(it.bodyHtml) + "</div>" +
-        actionsHtml(it) + credit + relatedHtml(it) + "</div>";
+        actionsHtml(it) + credit + printFooterHtml() + relatedHtml(it) + "</div>";
       wireActions(it);
     }
     maybeKaTeX();
@@ -764,7 +792,21 @@
         '<p class="muted">' + fmt(questions.length) + " " + t("questions") +
         (limit ? " • " + fmt(Math.round(limit / 60)) + " " + t("minutes") : "") + "</p>" +
         '<div class="sm-actions"><button type="button" class="btn btn-primary" id="smQuizStart">' +
-        t("startQuiz") + "</button></div>" + relatedHtml(it) + "</div>";
+        t("startQuiz") + "</button>" +
+        '<button type="button" class="btn btn-ghost" id="smQuizPdf">' +
+        t("downloadPdf") + "</button></div>" +
+        '<p class="sm-pdf-hint">' + t("pdfHint") + "</p>" +
+        '<div class="sm-print-only"><ol>' +
+        questions.map(function (q) {
+          return "<li><p><b>" + esc(q.q) + "</b></p><p>" +
+            q.options.map(function (opt, i) {
+              return "ABCD"[i] + ". " + esc(opt);
+            }).join("<br>") + "</p></li>";
+        }).join("") + "</ol></div>" +
+        printFooterHtml() + relatedHtml(it) + "</div>";
+      document.getElementById("smQuizPdf").addEventListener("click", function () {
+        printItem(it);
+      });
       document.getElementById("smQuizStart").addEventListener("click", function () {
         idx = 0; score = 0; remaining = limit;
         if (limit > 0) {
