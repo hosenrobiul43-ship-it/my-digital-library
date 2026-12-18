@@ -2,14 +2,17 @@
 // Library-first research: finds real books from the library catalog,
 // reads accessible full text (archive.org *_djvu.txt) excerpts, then
 // asks the language model to write a human, teacher-like answer using
-// ONLY those excerpts for library claims. The provider key lives only
-// in the Worker secret GEMINI_API_KEY — never in site code or chat.
+// ONLY those excerpts for library claims. Primary model: Cloudflare
+// Workers AI binding (env.AI, free tier, no key to paste). Fallback:
+// Gemini, only if the Worker secret GEMINI_API_KEY is present. No key
+// ever lives in site code or chat.
 // Deploy as a SEPARATE Worker named: study-assistant
 // Expected URL: https://study-assistant.hosenrobiul43.workers.dev
 
 const SITE_ORIGIN = "https://hosenrobiul43-ship-it.github.io";
 const SITE_BASE = SITE_ORIGIN + "/my-digital-library";
 const MODEL_DEFAULT = "gemini-2.5-flash";
+const WORKERS_AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const MAX_QUESTION = 2000;
 const rate = new Map(); // ip -> [timestamps], best-effort per isolate
 
@@ -141,7 +144,17 @@ function toolGuide(tool) {
   return map[tool] || map.qa;
 }
 
-async function generate(env, prompt) {
+async function generateWorkersAI(env, prompt) {
+  const r = await env.AI.run(env.WORKERS_AI_MODEL || WORKERS_AI_MODEL, {
+    messages: [{ role: "user", content: prompt }],
+    temperature: 0.7,
+    max_tokens: 4096
+  });
+  const text = (r && (r.response || r.result || r.text)) || "";
+  return String(text).trim();
+}
+
+async function generateGemini(env, prompt) {
   const model = env.GEMINI_MODEL || MODEL_DEFAULT;
   const url = "https://generativelanguage.googleapis.com/v1beta/models/" +
     encodeURIComponent(model) + ":generateContent";
@@ -159,6 +172,22 @@ async function generate(env, prompt) {
   return parts.map((p) => p.text || "").join("").trim();
 }
 
+/* Workers AI binding first (no pasted key needed); Gemini secret only
+   as fallback when present. Same prompt/rules either way. */
+async function generate(env, prompt) {
+  if (env.AI) {
+    try {
+      const text = await generateWorkersAI(env, prompt);
+      if (text) return text;
+      if (!env.GEMINI_API_KEY) return text;
+    } catch (e) {
+      if (!env.GEMINI_API_KEY) throw e;
+    }
+  }
+  if (env.GEMINI_API_KEY) return generateGemini(env, prompt);
+  throw new Error("not_configured");
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -168,7 +197,7 @@ export default {
     if (request.method === "GET") {
       return json(request, {
         ok: true, service: "Study Assistant",
-        configured: Boolean(env.GEMINI_API_KEY)
+        configured: Boolean(env.AI || env.GEMINI_API_KEY)
       });
     }
     if (request.method !== "POST") return json(request, { error: "method" }, 405);
@@ -185,7 +214,7 @@ export default {
     const mode = ["smart", "library", "online"].includes(body.source) ? body.source : "smart";
     const language = body.language === "en" ? "en" : "bn";
 
-    if (!env.GEMINI_API_KEY) {
+    if (!env.AI && !env.GEMINI_API_KEY) {
       return json(request, {
         error: "not_configured",
         message: "লিখিত উত্তর দেওয়ার সার্ভিসটি এখনো সেটআপ করা হচ্ছে। নিচে লাইব্রেরির আসল বই দেওয়া হলো — সেগুলো পড়লেই বিষয়টা পরিষ্কার হয়ে যাবে।"

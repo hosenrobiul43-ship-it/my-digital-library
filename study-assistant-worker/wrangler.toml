@@ -1,0 +1,8 @@
+name = "study-assistant"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Workers AI binding (free tier) — no API key to paste.
+# Optional fallback: add a Worker secret named GEMINI_API_KEY.
+[ai]
+binding = "AI"
