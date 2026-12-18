@@ -17,3 +17,4 @@ Expected URL: https://study-assistant.hosenrobiul43.workers.dev
 
 Free tier only: Workers free plan + Gemini free-tier key, no billing.
 Deploy: Cloudflare Workers Builds from this folder (Workers AI binding, free tier).
+Builds connected to main.
