@@ -416,6 +416,10 @@
       '<a href="#/study/bookmarks">★ ' + t("bookmarks") + "</a>" +
       '<a href="#/study/submit">＋ ' + t("submit") + "</a>" +
       '<a href="#/study/admin">⚙ ' + t("admin") + "</a></div></section>" +
+      '<a class="sa-home-banner" href="#/study/assistant">' +
+      "<b>Study <em>Assistant</em></b>" +
+      "<span>Your Knowledge &amp; Research Companion \u2014 " +
+      "\u09ac\u09bf\u09b7\u09df \u09b2\u09bf\u0996\u09c1\u09a8, \u09b2\u09be\u0987\u09ac\u09cd\u09b0\u09c7\u09b0\u09bf\u09b0 \u0986\u09b8\u09b2 \u09ac\u0987 \u0993 \u09b0\u09c7\u09ab\u09be\u09b0\u09c7\u09a8\u09cd\u09b8 \u09aa\u09be\u09a8\u0964 Read. Learn. Explore. Research.</span></a>" +
       secHead(t("categories"), "") + '<div class="sm-cat-grid">' + cats +
       '<a class="sm-cat-card" href="#/study/academic">' +
       '<span class="sm-cat-icon" aria-hidden="true">🎓</span><span>' +
@@ -1344,6 +1348,31 @@
     });
   }
 
+  /* Study Assistant (study-assistant.js, lazy-loaded). Lives under
+     #/study/assistant so it inherits the same admin-only gate in
+     app.js until Study Materials opens publicly. */
+  var assistantLoading = null;
+  function renderAssistant() {
+    if (window.StudyAssistant) { window.StudyAssistant.render(view); return; }
+    view.innerHTML = '<div class="sm-wrap"><p class="sm-empty">' + t("loading") + "</p></div>";
+    if (!assistantLoading) {
+      assistantLoading = new Promise(function (resolve, reject) {
+        var sc = document.createElement("script");
+        sc.src = "study-assistant.js";
+        sc.onload = resolve; sc.onerror = reject;
+        document.head.appendChild(sc);
+      });
+    }
+    assistantLoading.then(function () {
+      if ((location.hash || "").indexOf("#/study/assistant") === 0 && window.StudyAssistant) {
+        window.StudyAssistant.render(view);
+      }
+    }).catch(function () {
+      assistantLoading = null;
+      view.innerHTML = '<div class="sm-wrap"><p class="sm-empty">' + t("loadFail") + "</p></div>";
+    });
+  }
+
   /* ---------------- router ---------------- */
   function route(viewEl, parts) {
     view = viewEl;
@@ -1363,6 +1392,7 @@
       if (sub === "") renderHome();
       else if (sub === "cat") renderBrowse(arg || "all", query);
       else if (sub === "item" || sub === "quiz") renderItem(arg);
+      else if (sub === "assistant") renderAssistant();
       else if (sub === "academic") renderAcademic();
       else if (sub === "collection") renderCollection(arg);
       else if (sub === "bookmarks") renderBookmarks();

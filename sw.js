@@ -3,7 +3,7 @@
 // offline for the app shell. The light book index (data/index.json) is
 // stale-while-revalidate; detail chunks (data/chunks/*.json) are cached
 // on first use so repeat visits open fast on mobile data.
-const CACHE = "mdl-shell-v15";
+const CACHE = "mdl-shell-v16";
 const SHELL = [
   "./",
   "index.html",
@@ -11,6 +11,7 @@ const SHELL = [
   "app.js",
   "study.css",
   "study.js",
+  "study-assistant.js",
   "data/study-seed.json",
   "manifest.json",
   "logo.webp",
