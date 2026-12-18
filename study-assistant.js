@@ -14,7 +14,7 @@
 (function () {
   "use strict";
 
-  var ASSISTANT_ENDPOINT = ""; /* empty = answer service not connected yet */
+  var ASSISTANT_ENDPOINT = "https://study-assistant.hosenrobiul43.workers.dev";
 
   var view = null;
   var catalog = null;        /* data/index.json records */
@@ -178,7 +178,7 @@
         history: state.history.map(function (h) { return h.q; }),
         books: books.slice(0, 5).map(function (b) {
           return { id: b.id, title: b.title, author: b.author,
-                   year: b.year, category: b.category };
+                   year: b.year, category: b.category, ci: b.ci };
         })
       })
     }).then(function (r) { return r.json(); }).then(function (d) {
@@ -190,7 +190,8 @@
             return "<p>" + esc(p).replace(/\n/g, "<br>") + "</p>";
           }).join("");
       } else {
-        el.innerHTML = "<h3>✍️ উত্তর</h3><p>এই মুহূর্তে উত্তর দেওয়া যাচ্ছে না। একটু পরে আবার চেষ্টা করুন।</p>";
+        el.innerHTML = "<h3>✍️ উত্তর</h3><p>" +
+          esc((d && d.message) || "এই মুহূর্তে উত্তর দেওয়া যাচ্ছে না। একটু পরে আবার চেষ্টা করুন।") + "</p>";
       }
     }).catch(function () {
       var el = document.getElementById("saAnswer");
