@@ -1,12 +1,11 @@
 /* Study Assistant — inside Study Materials, My Digital Library by Robiul Hosen.
    Your Knowledge & Research Companion. Read. Learn. Explore. Research.
 
-   Phase 1 (2026-12-18): real search over the existing library catalog
-   (data/index.json) with real book results and real Library References.
-   Written-answer service is NOT connected yet: ASSISTANT_ENDPOINT is
-   empty, so the page says so honestly instead of simulating answers.
-   To connect later, set ASSISTANT_ENDPOINT to the secure backend URL
-   (e.g. a Cloudflare Worker that holds the provider key server-side).
+   Real search over the existing library catalog (data/index.json)
+   with real book results and real Library References. The written-
+   answer service is live (verified end-to-end 2026-12-19) at the
+   secure backend URL in ASSISTANT_ENDPOINT (a Cloudflare Worker;
+   no key ever lives in the frontend).
    The endpoint receives POST JSON {question, source, tool, length,
    language, history, books:[{id,title,author,year,category}]} and
    should return {answer: "...", references: [...]}. Never put any
@@ -23,7 +22,8 @@
     source: "smart",         /* smart | library | online */
     tool: "qa",
     length: "detailed",
-    history: []              /* {q, at} this session */
+    history: [],             /* {q, at} this session */
+    languageOverride: null   /* assignment form language, if chosen */
   };
 
   function lang() {
@@ -73,13 +73,24 @@
     return catalogPromise;
   }
 
+  /* Question words that match almost every book ("কাকে বলে" etc.)
+     must not drive the search, or irrelevant books outrank the
+     books actually about the topic. */
+  var STOPWORDS = {};
+  ("কাকে বলে কি কী কেন কখন কোথায় কীভাবে কিভাবে সম্পর্কে আলোচনা কর করুন " +
+   "লিখ লিখুন বল বলুন হয় হলে এবং এর এই সেই জন্য থেকে দিয়ে নিয়ে আছে ছিল " +
+   "করা করে what is the of about explain discuss define describe write " +
+   "please tell how why when where which who").split(" ").forEach(function (w) {
+    STOPWORDS[w] = true;
+  });
+
   /* Real catalog search: title / author / category / series + the
      romanised search fields (rt/ra) the site already ships. */
   function searchBooks(q, limit) {
     var query = String(q || "").toLowerCase().trim();
     if (!query || !catalog) return [];
     var tokens = query.split(/[\s,;:.!?()\[\]"']+/).filter(function (w) {
-      return w.length > 1;
+      return w.length > 1 && !STOPWORDS[w];
     });
     if (!tokens.length) tokens = [query];
     var scored = [];
@@ -146,7 +157,7 @@
       ["DOAJ", "https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22" + enc + "%22%7D%7D%7D"]
     ];
     return '<section class="sa-card"><h3>🌐 Online References</h3>' +
-      '<p class="sa-note">অনলাইন গবেষণা সার্ভিস এখনো যুক্ত হয়নি। ততক্ষণে এই বিশ্বস্ত জায়গাগুলোতে নিজে খুঁজে দেখতে পারেন:</p>' +
+      '<p class="sa-note">আরও পড়তে চাইলে এই বিশ্বস্ত জায়গাগুলোতেও নিজে খুঁজে দেখতে পারেন:</p>' +
       '<div class="sa-online-links">' + links.map(function (l) {
         return '<a href="' + l[1] + '" target="_blank" rel="noopener noreferrer">' +
           esc(l[0]) + " ↗</a>";
@@ -156,9 +167,9 @@
   function answerHtml(q, books) {
     if (!ASSISTANT_ENDPOINT) {
       return '<section class="sa-card sa-setup"><h3>✍️ লিখিত উত্তর</h3>' +
-        "<p>লিখিত উত্তর দেওয়ার সার্ভিসটি এখনো সেটআপ করা হচ্ছে, তাই এখনই উত্তর বানিয়ে দেওয়া যাচ্ছে না। " +
+        "<p>এই মুহূর্তে লিখিত উত্তর দেওয়া যাচ্ছে না। " +
         "তবে আপনার বিষয়ের সঙ্গে মিলে এমন আসল বই লাইব্রেরি থেকে খুঁজে নিচে দেওয়া হলো — সেগুলো পড়লেই বিষয়টা পরিষ্কার হয়ে যাবে।</p>" +
-        '<p class="sa-note">সার্ভিস চালু হলে এখানেই শিক্ষকের মতো সহজ, স্বাভাবিক ভাষায় গোছানো উত্তর পাবেন, বইয়ের রেফারেন্সসহ।</p></section>';
+        '<p class="sa-note">একটু পরে আবার চেষ্টা করলে এখানেই শিক্ষকের মতো সহজ, স্বাভাবিক ভাষায় গোছানো উত্তর পাবেন, বইয়ের রেফারেন্সসহ।</p></section>';
     }
     return '<section class="sa-card" id="saAnswer"><h3>✍️ উত্তর</h3>' +
       '<p class="sa-note">উত্তর তৈরি হচ্ছে… একটু অপেক্ষা করুন।</p></section>';
@@ -171,7 +182,7 @@
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         question: q, source: state.source, tool: state.tool,
-        length: state.length, language: lang(),
+        length: state.length, language: state.languageOverride || lang(),
         style: "Write like a caring human teacher: natural, warm, clear " +
           "Bangla/English, simple words, real examples, no robotic tone. " +
           "Never invent book titles, authors, years, quotations or page numbers.",
@@ -306,7 +317,7 @@
 
       '<h2 class="sa-sec">Study Tools</h2>' +
       '<div class="sa-tools">' + tools + "</div>" +
-      '<p class="sa-note">যেকোনো টুল বেছে নিয়ে উপরে বিষয় বা প্রশ্ন লিখুন। লাইব্রেরির আসল বই এখনই খুঁজে দেওয়া হবে; লিখিত উত্তর সার্ভিস চালু হলেই এখানে পাবেন।</p>' +
+      '<p class="sa-note">যেকোনো টুল বেছে নিয়ে উপরে বিষয় বা প্রশ্ন লিখুন — লাইব্রেরির আসল বইয়ের রেফারেন্সসহ গোছানো লিখিত উত্তর এখানেই পাবেন।</p>' +
 
       '<h2 class="sa-sec">Assignment তৈরি</h2>' +
       '<form class="sa-card sa-assign" id="saAssignForm">' +
@@ -317,8 +328,8 @@
       '<label>স্তর<select id="saAssignLevel" class="sm-select"><option>মাধ্যমিক</option><option>উচ্চমাধ্যমিক</option><option selected>অনার্স</option><option>মাস্টার্স</option></select></label>' +
       '<label>রেফারেন্স স্টাইল<select id="saAssignRef" class="sm-select"><option>APA</option><option>MLA</option><option>Chicago</option><option>Harvard</option></select></label>' +
       "</div>" +
-      '<button class="btn btn-primary" type="submit">Assignment-এর জন্য বই খুঁজুন</button>' +
-      '<p class="sa-note">লিখিত Assignment তৈরির সার্ভিস এখনো সেটআপ করা হচ্ছে। আপাতত শিরোনাম অনুযায়ী লাইব্রেরির আসল বই ও রেফারেন্স খুঁজে দেওয়া হবে, যাতে নিজে পড়ে লিখতে পারেন। কোনো ভুয়া রেফারেন্স দেওয়া হবে না।</p>' +
+      '<button class="btn btn-primary" type="submit">Assignment তৈরি করুন</button>' +
+      '<p class="sa-note">শিরোনাম দিলে লাইব্রেরির আসল বই ও রেফারেন্সসহ গোছানো লেখা তৈরি করে দেওয়া হবে। কোনো ভুয়া রেফারেন্স দেওয়া হবে না — পৃষ্ঠা নম্বর যাচাই করা না থাকলে তা দেওয়া হয় না।</p>' +
       "</form>" +
 
       '<div class="sa-actions">' +
@@ -329,6 +340,7 @@
 
     document.getElementById("saForm").addEventListener("submit", function (e) {
       e.preventDefault();
+      state.languageOverride = null;
       runSearch(document.getElementById("saQ").value);
     });
     view.querySelectorAll("[data-sa-source]").forEach(function (btn) {
@@ -359,6 +371,13 @@
       var title = document.getElementById("saAssignTitle").value.trim();
       if (!title) return;
       state.tool = "research";
+      state.languageOverride = document.getElementById("saAssignLang").value;
+      var words = { "৫০০": "500", "১০০০": "1000", "১৫০০": "1500", "২০০০": "2000" };
+      state.length = words[document.getElementById("saAssignWords").value] || "1000";
+      var lenSel = document.getElementById("saLength");
+      if (lenSel && (state.length === "500" || state.length === "1000")) {
+        lenSel.value = state.length;
+      }
       document.getElementById("saQ").value = title;
       runSearch(title);
       window.scrollTo(0, 0);

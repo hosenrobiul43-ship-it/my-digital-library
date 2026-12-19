@@ -14,6 +14,19 @@ const SITE_BASE = SITE_ORIGIN + "/my-digital-library";
 const MODEL_DEFAULT = "gemini-2.5-flash";
 const WORKERS_AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const MAX_QUESTION = 2000;
+/* Question words that occur in almost every book ("কাকে বলে" etc.)
+   must not drive catalog/excerpt search, or irrelevant books
+   outrank the books actually about the topic. */
+const STOPWORDS = new Set(("কাকে বলে কি কী কেন কখন কোথায় কীভাবে কিভাবে " +
+  "সম্পর্কে আলোচনা কর করুন লিখ লিখুন বল বলুন হয় হলে এবং এর এই সেই জন্য " +
+  "থেকে দিয়ে নিয়ে আছে ছিল করা করে what is the of about explain discuss " +
+  "define describe write please tell how why when where which who").split(" "));
+function contentTokens(text, minLen) {
+  const toks = String(text || "").toLowerCase()
+    .split(/[\s,;:.!?()\[\]"']+/)
+    .filter((w) => w.length > (minLen || 1) && !STOPWORDS.has(w));
+  return toks.length ? toks : [String(text || "").toLowerCase().trim()];
+}
 const rate = new Map(); // ip -> [timestamps], best-effort per isolate
 
 function corsHeaders(request) {
@@ -54,7 +67,7 @@ async function searchCatalog(question) {
   const idx = await fetchJson(SITE_BASE + "/data/index.json");
   const books = Array.isArray(idx) ? idx : (idx.books || []);
   const q = question.toLowerCase().trim();
-  const tokens = q.split(/[\s,;:.!?()\[\]"']+/).filter((w) => w.length > 1);
+  const tokens = contentTokens(q, 1);
   const scored = [];
   for (const b of books) {
     const title = String(b.title || "").toLowerCase();
@@ -91,8 +104,7 @@ async function bookExcerpt(book, question) {
     if (!r.ok && r.status !== 206) return { excerpt: "", excerptUsed: false };
     const text = (await r.text()).replace(/\s+/g, " ");
     if (text.length < 200) return { excerpt: "", excerptUsed: false };
-    const tokens = question.toLowerCase().split(/[\s,;:.!?()\[\]"']+/)
-      .filter((w) => w.length > 2);
+    const tokens = contentTokens(question, 2);
     const lower = text.toLowerCase();
     const windows = [];
     for (const tk of tokens) {
@@ -124,7 +136,8 @@ function lengthGuide(length) {
     "10": "Write like a 10-mark exam answer (about 450-600 words).",
     "15": "Write like a 15-mark exam answer (about 700-900 words).",
     "20": "Write like a 20-mark exam answer (about 1000-1300 words).",
-    "250": "About 250 words.", "500": "About 500 words.", "1000": "About 1000 words."
+    "250": "About 250 words.", "500": "About 500 words.", "1000": "About 1000 words.",
+    "1500": "About 1500 words.", "2000": "About 2000 words."
   };
   return map[String(length || "detailed")] || map.detailed;
 }
@@ -217,7 +230,7 @@ export default {
     if (!env.AI && !env.GEMINI_API_KEY) {
       return json(request, {
         error: "not_configured",
-        message: "লিখিত উত্তর দেওয়ার সার্ভিসটি এখনো সেটআপ করা হচ্ছে। নিচে লাইব্রেরির আসল বই দেওয়া হলো — সেগুলো পড়লেই বিষয়টা পরিষ্কার হয়ে যাবে।"
+        message: "এই মুহূর্তে লিখিত উত্তর দেওয়া যাচ্ছে না। নিচে লাইব্রেরির আসল বই দেওয়া হলো — সেগুলো পড়লেই বিষয়টা পরিষ্কার হয়ে যাবে।"
       }, 503);
     }
 
@@ -267,6 +280,7 @@ export default {
       "STRICT SOURCE RULES:",
       "- Details about the topic must come from the library book excerpts below whenever they cover the topic. Base your explanation on them and mention the book title naturally in the text (for example: এই বিষয়ে ‘বইয়ের নাম’ বইয়ে বলা হয়েছে…).",
       "- Never invent book titles, authors, publishers, years, quotations, page numbers, chapter names, or URLs. Page numbers are NOT provided, so never state a page number.",
+      "- Name a book in the answer ONLY if it is one of the library sources listed below. Never mention any other book by name, even from memory.",
       "- Short quotations only if the exact words appear in an excerpt; otherwise paraphrase.",
       mode === "library"
         ? "- Library Only mode: use ONLY the excerpts below. If they do not cover part of the question, say so honestly instead of filling gaps from memory."
