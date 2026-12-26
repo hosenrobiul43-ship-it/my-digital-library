@@ -35,7 +35,7 @@
      TO OPEN TO THE PUBLIC (26 Dec): change the one line
      below to:  var STUDY_ADMIN_ONLY = false;
      Nothing else needs changing. */
-  var STUDY_ADMIN_ONLY = true;
+  var STUDY_ADMIN_ONLY = false;
   var STUDY_ADMIN_EMAIL = "hosenrobiul43@gmail.com";
   var studyAuthResolved = false;  /* true once Firebase Auth first answers */
   function isStudyAdmin(user) {
